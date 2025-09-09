@@ -1,17 +1,63 @@
 {
   "reorderItemToStart": "চালু করতে সরান",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
   "reorderItemToEnd": "একদম শেষের দিকে যান",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
   "reorderItemUp": "উপরের দিকে সরান",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
   "reorderItemDown": "নিচের দিকে সরান",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
   "reorderItemLeft": "বাঁদিকে সরান",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
   "reorderItemRight": "ডানদিকে সরান",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "অনুসন্ধানের ফলাফল পাওয়া গেছে",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "কোন ফলাফল পাওয়া যায়নি",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
   "copyButtonLabel": "কপি করুন",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
   "cutButtonLabel": "কাট করুন",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
   "lookUpButtonLabel": "লুক-আপ",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
   "searchWebButtonLabel": "ওয়েবে সার্চ করুন",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
   "shareButtonLabel": "শেয়ার করুন",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
   "pasteButtonLabel": "পেস্ট করুন",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
   "selectAllButtonLabel": "সব বেছে নিন",
-  "searchResultsFound": "Search results found",
-  "noResultsFound": "No results found"
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "bn"
 }

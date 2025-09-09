@@ -152,7 +152,7 @@ void loadMatchingArbsIntoBundleMaps({
         final Map<String, String> resources = localeToResources[locale]!;
         final Map<String, dynamic> attributes = localeToResourceAttributes[locale]!;
         final Map<String, dynamic> bundle =
-            json.decode(file.readAsStringSync()) as Map<String, dynamic>;
+            json.decode(file.readAsStringSync().replaceAll(RegExp('[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]'), '')) as Map<String, dynamic>;
         for (final String key in bundle.keys) {
           // The ARB file resource "attributes" for foo are called @foo.
           if (key.startsWith('@')) {

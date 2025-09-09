@@ -1,17 +1,63 @@
 {
   "reorderItemToStart": "सुरुवातीला हलवा",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
   "reorderItemToEnd": "शेवटाकडे हलवा",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
   "reorderItemUp": "वर हलवा",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
   "reorderItemDown": "खाली हलवा",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
   "reorderItemLeft": "डावीकडे हलवा",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
   "reorderItemRight": "उजवीकडे हलवा",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "शोध परिणाम आढळले",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "कोणतेही निष्कर्ष सापडले नाहीत",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
   "copyButtonLabel": "कॉपी करा",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
   "cutButtonLabel": "कट करा",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
   "lookUpButtonLabel": "शोध घ्या",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
   "searchWebButtonLabel": "वेबवर शोधा",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
   "shareButtonLabel": "शेअर करा",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
   "pasteButtonLabel": "पेस्ट करा",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
   "selectAllButtonLabel": "सर्व निवडा",
-  "searchResultsFound": "Search results found",
-  "noResultsFound": "No results found"
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "mr"
 }

@@ -1,150 +1,642 @@
 {
   "scriptCategory": "tall",
+  "@scriptCategory": {
+    "description": "The name of the language's script category (see https://material.io/design/typography/language-support.html#language-categories-reference).",
+    "x-flutter-type": "scriptCategory"
+  },
   "timeOfDayFormat": "H:mm",
+  "@timeOfDayFormat": {
+    "description": "The ICU 'Short Time' pattern, such as 'HH:mm', 'h:mm a', 'H:mm'. See: http://demo.icu-project.org/icu-bin/locexp?d_=en&_=en_US",
+    "x-flutter-type": "icuShortTimePattern"
+  },
   "openAppDrawerTooltip": "નૅવિગેશન મેનૂ ખોલો",
+  "@openAppDrawerTooltip": {
+    "description": "The tooltip for the leading app bar menu (aka 'hamburger') button."
+  },
   "backButtonTooltip": "પાછળ",
-  "closeButtonTooltip": "બંધ કરો",
-  "deleteButtonTooltip": "ડિલીટ કરો",
-  "nextMonthTooltip": "આગલો મહિનો",
-  "previousMonthTooltip": "પાછલો મહિનો",
-  "nextPageTooltip": "આગલું પેજ",
-  "previousPageTooltip": "પાછલું પેજ",
-  "firstPageTooltip": "પહેલું પેજ",
-  "lastPageTooltip": "છેલ્લું પેજ",
-  "showMenuTooltip": "મેનૂ બતાવો",
-  "aboutListTileTitle": "$applicationName વિશે",
-  "licensesPageTitle": "લાઇસન્સ",
-  "pageRowsInfoTitle": "$rowCountમાંથી $firstRow–$lastRow",
-  "pageRowsInfoTitleApproximate": "આશરે $rowCountમાંથી $firstRow–$lastRow",
-  "rowsPerPageTitle": "પેજ દીઠ પંક્તિઓ:",
-  "tabLabel": "$tabCountમાંથી $tabIndex ટૅબ",
-  "selectedRowCountTitleOne": "1 આઇટમ પસંદ કરી",
-  "selectedRowCountTitleOther": "$selectedRowCount આઇટમ પસંદ કરી",
-  "cancelButtonLabel": "રદ કરો",
-  "closeButtonLabel": "બંધ કરો",
-  "continueButtonLabel": "ચાલુ રાખો",
-  "copyButtonLabel": "કૉપિ કરો",
-  "cutButtonLabel": "કાપો",
-  "scanTextButtonLabel": "ટેક્સ્ટ સ્કૅન કરો",
-  "okButtonLabel": "ઓકે",
-  "pasteButtonLabel": "પેસ્ટ કરો",
-  "selectAllButtonLabel": "બધા પસંદ કરો",
-  "viewLicensesButtonLabel": "લાઇસન્સ જુઓ",
-  "anteMeridiemAbbreviation": "AM",
-  "postMeridiemAbbreviation": "PM",
-  "timePickerHourModeAnnouncement": "કલાક પસંદ કરો",
-  "timePickerMinuteModeAnnouncement": "મિનિટ પસંદ કરો",
-  "modalBarrierDismissLabel": "છોડી દો",
-  "signedInLabel": "આમાં સાઇન ઇન કર્યું છે",
-  "hideAccountsLabel": "એકાઉન્ટ છુપાવો",
-  "showAccountsLabel": "એકાઉન્ટ બતાવો",
-  "drawerLabel": "નૅવિગેશન મેનૂ",
-  "popupMenuLabel": "પૉપઅપ મેનૂ",
-  "dialogLabel": "સંવાદ",
-  "alertDialogLabel": "અલર્ટ",
-  "searchFieldLabel": "શોધો",
-  "reorderItemToStart": "પ્રારંભમાં ખસેડો",
-  "reorderItemToEnd": "અંતમાં ખસેડો",
-  "reorderItemUp": "ઉપર ખસેડો",
-  "reorderItemDown": "નીચે ખસેડો",
-  "reorderItemLeft": "ડાબે ખસેડો",
-  "reorderItemRight": "જમણે ખસેડો",
-  "expandedIconTapHint": "સંકુચિત કરો",
-  "collapsedIconTapHint": "વિસ્તૃત કરો",
-  "remainingTextFieldCharacterCountOne": "1 અક્ષર બાકી",
-  "remainingTextFieldCharacterCountOther": "$remainingCount અક્ષર બાકી",
-  "refreshIndicatorSemanticLabel": "રિફ્રેશ કરો",
-  "moreButtonTooltip": "વધુ",
-  "dateSeparator": "/",
-  "dateHelpText": "dd/mm/yyyy",
-  "selectYearSemanticsLabel": "વર્ષ પસંદ કરો",
-  "unspecifiedDate": "તારીખ",
-  "unspecifiedDateRange": "તારીખ રેંજ",
-  "dateInputLabel": "તારીખ દાખલ કરો",
-  "dateRangeStartLabel": "શરૂ કરવાની તારીખ",
-  "dateRangeEndLabel": "સમાપ્તિની તારીખ",
-  "dateRangeStartDateSemanticLabel": "શરૂ કરવાની તારીખ $fullDate",
-  "dateRangeEndDateSemanticLabel": "સમાપ્તિની તારીખ $fullDate",
-  "invalidDateFormatLabel": "અમાન્ય ફોર્મેટ.",
-  "invalidDateRangeLabel": "અમાન્ય રેંજ.",
-  "dateOutOfRangeLabel": "રેંજમાં નથી.",
-  "saveButtonLabel": "સાચવો",
-  "datePickerHelpText": "તારીખ પસંદ કરો",
-  "dateRangePickerHelpText": "રેંજ પસંદ કરો",
-  "calendarModeButtonLabel": "કૅલેન્ડર મોડ પર સ્વિચ કરો",
-  "inputDateModeButtonLabel": "ઇનપુટ મોડ પર સ્વિચ કરો",
-  "timePickerDialHelpText": "સમય પસંદ કરો",
-  "timePickerInputHelpText": "સમય દાખલ કરો",
-  "timePickerHourLabel": "કલાક",
-  "timePickerMinuteLabel": "મિનિટ",
-  "invalidTimeLabel": "માન્ય સમય દાખલ કરો",
-  "dialModeButtonLabel": "ડાયલ પિકર મોડ પર સ્વિચ કરો",
-  "inputTimeModeButtonLabel": "ટેક્સ્ટ ઇનપુટ મોડ પર સ્વિચ કરો",
-  "licensesPackageDetailTextZero": "No licenses",
-  "licensesPackageDetailTextOne": "1 લાઇસન્સ",
-  "licensesPackageDetailTextOther": "$licenseCount લાઇસન્સ",
-  "keyboardKeyAlt": "Alt",
-  "keyboardKeyAltGraph": "AltGr",
-  "keyboardKeyBackspace": "Backspace",
-  "keyboardKeyCapsLock": "Caps Lock",
-  "keyboardKeyChannelDown": "Channel Down",
-  "keyboardKeyChannelUp": "Channel Up",
-  "keyboardKeyControl": "Ctrl",
-  "keyboardKeyDelete": "Del",
-  "keyboardKeyEject": "Eject",
-  "keyboardKeyEnd": "End",
-  "keyboardKeyEscape": "Esc",
-  "keyboardKeyFn": "Fn",
-  "keyboardKeyHome": "Home",
-  "keyboardKeyInsert": "Insert",
-  "keyboardKeyMeta": "Meta",
-  "keyboardKeyNumLock": "Num Lock",
-  "keyboardKeyNumpad1": "Num 1",
-  "keyboardKeyNumpad2": "Num 2",
-  "keyboardKeyNumpad3": "Num 3",
-  "keyboardKeyNumpad4": "Num 4",
-  "keyboardKeyNumpad5": "Num 5",
-  "keyboardKeyNumpad6": "Num 6",
-  "keyboardKeyNumpad7": "Num 7",
-  "keyboardKeyNumpad8": "Num 8",
-  "keyboardKeyNumpad9": "Num 9",
-  "keyboardKeyNumpad0": "Num 0",
-  "keyboardKeyNumpadAdd": "Num +",
-  "keyboardKeyNumpadComma": "Num ,",
-  "keyboardKeyNumpadDecimal": "Num .",
-  "keyboardKeyNumpadDivide": "Num /",
-  "keyboardKeyNumpadEnter": "Num Enter",
-  "keyboardKeyNumpadEqual": "Num =",
-  "keyboardKeyNumpadMultiply": "Num *",
-  "keyboardKeyNumpadParenLeft": "Num (",
-  "keyboardKeyNumpadParenRight": "Num )",
-  "keyboardKeyNumpadSubtract": "Num -",
-  "keyboardKeyPageDown": "PgDown",
-  "keyboardKeyPageUp": "PgUp",
-  "keyboardKeyPower": "Power",
-  "keyboardKeyPowerOff": "Power Off",
-  "keyboardKeyPrintScreen": "Print Screen",
-  "keyboardKeyScrollLock": "Scroll Lock",
-  "keyboardKeySelect": "Select",
-  "keyboardKeySpace": "Space",
-  "keyboardKeyMetaMacOs": "Command",
-  "keyboardKeyMetaWindows": "Win",
-  "menuBarMenuLabel": "મેનૂ બાર મેનૂ",
-  "currentDateLabel": "આજે",
-  "scrimLabel": "સ્ક્રિમ",
-  "bottomSheetLabel": "બોટમ શીટ",
-  "scrimOnTapHint": "$modalRouteContentNameને બંધ કરો",
-  "keyboardKeyShift": "Shift",
-  "expansionTileExpandedHint": "નાની કરવા માટે બે વાર ટૅપ કરો",
-  "expansionTileCollapsedHint": "મોટી કરવા માટે બે વાર ટૅપ કરો",
-  "expansionTileExpandedTapHint": "નાની કરો",
-  "expansionTileCollapsedTapHint": "વધુ વિગતો માટે મોટી કરો",
-  "expandedHint": "નાની કરી",
-  "collapsedHint": "મોટી કરી",
-  "menuDismissLabel": "મેનૂ છોડી દો",
-  "lookUpButtonLabel": "શોધો",
-  "searchWebButtonLabel": "વેબ પર શોધો",
-  "shareButtonLabel": "શેર કરો",
+  "@backButtonTooltip": {
+    "description": "The tooltip for the back button, which closes the current page and returns to the previous one."
+  },
   "clearButtonTooltip": "ટેક્સ્ટ સાફ કરો",
-  "selectedDateLabel": "પસંદ કરેલો"
+  "@clearButtonTooltip": {
+    "description": "The tooltip for the button that clears the text input on the search view."
+  },
+  "closeButtonTooltip": "બંધ કરો",
+  "@closeButtonTooltip": {
+    "description": "The tooltip for the close button, which closes the current page and returns to the previous one."
+  },
+  "deleteButtonTooltip": "ડિલીટ કરો",
+  "@deleteButtonTooltip": {
+    "description": "The tooltip for the delete button of chips."
+  },
+  "moreButtonTooltip": "વધુ",
+  "@moreButtonTooltip": {
+    "description": "The tooltip for the more button in the text selection menu, which shows the overflowing menu items."
+  },
+  "nextMonthTooltip": "આગલો મહિનો",
+  "@nextMonthTooltip": {
+    "description": "The tooltip for the month picker's 'next month' button."
+  },
+  "previousMonthTooltip": "પાછલો મહિનો",
+  "@previousMonthTooltip": {
+    "description": "The tooltip for the month picker's 'previous month' button."
+  },
+  "nextPageTooltip": "આગલું પેજ",
+  "@nextPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the next page of a paginated data table."
+  },
+  "previousPageTooltip": "પાછલું પેજ",
+  "@previousPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the previous page of a paginated data table."
+  },
+  "firstPageTooltip": "પહેલું પેજ",
+  "@firstPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the first page of a paginated data table."
+  },
+  "lastPageTooltip": "છેલ્લું પેજ",
+  "@lastPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the last page of a paginated data table."
+  },
+  "showMenuTooltip": "મેનૂ બતાવો",
+  "@showMenuTooltip": {
+    "description": "The tooltip for the button that shows a popup menu."
+  },
+  "scrimLabel": "સ્ક્રિમ",
+  "@scrimLabel": {
+    "description": "The label for the scrim rendered underneath the content of a bottom sheet (used as the 'modalRouteContentName' of the 'scrimOnTapHint' message)."
+  },
+  "bottomSheetLabel": "બોટમ શીટ",
+  "@bottomSheetLabel": {
+    "description": "The label for a BottomSheet."
+  },
+  "scrimOnTapHint": "$modalRouteContentNameને બંધ કરો",
+  "@scrimOnTapHint": {
+    "description": "The onTapHint for the scrim rendered underneath the content of a modal route (especially a bottom sheet) which users can tap to dismiss the content.",
+    "parameters": "modalRouteContentName"
+  },
+  "aboutListTileTitle": "$applicationName વિશે",
+  "@aboutListTileTitle": {
+    "description": "The default title for the drawer item that shows an about page for the application. The value of $applicationName is the name of the application, like GMail or Chrome.",
+    "parameters": "applicationName"
+  },
+  "licensesPageTitle": "લાઇસન્સ",
+  "@licensesPageTitle": {
+    "description": "The title for the Flutter licenses page."
+  },
+  "licensesPackageDetailTextZero": "કોઈ લાઇસન્સ નથી",
+  "@licensesPackageDetailTextZero": {
+    "optional": true
+  },
+  "licensesPackageDetailTextOne": "1 લાઇસન્સ",
+  "@licensesPackageDetailTextOne": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextTwo": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextFew": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextMany": {
+    "optional": true
+  },
+  "licensesPackageDetailTextOther": "$licenseCount લાઇસન્સ",
+  "@licensesPackageDetailText": {
+    "description": "The subtitle and detail text for a package displayed on the Flutter licenses page. The value of $licenseCount is an integer which indicates the number of licenses the package has.",
+    "plural": "licenseCount"
+  },
+  "pageRowsInfoTitle": "$rowCountમાંથી $firstRow–$lastRow",
+  "@pageRowsInfoTitle": {
+    "description": "The text shown in the footer of a paginated data table when the exact overall row count is known. This message describes an integer range where $firstRow is the index of the start of the range, $lastRow is the index of the end of the range, and $rowCount is the limit of the range. All values are greater than or equal to zero.",
+    "parameters": "firstRow, lastRow, rowCount"
+  },
+  "pageRowsInfoTitleApproximate": "આશરે $rowCountમાંથી $firstRow–$lastRow",
+  "@pageRowsInfoTitleApproximate": {
+    "description": "The text shown in the footer of a paginated data table when the exact overall row count is unknown. This message describes an integer range where $firstRow is the index of the start of the range, $lastRow is the index of the end of the range, and $rowCount is the limit of the range. All values are greater than or equal to zero.",
+    "parameters": "firstRow, lastRow, rowCount"
+  },
+  "rowsPerPageTitle": "પેજ દીઠ પંક્તિઓ:",
+  "@rowsPerPageTitle": {
+    "description": "The caption for the drop-down button on a paginated data table's footer that allows the user to control the number of rows of data per page of the table."
+  },
+  "tabLabel": "$tabCountમાંથી $tabIndex ટૅબ",
+  "@tabLabel": {
+    "description": "The accessibility label used on a tab. This message describes the index of the selected tab and how many tabs there are, e.g. 'Tab 1 of 2'. All values are greater than or equal to one.",
+    "parameters": "tabIndex, tabCount"
+  },
+  "selectedRowCountTitleZero": "કોઈ આઇટમ પસંદ કરેલી નથી.",
+  "@selectedRowCountTitleZero": {
+    "optional": true
+  },
+  "selectedRowCountTitleOne": "1 આઇટમ પસંદ કરી",
+  "@selectedRowCountTitleOne": {
+    "optional": true
+  },
+  "@selectedRowCountTitleTwo": {
+    "optional": true
+  },
+  "@selectedRowCountTitleFew": {
+    "optional": true
+  },
+  "@selectedRowCountTitleMany": {
+    "optional": true
+  },
+  "selectedRowCountTitleOther": "$selectedRowCount આઇટમ પસંદ કરી",
+  "@selectedRowCountTitle": {
+    "description": "The title for the header of a paginated data table when the user is selecting rows. The value of $selectedRowCount is an integer which indicates the number of data table row elements that have been selected.",
+    "plural": "selectedRowCount"
+  },
+  "cancelButtonLabel": "રદ કરો",
+  "@cancelButtonLabel": {
+    "description": "The label for cancel buttons and menu items."
+  },
+  "closeButtonLabel": "બંધ કરો",
+  "@closeButtonLabel": {
+    "description": "The label for close buttons and menu items."
+  },
+  "continueButtonLabel": "ચાલુ રાખો",
+  "@continueButtonLabel": {
+    "description": "The label for continue buttons and menu items."
+  },
+  "copyButtonLabel": "કૉપિ કરો",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
+  "cutButtonLabel": "કાપો",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
+  "scanTextButtonLabel": "ટેક્સ્ટ સ્કૅન કરો",
+  "@scanTextButtonLabel": {
+    "description": "The label for scan text buttons and menu items for starting the insertion of text via OCR."
+  },
+  "lookUpButtonLabel": "શોધો",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
+  "searchWebButtonLabel": "વેબ પર શોધો",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
+  "shareButtonLabel": "શેર કરો",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
+  "okButtonLabel": "ઓકે",
+  "@okButtonLabel": {
+    "description": "The label for OK buttons and menu items."
+  },
+  "pasteButtonLabel": "પેસ્ટ કરો",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
+  "selectAllButtonLabel": "બધા પસંદ કરો",
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "viewLicensesButtonLabel": "લાઇસન્સ જુઓ",
+  "@viewLicensesButtonLabel": {
+    "description": "The label for the button in the about box that leads the user to a list of all licenses that apply to the application."
+  },
+  "anteMeridiemAbbreviation": "સવારે",
+  "@anteMeridiemAbbreviation": {
+    "description": "The abbreviation for ante meridiem (before noon) shown in the time picker. Translations for this abbreviation will only be provided for locales that support it."
+  },
+  "postMeridiemAbbreviation": "પીએમ",
+  "@postMeridiemAbbreviation": {
+    "description": "The abbreviation for post meridiem (after noon) shown in the time picker. Translations for this abbreviation will only be provided for locales that support it."
+  },
+  "timePickerHourModeAnnouncement": "કલાક પસંદ કરો",
+  "@timePickerHourModeAnnouncement": {
+    "description": "The audio announcement made when the time picker dialog is set to hour mode."
+  },
+  "timePickerMinuteModeAnnouncement": "મિનિટ પસંદ કરો",
+  "@timePickerMinuteModeAnnouncement": {
+    "description": "The audio announcement made when the time picker dialog is set to minute mode."
+  },
+  "modalBarrierDismissLabel": "છોડી દો",
+  "@modalBarrierDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for a modal barrier to indicate that a tap dismisses the barrier. A modal barrier can for example be found behind a alert or popup to block user interaction with elements behind it."
+  },
+  "menuDismissLabel": "મેનૂ છોડી દો",
+  "@menuDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for the area around a menu to indicate that a tap dismisses the menu."
+  },
+  "dateSeparator": "/",
+  "@dateSeparator": {
+    "description": "The character string used to separate the parts of a compact date format. For example 'mm/dd/yyyy' has a separator of '/'."
+  },
+  "dateHelpText": "dd/mm/yyyy",
+  "@dateHelpText": {
+    "description": "The help text used on an empty text input date field to indicate the date format being asked for."
+  },
+  "selectYearSemanticsLabel": "વર્ષ પસંદ કરો",
+  "@selectYearSemanticsLabel": {
+    "description": "The accessibility label used to announce when the user has entered the year selection mode in the date picker."
+  },
+  "unspecifiedDate": "તારીખ",
+  "@unspecifiedDate": {
+    "description": "The label used to indicate a date that has not been entered or selected in the date picker."
+  },
+  "unspecifiedDateRange": "તારીખ રેંજ",
+  "@unspecifiedDateRange": {
+    "description": "The label used to indicate a date range that has not been entered or selected in the date range picker."
+  },
+  "dateInputLabel": "તારીખ દાખલ કરો",
+  "@dateInputLabel": {
+    "description": "The label used to describe the input text field used in the date picker."
+  },
+  "dateRangeStartLabel": "શરૂ કરવાની તારીખ",
+  "@dateRangeStartLabel": {
+    "description": "The label used to describe the starting date input text field used in the date range picker."
+  },
+  "dateRangeEndLabel": "સમાપ્તિની તારીખ",
+  "@dateRangeEndLabel": {
+    "description": "The label used to describe the ending date input text field used in the date range picker."
+  },
+  "dateRangeStartDateSemanticLabel": "શરૂ કરવાની તારીખ $fullDate",
+  "@dateRangeStartDateSemanticLabel": {
+    "description": "Accessibility announcement that is used when the user navigates to the selected start date in the date range picker.",
+    "parameters": "$fullDate"
+  },
+  "dateRangeEndDateSemanticLabel": "સમાપ્તિની તારીખ $fullDate",
+  "@dateRangeEndDateSemanticLabel": {
+    "description": "Accessibility announcement that is used when the user navigates to the selected end date in the date range picker.",
+    "parameters": "$fullDate"
+  },
+  "invalidDateFormatLabel": "અમાન્ય ફોર્મેટ.",
+  "@invalidDateFormatLabel": {
+    "description": "Error message displayed to the user when they have entered a text string in an input field of the date picker that is not in a valid date format."
+  },
+  "invalidDateRangeLabel": "અમાન્ય રેંજ.",
+  "@invalidDateRangeLabel": {
+    "description": "Error message displayed to the user when they have entered an invalid date range in the input fields of the date range picker."
+  },
+  "dateOutOfRangeLabel": "રેંજમાં નથી.",
+  "@dateOutOfRangeLabel": {
+    "description": "Error message displayed to the user when they have entered a date that is outside the valid range for the date picker."
+  },
+  "saveButtonLabel": "સાચવો",
+  "@saveButtonLabel": {
+    "description": "Label for a 'Save' button used in full screen dialogs."
+  },
+  "datePickerHelpText": "તારીખ પસંદ કરો",
+  "@datePickerHelpText": {
+    "description": "Label used in the header of the date picker dialog"
+  },
+  "dateRangePickerHelpText": "રેંજ પસંદ કરો",
+  "@dateRangePickerHelpText": {
+    "description": "Label used in the header of the date range picker dialog."
+  },
+  "calendarModeButtonLabel": "કૅલેન્ડર મોડ પર સ્વિચ કરો",
+  "@calendarModeButtonLabel": {
+    "description": "Tooltip used for the calendar mode button of the date pickers."
+  },
+  "inputDateModeButtonLabel": "ઇનપુટ મોડ પર સ્વિચ કરો",
+  "@inputDateModeButtonLabel": {
+    "description": "Tooltip used for the text input mode button of the date pickers."
+  },
+  "timePickerDialHelpText": "સમય પસંદ કરો",
+  "@timePickerDialHelpText": {
+    "description": "Label used in the header of the time picker dialog when using the clock dial to select a time."
+  },
+  "timePickerInputHelpText": "સમય દાખલ કરો",
+  "@timePickerInputHelpText": {
+    "description": "Label used in the header of the time picker dialog when using the text input to enter a time."
+  },
+  "timePickerHourLabel": "કલાક",
+  "@timePickerHourLabel": {
+    "description": "Label indicating the text field for inputting an hour when entering a time."
+  },
+  "timePickerMinuteLabel": "મિનિટ",
+  "@timePickerMinuteLabel": {
+    "description": "Label indicating the text field for inputting a minute when entering a time."
+  },
+  "invalidTimeLabel": "માન્ય સમય દાખલ કરો",
+  "@invalidTimeLabel": {
+    "description": "Error message displayed to the user when they have entered an invalid time."
+  },
+  "dialModeButtonLabel": "ડાયલ પિકર મોડ પર સ્વિચ કરો",
+  "@dialModeButtonLabel": {
+    "description": "Tooltip used for the clock dial mode button of the time picker."
+  },
+  "inputTimeModeButtonLabel": "ટેક્સ્ટ ઇનપુટ મોડ પર સ્વિચ કરો",
+  "@inputTimeModeButtonLabel": {
+    "description": "Tooltip used for the text input mode button of the time picker."
+  },
+  "signedInLabel": "આમાં સાઇન ઇન કર્યું છે",
+  "@signedInLabel": {
+    "description": "The accessibility label used to indicate which account is signed in, in a UserAccountsDrawerHeader, when the accessibility user navigates the UI. This phrase serves as an adjective with respect to the user. The phrase indicates that the user is currently signed in."
+  },
+  "hideAccountsLabel": "એકાઉન્ટ છુપાવો",
+  "@hideAccountsLabel": {
+    "description": "The accessibility label used for the button on a UserAccountsDrawerHeader that hides the list of accounts."
+  },
+  "showAccountsLabel": "એકાઉન્ટ બતાવો",
+  "@showAccountsLabel": {
+    "description": "The accessibility label used for the button on a UserAccountsDrawerHeader that shows the list of accounts."
+  },
+  "drawerLabel": "નૅવિગેશન મેનૂ",
+  "@drawerLabel": {
+    "description": "The audio announcement made when the Drawer is opened."
+  },
+  "menuBarMenuLabel": "મેનૂ બાર મેનૂ",
+  "@menuBarMenuLabel": {
+    "description": "The audio announcement made when a MenuBarMenu is opened."
+  },
+  "popupMenuLabel": "પૉપઅપ મેનૂ",
+  "@popupMenuLabel": {
+    "description": "The audio announcement made when a PopupMenu is opened."
+  },
+  "dialogLabel": "સંવાદ",
+  "@dialogLabel": {
+    "description": "The audio announcement made when a Dialog is opened."
+  },
+  "alertDialogLabel": "અલર્ટ",
+  "@alertDialogLabel": {
+    "description": "The audio announcement made when an AlertDialog is opened."
+  },
+  "searchFieldLabel": "શોધો",
+  "@searchFieldLabel": {
+    "description": "Label indicating that a text field is a search field. This will be used as a hint text in the text field."
+  },
+  "currentDateLabel": "આજે",
+  "@currentDateLabel": {
+    "description": "Label indicating that the focused date is the current date."
+  },
+  "selectedDateLabel": "પસંદ કરેલો",
+  "@selectedDateLabel": {
+    "description": "The semantics label to describe the selected date in the calendar picker invoked using [showDatePicker]."
+  },
+  "reorderItemToStart": "પ્રારંભમાં ખસેડો",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
+  "reorderItemToEnd": "અંતમાં ખસેડો",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
+  "reorderItemUp": "ઉપર ખસેડો",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
+  "reorderItemDown": "નીચે ખસેડો",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
+  "reorderItemLeft": "ડાબે ખસેડો",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
+  "reorderItemRight": "જમણે ખસેડો",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "expandedIconTapHint": "સંકુચિત કરો",
+  "@expandedIconTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpandIcon toggle button is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "collapsedIconTapHint": "વિસ્તૃત કરો",
+  "@collapsedIconTapHint": {
+    "description": "The verb which describes what happens when a collapsed ExpandIcon toggle button is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedHint": "નાની કરવા માટે બે વાર ટૅપ કરો",
+  "@expansionTileExpandedHint": {
+    "description": "The verb which describes the tap action on an expanded ExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the collapsedHint string which describes the action to be performed on an expanded ExpansionTile. In the case of US english, this would be 'Expanded\n double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedHint": "મોટી કરવા માટે બે વાર ટૅપ કરો",
+  "@expansionTileCollapsedHint": {
+    "description": "The verb which describes the tap action on a collapsed ExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the expandedHint string which describes the action to be performed on a collapsed ExpansionTile. In the case of US english, this would be 'Collapsed\n double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedTapHint": "નાની કરો",
+  "@expansionTileExpandedTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedTapHint": "વધુ વિગતો માટે મોટી કરો",
+  "@expansionTileCollapsedTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand for more details.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expandedHint": "નાની કરી",
+  "@expandedHint": {
+    "description": "The verb which describes the ExpansionTile state when an expanded ExpansionTile is pressed."
+  },
+  "collapsedHint": "મોટી કરી",
+  "@collapsedHint": {
+    "description": "The verb which describes the ExpansionTile state when a collapsed ExpansionTile is pressed."
+  },
+  "remainingTextFieldCharacterCountZero": "કોઈ અક્ષરો બાકી નથી",
+  "@remainingTextFieldCharacterCountZero": {
+    "optional": true
+  },
+  "remainingTextFieldCharacterCountOne": "1 અક્ષર બાકી",
+  "@remainingTextFieldCharacterCountOne": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountTwo": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountFew": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountMany": {
+    "optional": true
+  },
+  "remainingTextFieldCharacterCountOther": "$remainingCount અક્ષર બાકી",
+  "@remainingTextFieldCharacterCount": {
+    "description": "The label for the TextField's character counter. remainingCharacters is a integer representing how many more characters the user can type into the text field before using up a given budget. All values are greater than or equal to zero.",
+    "plural": "remainingCount"
+  },
+  "refreshIndicatorSemanticLabel": "રિફ્રેશ કરો",
+  "@refreshIndicatorSemanticLabel": {
+    "description": "The verb which describes what happens when a RefreshIndicator is displayed on screen.  This is used by TalkBack on Android to announce that a refresh is happening."
+  },
+  "keyboardKeyAlt": "વૈકલ્પિક",
+  "@keyboardKeyAlt": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Alt' (alt) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyAltGraph": "AltGrkeyboard- key- name",
+  "@keyboardKeyAltGraph": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'AltGr' (altGraph) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyBackspace": "બેકસ્પેસ",
+  "@keyboardKeyBackspace": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Backspace' (backspace) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyCapsLock": "કેપ્સ લોક",
+  "@keyboardKeyCapsLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Caps Lock' (capsLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyChannelDown": "ચેનલ ડાઉન",
+  "@keyboardKeyChannelDown": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Channel Down' (channelDown) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyChannelUp": "ચેનલ ઉપર",
+  "@keyboardKeyChannelUp": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Channel Up' (channelUp) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyControl": "Ctrl કી",
+  "@keyboardKeyControl": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Ctrl' (control) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyDelete": "ડેલ",
+  "@keyboardKeyDelete": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Del' (delete) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEject": "બહાર કાઢો",
+  "@keyboardKeyEject": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Eject' (eject) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEnd": "અંત",
+  "@keyboardKeyEnd": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'End' (end) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEscape": "EscLanguage",
+  "@keyboardKeyEscape": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Esc' (escape) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyFn": "એફએન",
+  "@keyboardKeyFn": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Fn' (fn) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyHome": "ઘર",
+  "@keyboardKeyHome": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Home' (home) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyInsert": "દાખલ કરો",
+  "@keyboardKeyInsert": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Insert' (insert) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyMeta": "મેટા",
+  "@keyboardKeyMeta": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Meta' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on non-macOS and non-Windows hosts.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a Windows logo on non-macOS keyboards."
+  },
+  "keyboardKeyMetaMacOs": "આદેશ",
+  "@keyboardKeyMetaMacOs": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Command' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on a macOS host.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a ⌘ symbol on macOS keyboards."
+  },
+  "keyboardKeyMetaWindows": "જીત",
+  "@keyboardKeyMetaWindows": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Windows' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on a Windows host.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a Windows logo on keyboards."
+  },
+  "keyboardKeyNumLock": "નંબર લોક",
+  "@keyboardKeyNumLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num Lock' (numLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyNumpad1": "સંખ્યા ૧",
+  "@keyboardKeyNumpad1": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 1' (numpad1) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '1', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad2": "સંખ્યા 2",
+  "@keyboardKeyNumpad2": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 2' (numpad2) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '2', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad3": "સંખ્યા ૩",
+  "@keyboardKeyNumpad3": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 3' (numpad3) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '3', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad4": "સંખ્યા ૪",
+  "@keyboardKeyNumpad4": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 4' (numpad4) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '4', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad5": "સંખ્યા ૫",
+  "@keyboardKeyNumpad5": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 5' (numpad5) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '5', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad6": "સંખ્યા 6",
+  "@keyboardKeyNumpad6": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 6' (numpad6) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '6', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad7": "સંખ્યા ૭",
+  "@keyboardKeyNumpad7": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 7' (numpad7) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '7', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad8": "સંખ્યા 8",
+  "@keyboardKeyNumpad8": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 8' (numpad8) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '8', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad9": "સંખ્યા 9",
+  "@keyboardKeyNumpad9": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 9' (numpad9) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '9', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad0": "સંખ્યા ૦",
+  "@keyboardKeyNumpad0": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 0' (numpad0) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '0', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadAdd": "સંખ્યા +",
+  "@keyboardKeyNumpadAdd": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num +' (numpadAdd) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '+', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadComma": "સંખ્યા,",
+  "@keyboardKeyNumpadComma": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num ,' (numpadComma) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular ',', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadDecimal": "સંખ્યા.",
+  "@keyboardKeyNumpadDecimal": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num .' (numpadDecimal) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '.', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadDivide": "સંખ્યા /",
+  "@keyboardKeyNumpadDivide": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num /' (numpadDivide) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '/', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadEnter": "નંબર એન્ટર",
+  "@keyboardKeyNumpadEnter": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num Enter' (numpadEnter) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular Enter key, but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadEqual": "સંખ્યા =",
+  "@keyboardKeyNumpadEqual": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num =' (numpadEqual) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '=', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadMultiply": "સંખ્યા *",
+  "@keyboardKeyNumpadMultiply": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num *' (numpadMultiply) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '*', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadParenLeft": "સંખ્યા (",
+  "@keyboardKeyNumpadParenLeft": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num (' (numpadParenLeft) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '(', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadParenRight": "સંખ્યા)",
+  "@keyboardKeyNumpadParenRight": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num )' (numpadParenRight) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular ')', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadSubtract": "સંખ્યા -",
+  "@keyboardKeyNumpadSubtract": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num -' (numpadSubtract) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '-', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyPageDown": "PgDownkeyboard- key- name",
+  "@keyboardKeyPageDown": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'PgDown' (pageDown) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyPageUp": "PgUpGenericName",
+  "@keyboardKeyPageUp": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'PgUp' (pageUp) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyPower": "શક્તિ",
+  "@keyboardKeyPower": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Power' (power) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. The key typically turns the computer off and on."
+  },
+  "keyboardKeyPowerOff": "પાવર બંધ",
+  "@keyboardKeyPowerOff": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Power Off' (powerOff) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. The key typically turns off the computer."
+  },
+  "keyboardKeyPrintScreen": "પ્રિન્ટ સ્ક્રીન",
+  "@keyboardKeyPrintScreen": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Print Screen' (printScreen) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyScrollLock": "સ્ક્રોલ લોક",
+  "@keyboardKeyScrollLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Scroll Lock' (scrollLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeySelect": "પસંદ કરો",
+  "@keyboardKeySelect": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Select' (select) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyShift": "શિફ્ટ",
+  "@keyboardKeyShift": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Shift' (shift) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is the shift modifier key on the left or right sides of the keyboard."
+  },
+  "keyboardKeySpace": "જગ્યા",
+  "@keyboardKeySpace": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Space' (space) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is the space bar key."
+  },
+  "@@locale": "gu"
 }

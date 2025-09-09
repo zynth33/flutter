@@ -1,17 +1,63 @@
 {
   "reorderItemToStart": "തുടക്കത്തിലേക്ക് പോവുക",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
   "reorderItemToEnd": "അവസാന ഭാഗത്തേക്ക് പോവുക",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
   "reorderItemUp": "മുകളിലോട്ട് നീക്കുക",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
   "reorderItemDown": "താഴോട്ട് നീക്കുക",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
   "reorderItemLeft": "ഇടത്തോട്ട് നീക്കുക",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
   "reorderItemRight": "വലത്തോട്ട് നീക്കുക",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "തിരയൽ ഫലങ്ങൾ കണ്ടെത്തി",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "ഫലങ്ങളൊന്നും കണ്ടെത്തിയില്ല",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
   "copyButtonLabel": "പകർത്തുക",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
   "cutButtonLabel": "മുറിക്കുക",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
   "lookUpButtonLabel": "മുകളിലേക്ക് നോക്കുക",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
   "searchWebButtonLabel": "വെബിൽ തിരയുക",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
   "shareButtonLabel": "പങ്കിടുക",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
   "pasteButtonLabel": "ഒട്ടിക്കുക",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
   "selectAllButtonLabel": "എല്ലാം തിരഞ്ഞെടുക്കുക",
-  "searchResultsFound": "Search results found",
-  "noResultsFound": "No results found"
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "ml"
 }

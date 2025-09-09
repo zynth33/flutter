@@ -1,17 +1,63 @@
 {
   "reorderItemToStart": "Əvvələ köçürün",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
   "reorderItemToEnd": "Sona köçürün",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
   "reorderItemUp": "Yuxarı köçürün",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
   "reorderItemDown": "Aşağı köçürün",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
   "reorderItemLeft": "Sola köçürün",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
   "reorderItemRight": "Sağa köçürün",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "Axtarış nəticələri tapıldı",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "Heç bir nəticə tapılmadı",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
   "copyButtonLabel": "Kopyalayın",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
   "cutButtonLabel": "Kəsin",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
   "lookUpButtonLabel": "Axtarın",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
   "searchWebButtonLabel": "Vebdə axtarın",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
   "shareButtonLabel": "Paylaşın",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
   "pasteButtonLabel": "Yerləşdirin",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
   "selectAllButtonLabel": "Hamısını seçin",
-  "searchResultsFound": "Search results found",
-  "noResultsFound": "No results found"
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "az"
 }

@@ -1,17 +1,63 @@
 {
   "reorderItemToStart": "ආරම්භය වෙත යන්න",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
   "reorderItemToEnd": "අවසානයට යන්න",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
   "reorderItemUp": "ඉහළට ගෙන යන්න",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
   "reorderItemDown": "පහළට ගෙන යන්න",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
   "reorderItemLeft": "වමට ගෙන යන්න",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
   "reorderItemRight": "දකුණට ගෙන යන්න",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "සෙවුම් ප්‍රතිඵල හමු විය",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "ප්‍රතිඵල හමු නොවීය",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
   "copyButtonLabel": "පිටපත් කරන්න",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
   "cutButtonLabel": "කපන්න",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
   "lookUpButtonLabel": "උඩ බලන්න",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
   "searchWebButtonLabel": "වෙබය සොයන්න",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
   "shareButtonLabel": "බෙදා ගන්න",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
   "pasteButtonLabel": "අලවන්න",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
   "selectAllButtonLabel": "සියල්ල තෝරන්න",
-  "searchResultsFound": "Search results found",
-  "noResultsFound": "No results found"
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "si"
 }

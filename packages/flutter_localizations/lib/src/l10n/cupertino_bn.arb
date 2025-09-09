@@ -1,39 +1,217 @@
 {
+  "@datePickerHourSemanticsLabelZero": {
+    "optional": true
+  },
   "datePickerHourSemanticsLabelOne": "$hourটা বাজে",
+  "@datePickerHourSemanticsLabelOne": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelTwo": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelFew": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelMany": {
+    "optional": true
+  },
   "datePickerHourSemanticsLabelOther": "$hourটা বাজে",
+  "@datePickerHourSemanticsLabel": {
+    "description": "Accessibility announcement for the selected hour on a time picker such as '5 o'clock' or '5点'",
+    "plural": "hour"
+  },
+  "@datePickerMinuteSemanticsLabelZero": {
+    "optional": true
+  },
   "datePickerMinuteSemanticsLabelOne": "১ মিনিট",
+  "@datePickerMinuteSemanticsLabelOne": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelTwo": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelFew": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelMany": {
+    "optional": true
+  },
   "datePickerMinuteSemanticsLabelOther": "$minute মিনিট",
-  "datePickerDateOrder": "mdy",
-  "datePickerDateTimeOrder": "date_time_dayPeriod",
-  "anteMeridiemAbbreviation": "AM",
-  "postMeridiemAbbreviation": "PM",
+  "@datePickerMinuteSemanticsLabel": {
+    "description": "Accessibility announcement for the selected minute on a time picker such as '15 minutes' or '15分'",
+    "plural": "minute"
+  },
+  "datePickerDateOrder": "এমডিওয়াই",
+  "@datePickerDateOrder": {
+    "description": "Choose a standard order for the locale to arrange day, month and year in a date. Do not transliterate the abbreviations themselves. The only options are dmy, mdy, ymd and ydm. For instance, in French, use dmy (for day month year) but do not translate into jma (for jour mois année). "
+  },
+  "datePickerDateTimeOrder": "তারিখ_সময়_দিনকাল",
+  "@datePickerDateTimeOrder": {
+    "description": "Choose a standard order for the locale to arrange date, time and am/pm in a datetime. Do not transliterate the choices themselves. The only options are date_time_dayPeriod, date_dayPeriod_time, time_dayPeriod_date and dayPeriod_time_date where 'dayPeriod' is am/pm. You can ignore the position of dayPeriod if the locale uses 24h time only. For instance, in French, use date_time_dayPeriod, but do not translate into date_heure_périodeDuJour or some such."
+  },
+  "anteMeridiemAbbreviation": "সকাল",
+  "@anteMeridiemAbbreviation": {
+    "description": "The abbreviation for ante meridiem (before noon) shown in the time picker when it's not using the 24h format. Reference the text iOS uses such as in the iOS clock app."
+  },
+  "postMeridiemAbbreviation": "বিকেল",
+  "@postMeridiemAbbreviation": {
+    "description": "The abbreviation for post meridiem (after noon) shown in the time picker when it's not using the 24h format. Reference the text iOS uses such as in the iOS clock app."
+  },
   "todayLabel": "আজ",
+  "@todayLabel": {
+    "description": "A label shown in the date picker when the date is today."
+  },
   "alertDialogLabel": "সতর্কতা",
-  "timerPickerHourLabelOne": "ঘণ্টা",
-  "timerPickerHourLabelOther": "ঘণ্টা",
-  "timerPickerMinuteLabelOne": "মিনিট।",
-  "timerPickerMinuteLabelOther": "মিনিট।",
-  "timerPickerSecondLabelOne": "সেকেন্ড।",
-  "timerPickerSecondLabelOther": "সেকেন্ড।",
-  "cutButtonLabel": "কাট করুন",
-  "copyButtonLabel": "কপি করুন",
-  "pasteButtonLabel": "পেস্ট করুন",
-  "clearButtonLabel": "মুছুন",
-  "selectAllButtonLabel": "সব বেছে নিন",
+  "@alertDialogLabel": {
+    "description": "The accessibility audio announcement made when an iOS style alert dialog is opened."
+  },
   "tabSemanticsLabel": "$tabCount-এর মধ্যে $tabIndex নম্বর ট্যাব",
-  "modalBarrierDismissLabel": "খারিজ করুন",
-  "searchTextFieldPlaceholderLabel": "সার্চ করুন",
-  "noSpellCheckReplacementsLabel": "কোনও বিকল্প বানান দেখানো হয়নি",
-  "menuDismissLabel": "বাতিল করার মেনু",
+  "@tabSemanticsLabel": {
+    "description": "The accessibility label used on a tab. This message describes the index of the selected tab and how many tabs there are, e.g. 'tab, 1 of 2'. All values are greater than or equal to one.",
+    "parameters": "tabIndex, tabCount"
+  },
+  "@timerPickerHourLabelZero": {
+    "optional": true
+  },
+  "timerPickerHourLabelOne": "ঘণ্টা",
+  "@timerPickerHourLabelOne": {
+    "optional": true
+  },
+  "@timerPickerHourLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerHourLabelFew": {
+    "optional": true
+  },
+  "@timerPickerHourLabelMany": {
+    "optional": true
+  },
+  "timerPickerHourLabelOther": "ঘণ্টা",
+  "@timerPickerHourLabel": {
+    "description": "The label adjacent to an hour integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "hour"
+  },
+  "@timerPickerMinuteLabelZero": {
+    "optional": true
+  },
+  "timerPickerMinuteLabelOne": "মিনিট।",
+  "@timerPickerMinuteLabelOne": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelFew": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelMany": {
+    "optional": true
+  },
+  "timerPickerMinuteLabelOther": "মিনিট।",
+  "@timerPickerMinuteLabel": {
+    "description": "The label adjacent to a minute integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "minute"
+  },
+  "@timerPickerSecondLabelZero": {
+    "optional": true
+  },
+  "timerPickerSecondLabelOne": "সেকেন্ড।",
+  "@timerPickerSecondLabelOne": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelFew": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelMany": {
+    "optional": true
+  },
+  "timerPickerSecondLabelOther": "সেকেন্ড।",
+  "@timerPickerSecondLabel": {
+    "description": "The label adjacent to a second integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "second"
+  },
+  "cutButtonLabel": "কাট করুন",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "copyButtonLabel": "কপি করুন",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "pasteButtonLabel": "পেস্ট করুন",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "clearButtonLabel": "মুছুন",
+  "@clearButtonLabel": {
+    "description": "The label for clear buttons and menu items."
+  },
+  "selectAllButtonLabel": "সব বেছে নিন",
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
   "lookUpButtonLabel": "লুক-আপ",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items on iOS."
+  },
   "searchWebButtonLabel": "ওয়েবে সার্চ করুন",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items on iOS."
+  },
   "shareButtonLabel": "শেয়ার করুন...",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items on iOS."
+  },
+  "noSpellCheckReplacementsLabel": "কোনও বিকল্প বানান দেখানো হয়নি",
+  "@noSpellCheckReplacementsLabel": {
+    "description": "The label shown in the text selection context menu on iOS when a misspelled word is tapped but the spell checker found no reasonable fixes for it."
+  },
+  "searchTextFieldPlaceholderLabel": "সার্চ করুন",
+  "@searchTextFieldPlaceholderLabel": {
+    "description": "The default placeholder label used in an iOS styled search bar."
+  },
+  "modalBarrierDismissLabel": "খারিজ করুন",
+  "@modalBarrierDismissLabel": {
+    "description": "Label read out by accessibility tools (VoiceOver) for a modal barrier to indicate that a tap dismisses the barrier. A modal barrier can, for example, be found behind an alert or popup to block user interaction with elements behind it."
+  },
+  "menuDismissLabel": "বাতিল করার মেনু",
+  "@menuDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for the area around a menu to indicate that a tap dismisses the menu."
+  },
   "cancelButtonLabel": "বাতিল করুন",
+  "@cancelButtonLabel": {
+    "description": "Label for the cancel button in modal views."
+  },
   "backButtonLabel": "ফিরে যান",
-  "expansionTileExpandedHint": "double tap to collapse",
-  "expansionTileCollapsedHint": "double tap to expand",
-  "expansionTileExpandedTapHint": "Collapse",
-  "expansionTileCollapsedTapHint": "Expand for more details",
-  "expandedHint": "Collapsed",
-  "collapsedHint": "Expanded"
+  "@backButtonLabel": {
+    "description": "Label for the back button. Used as the semantic label for the back button in CupertinoNavigationBar and CupertinoSliverNavigationBar and as a fallback display when the previous page title is truncated."
+  },
+  "expansionTileExpandedHint": "সঙ্কুচিত করতে ডবল ট্যাপ করুন",
+  "@expansionTileExpandedHint": {
+    "description": "The verb which describes the tap action on an expanded CupertinoExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the collapsedHint string which describes the action to be performed on an expanded CupertinoExpansionTile. In the case of US english, this would be 'Expanded\n double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedHint": "প্রসারিত করতে দুবার আলতো চাপুন",
+  "@expansionTileCollapsedHint": {
+    "description": "The verb which describes the tap action on a collapsed CupertinoExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the expandedHint string which describes the action to be performed on a collapsed CupertinoExpansionTile. In the case of US english, this would be 'Collapsed\n double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedTapHint": "সঙ্কুচিত করুন",
+  "@expansionTileExpandedTapHint": {
+    "description": "The verb which describes what happens when an expanded CupertinoExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedTapHint": "আরও বিস্তারিত জানার জন্য প্রসারিত করুন",
+  "@expansionTileCollapsedTapHint": {
+    "description": "The verb which describes what happens when an expanded CupertinoExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand for more details.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expandedHint": "সঙ্কুচিত",
+  "@expandedHint": {
+    "description": "The verb which describes the CupertinoExpansionTile state when an expanded CupertinoExpansionTile is pressed."
+  },
+  "collapsedHint": "সম্প্রসারিত",
+  "@collapsedHint": {
+    "description": "The verb which describes the CupertinoExpansionTile state when a collapsed CupertinoExpansionTile is pressed."
+  },
+  "@@locale": "bn"
 }

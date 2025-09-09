@@ -23,6 +23,576 @@ import '../cupertino_localizations.dart';
 // TODO(goderbauer): Extend the generator to properly format the output.
 // dart format off
 
+/// The translations for Abkhazian (`ab`).
+class CupertinoLocalizationAb extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Abkhazian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAb({
+    super.localeName = 'ab',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Агәҭынчымра';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АҞАЗАРА';
+
+  @override
+  String get backButtonLabel => 'Шьҭахьҟа аара';
+
+  @override
+  String get cancelButtonLabel => 'Аԥыхра';
+
+  @override
+  String get clearButtonLabel => 'Аилкаара';
+
+  @override
+  String get collapsedHint => 'Инарҭбаау';
+
+  @override
+  String get copyButtonLabel => 'Ақәҭыхра';
+
+  @override
+  String get cutButtonLabel => 'Аԥҟара';
+
+  @override
+  String get datePickerDateOrderString => 'мды';
+
+  @override
+  String get datePickerDateTimeOrderString => 'арыцхә_аамҭа_амшАамҭа';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$асааҭ';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$асааҭ';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Минуҭк';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$минуҭ минуҭ';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Еилаҳаз';
+
+  @override
+  String get expansionTileCollapsedHint => 'Арҭбааразы ҩынтә ақәыӷәӷәара';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Еиҳаны адыррақәа рзы еиҵыхтәуп';
+
+  @override
+  String get expansionTileExpandedHint => 'Ҩынтә ақәыӷәӷәара аилабгаразы';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ахыбгалара';
+
+  @override
+  String get lookUpButtonLabel => 'Аҩада аԥшра';
+
+  @override
+  String get menuDismissLabel => 'Амениу аԥыхра';
+
+  @override
+  String get modalBarrierDismissLabel => 'Аушьҭра';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Аԥсахрақәа ԥшааӡам';
+
+  @override
+  String get pasteButtonLabel => 'Аҷабра';
+
+  @override
+  String get postMeridiemAbbreviation => 'Аԥыза-министр';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Аԥшаара';
+
+  @override
+  String get searchWebButtonLabel => 'Ауеб аԥшаара';
+
+  @override
+  String get selectAllButtonLabel => 'Зегь алхтәуп';
+
+  @override
+  String get shareButtonLabel => 'Ашара...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Аҭаӡҩыра $ҭаӡҩыраИндекс $ҭаӡҩыраԥхьаӡара';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'асааҭ';
+
+  @override
+  String get timerPickerHourLabelOther => 'асааҭқәа';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Иахьа';
+}
+
+/// The translations for Achinese (`ace`).
+class CupertinoLocalizationAce extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Achinese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAce({
+    super.localeName = 'ace',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Peuingat';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ADALAH';
+
+  @override
+  String get backButtonLabel => 'Balek';
+
+  @override
+  String get cancelButtonLabel => 'batai';
+
+  @override
+  String get clearButtonLabel => 'Klir';
+
+  @override
+  String get collapsedHint => 'Dipeuluwah';
+
+  @override
+  String get copyButtonLabel => 'Salen';
+
+  @override
+  String get cutButtonLabel => 'Koeh';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggai_watee_uroePeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jeum poh';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jeum poh';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minet';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtoh';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap dua goe keu peuluwah';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Peuluwah keu leubeh jeulaih .';
+
+  @override
+  String get expansionTileExpandedHint => 'tap dua kali keu rhet';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Reubah';
+
+  @override
+  String get lookUpButtonLabel => 'Neu kalon u ateuh';
+
+  @override
+  String get menuDismissLabel => 'Peutheun menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Bubar';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Hana Meuteumeung Peugantoe';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Mita';
+
+  @override
+  String get searchWebButtonLabel => 'Neumita lam Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pileh Mandum';
+
+  @override
+  String get shareButtonLabel => 'Bagi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekstab nibak $hitongantab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jeum';
+
+  @override
+  String get timerPickerHourLabelOther => 'jeum';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Uronyo';
+}
+
+/// The translations for Acoli (`ach`).
+class CupertinoLocalizationAch extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Acoli.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAch({
+    super.localeName = 'ach',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Bedo ma ingeyo';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AN';
+
+  @override
+  String get backButtonLabel => 'Cen';
+
+  @override
+  String get cancelButtonLabel => 'Ngolo';
+
+  @override
+  String get clearButtonLabel => 'Niango yot';
+
+  @override
+  String get collapsedHint => 'ki medo';
+
+  @override
+  String get copyButtonLabel => 'Kwany';
+
+  @override
+  String get cutButtonLabel => "Ka m'ongol";
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'nino dwe_kare_nino';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$cawa me dyeceng';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$cawa me dyeceng';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'dakika 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$dakika dakika';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Opoto piny';
+
+  @override
+  String get expansionTileCollapsedHint => 'dii tyen aryo me medo';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Med pi ngec mukene';
+
+  @override
+  String get expansionTileExpandedHint => 'dii tyen aryo me juku';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Poto';
+
+  @override
+  String get lookUpButtonLabel => 'Nen malo';
+
+  @override
+  String get menuDismissLabel => 'Kwanyo menu ni';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ryemo';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Pe kinongo gin mo ma twero loko ne';
+
+  @override
+  String get pasteButtonLabel => 'Cod';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Moyo';
+
+  @override
+  String get searchWebButtonLabel => 'Yeny i intanet';
+
+  @override
+  String get selectAllButtonLabel => 'Yer weng';
+
+  @override
+  String get shareButtonLabel => 'Ribo...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'cawa';
+
+  @override
+  String get timerPickerHourLabelOther => 'cawa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'dakika.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'dakika.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ceken.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ceken.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Tin';
+}
+
 /// The translations for Afrikaans (`af`).
 class CupertinoLocalizationAf extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Afrikaans.
@@ -57,7 +627,7 @@ class CupertinoLocalizationAf extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Vee uit';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Uitgebrei';
 
   @override
   String get copyButtonLabel => 'Kopieer';
@@ -69,7 +639,7 @@ class CupertinoLocalizationAf extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_tyd_dagPeriode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -108,19 +678,19 @@ class CupertinoLocalizationAf extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Ineengestort';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dubbeltik om uit te brei';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Vou uit vir meer besonderhede';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dubbeltik om in te vou';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Ineenstorting';
 
   @override
   String get lookUpButtonLabel => 'Kyk op';
@@ -213,6 +783,386 @@ class CupertinoLocalizationAf extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Vandag';
 }
 
+/// The translations for Akan (`ak`).
+class CupertinoLocalizationAk extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Akan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAk({
+    super.localeName = 'ak',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Nkaebɔ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'YƐ';
+
+  @override
+  String get backButtonLabel => 'Akyire';
+
+  @override
+  String get cancelButtonLabel => 'Twam';
+
+  @override
+  String get clearButtonLabel => 'Wann';
+
+  @override
+  String get collapsedHint => 'Wɔatrɛw mu';
+
+  @override
+  String get copyButtonLabel => 'Kɔpi';
+
+  @override
+  String get cutButtonLabel => 'Twa';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_bere_daPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$dɔnhwerew dɔnhwerew';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$dɔnhwerew dɔnhwerew';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Simma 1 na ɛyɛ';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$simma simma simma';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Wɔabubu';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap mmɔho abien na woatrɛw mu';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Trɛw mu na woanya nsɛm pii';
+
+  @override
+  String get expansionTileExpandedHint => 'tap mmɔho abien na ama ahwe ase';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Gu';
+
+  @override
+  String get lookUpButtonLabel => 'Hwɛ Ɔsoro';
+
+  @override
+  String get menuDismissLabel => 'Yi menu no fi hɔ';
+
+  @override
+  String get modalBarrierDismissLabel => 'Po';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Wonhuu Nneɛma Biara a Wɔde Si ananmu';
+
+  @override
+  String get pasteButtonLabel => 'Paste a wɔde hyɛ mu';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM na ɛyɛ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Hwehwɛ';
+
+  @override
+  String get searchWebButtonLabel => 'Hwehwɛ Wɛbsaet so';
+
+  @override
+  String get selectAllButtonLabel => 'Paw Ne Nyinaa';
+
+  @override
+  String get shareButtonLabel => 'Kyɛ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex a ɛwɔ $tabCount mu';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'dɔnhwere';
+
+  @override
+  String get timerPickerHourLabelOther => 'nnɔnhwere';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'nkyekyɛm.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'nkyekyɛm.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ɛnnɛ';
+}
+
+/// The translations for Alur (`alz`).
+class CupertinoLocalizationAlz extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Alur.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAlz({
+    super.localeName = 'alz',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Nger';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AN';
+
+  @override
+  String get backButtonLabel => 'Dwogo';
+
+  @override
+  String get cancelButtonLabel => 'ngol';
+
+  @override
+  String get clearButtonLabel => 'Maleng';
+
+  @override
+  String get collapsedHint => 'Medu';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Ngol';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'nindo_sawa_nindo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$saa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$saa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Dakika 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$dakika dakika';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Podho';
+
+  @override
+  String get expansionTileCollapsedHint => 'dii wang aryo mi medo';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Med pi lembe mukende';
+
+  @override
+  String get expansionTileExpandedHint => 'dii wang aryo mi turo';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Podho';
+
+  @override
+  String get lookUpButtonLabel => 'Nen malu';
+
+  @override
+  String get menuDismissLabel => 'Wek menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ryem';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Junwango ngo piny mukende';
+
+  @override
+  String get pasteButtonLabel => 'Med';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Sayo';
+
+  @override
+  String get searchWebButtonLabel => 'Sayu i Web';
+
+  @override
+  String get selectAllButtonLabel => 'Yer zo';
+
+  @override
+  String get shareButtonLabel => 'Poki...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'sawa';
+
+  @override
+  String get timerPickerHourLabelOther => 'sawa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => '10.';
+
+  @override
+  String get timerPickerMinuteLabelOther => '10.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Tin';
+}
+
 /// The translations for Amharic (`am`).
 class CupertinoLocalizationAm extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Amharic.
@@ -247,7 +1197,7 @@ class CupertinoLocalizationAm extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'አጽዳ';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ተስፋፋ';
 
   @override
   String get copyButtonLabel => 'ቅዳ';
@@ -259,7 +1209,7 @@ class CupertinoLocalizationAm extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'የቀን_ጊዜ_ቀን';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -298,19 +1248,19 @@ class CupertinoLocalizationAm extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ወድቋል';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ለማስፋት ሁለቴ መታ ያድርጉ';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ለተጨማሪ ዝርዝሮች ይዘርጉ';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ለማፍረስ ሁለቴ መታ ያድርጉ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ሰብስብ';
 
   @override
   String get lookUpButtonLabel => 'ይመልከቱ';
@@ -437,7 +1387,7 @@ class CupertinoLocalizationAr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'محو';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'موسعة';
 
   @override
   String get copyButtonLabel => 'نسخ';
@@ -449,7 +1399,7 @@ class CupertinoLocalizationAr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'فترة التاريخ والوقت واليوم';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour بالضبط';
@@ -488,19 +1438,19 @@ class CupertinoLocalizationAr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => r'$minute دقيقة​';
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'انهار';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'انقر نقرًا مزدوجًا للتوسيع';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'توسيع لمزيد من التفاصيل';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'انقر مرتين للطي';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ينهار';
 
   @override
   String get lookUpButtonLabel => 'بحث عام';
@@ -627,7 +1577,7 @@ class CupertinoLocalizationAs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'মচক';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'সম্প্ৰসাৰিত';
 
   @override
   String get copyButtonLabel => 'প্ৰতিলিপি কৰক';
@@ -639,7 +1589,7 @@ class CupertinoLocalizationAs extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'তাৰিখ_সময়_দিনৰ সময়সীমা';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -678,19 +1628,19 @@ class CupertinoLocalizationAs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ভাঙি পৰিল';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'প্ৰসাৰিত কৰিবলৈ দুবাৰ টেপ কৰক';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'অধিক বিৱৰণৰ বাবে প্ৰসাৰিত কৰক';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ডাবল টেপ কৰি ভাঙি যাব';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'পতন হোৱা';
 
   @override
   String get lookUpButtonLabel => 'ওপৰলৈ চাওক';
@@ -783,6 +1733,386 @@ class CupertinoLocalizationAs extends GlobalCupertinoLocalizations {
   String get todayLabel => 'আজি';
 }
 
+/// The translations for Awadhi (`awa`).
+class CupertinoLocalizationAwa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Awadhi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAwa({
+    super.localeName = 'awa',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'चेतावनी';
+
+  @override
+  String get anteMeridiemAbbreviation => 'आन';
+
+  @override
+  String get backButtonLabel => 'पाछे';
+
+  @override
+  String get cancelButtonLabel => 'रद्द';
+
+  @override
+  String get clearButtonLabel => 'सफा';
+
+  @override
+  String get collapsedHint => 'विस्तारित';
+
+  @override
+  String get copyButtonLabel => 'प्रतिलिपि';
+
+  @override
+  String get cutButtonLabel => 'काटब';
+
+  @override
+  String get datePickerDateOrderString => 'एमडीवाई';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तारीख_समय_दिन_अवधि';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घंटा घंटा';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घंटा घंटा';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 मिनट';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ मिनट मिनट';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ढह गवा';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तार करै के ताईं डबल टैप करा';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'अधिक जानकारी के लिए विस्तार करा';
+
+  @override
+  String get expansionTileExpandedHint => 'ढह जाय के ताईं डबल टैप करा';
+
+  @override
+  String get expansionTileExpandedTapHint => 'गिरब';
+
+  @override
+  String get lookUpButtonLabel => 'ऊपर देखौ';
+
+  @override
+  String get menuDismissLabel => 'मेनू खारिज करा';
+
+  @override
+  String get modalBarrierDismissLabel => 'निकारब';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'कौनो प्रतिस्थापन नाहीं मिला';
+
+  @override
+  String get pasteButtonLabel => 'पेस्ट';
+
+  @override
+  String get postMeridiemAbbreviation => 'पीएम';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ख्वाजव';
+
+  @override
+  String get searchWebButtonLabel => 'वेब खोजौ';
+
+  @override
+  String get selectAllButtonLabel => 'सबका चुनौ';
+
+  @override
+  String get shareButtonLabel => 'बाँटब...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$ टैब काउंट का टैब $ टैब इंडेक्स';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घंटा';
+
+  @override
+  String get timerPickerHourLabelOther => 'घंटा';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मिनट';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मिनट';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेकंड';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेकंड';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'आजु';
+}
+
+/// The translations for Aymara (`ay`).
+class CupertinoLocalizationAy extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Aymara.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationAy({
+    super.localeName = 'ay',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Amuyumpi';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NAYATWA';
+
+  @override
+  String get backButtonLabel => 'Qhipa';
+
+  @override
+  String get cancelButtonLabel => 'Kansilaña';
+
+  @override
+  String get clearButtonLabel => 'Qhana';
+
+  @override
+  String get collapsedHint => 'Jach’aptayata';
+
+  @override
+  String get copyButtonLabel => 'Copia luraña';
+
+  @override
+  String get cutButtonLabel => 'Khuchhuña';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'uru_pacha_uruPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$hora pacharuw purini';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$hora pacharuw purini';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minutonaka';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ukax t’unjatawa';
+
+  @override
+  String get expansionTileCollapsedHint => 'pä kuti ch’allt’aña jach’aptayañataki';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Juk’amp yatxatañatakix jilxattañamawa';
+
+  @override
+  String get expansionTileExpandedHint => 'doble grifo ukaxa t’unjaña';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Phuqharaña';
+
+  @override
+  String get lookUpButtonLabel => 'Uñxatt’añataki';
+
+  @override
+  String get menuDismissLabel => 'Menú ukar jaqukipaña';
+
+  @override
+  String get modalBarrierDismissLabel => 'Khitanukuña';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Janiw Lantichirinakax jikxataskiti';
+
+  @override
+  String get pasteButtonLabel => 'Ukaxa mä juk’a pachanakwa lurasi';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Thaqhata';
+
+  @override
+  String get searchWebButtonLabel => 'Web ukan thaqhaña';
+
+  @override
+  String get selectAllButtonLabel => 'Taqi ukanak ajlliñamawa';
+
+  @override
+  String get shareButtonLabel => "Uñt'ayaña...";
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ukax $tabCount ukankiwa';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'pacha';
+
+  @override
+  String get timerPickerHourLabelOther => 'pachanaka';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Jichhüru';
+}
+
 /// The translations for Azerbaijani (`az`).
 class CupertinoLocalizationAz extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Azerbaijani.
@@ -817,7 +2147,7 @@ class CupertinoLocalizationAz extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Silin';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Genişləndirilmiş';
 
   @override
   String get copyButtonLabel => 'Kopyalayın';
@@ -829,7 +2159,7 @@ class CupertinoLocalizationAz extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'tarix_vaxt_günDövr';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -868,19 +2198,19 @@ class CupertinoLocalizationAz extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Yıxıldı';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'genişləndirmək üçün iki dəfə vurun';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Ətraflı məlumat üçün genişləndirin';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'yığışdırmaq üçün iki dəfə toxunun';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Yıxılma';
 
   @override
   String get lookUpButtonLabel => 'Axtarın';
@@ -973,6 +2303,576 @@ class CupertinoLocalizationAz extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Bu gün';
 }
 
+/// The translations for Bashkir (`ba`).
+class CupertinoLocalizationBa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Bashkir.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBa({
+    super.localeName = 'ba',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Уяу';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АМ';
+
+  @override
+  String get backButtonLabel => 'Кире';
+
+  @override
+  String get cancelButtonLabel => 'Юҡҡа сығарырға';
+
+  @override
+  String get clearButtonLabel => 'Аяҙ';
+
+  @override
+  String get collapsedHint => 'Киңәйтелгән';
+
+  @override
+  String get copyButtonLabel => 'Күсермә';
+
+  @override
+  String get cutButtonLabel => 'Киҫәләнте';
+
+  @override
+  String get datePickerDateOrderString => 'мды';
+
+  @override
+  String get datePickerDateTimeOrderString => 'дата_ваҡыт_көнПериод';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$сәғәт';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$сәғәт';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 минут';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$минут минуттар';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Емерелгән';
+
+  @override
+  String get expansionTileCollapsedHint => 'киңәйтеү өсөн ике тапҡыр баҫығыҙ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Тулыраҡ мәғлүмәт өсөн киңәйтегеҙ';
+
+  @override
+  String get expansionTileExpandedHint => 'ике тапҡыр ҡағып емерелергә';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ишелеп төшөргә';
+
+  @override
+  String get lookUpButtonLabel => 'Өҫкә ҡарағыҙ';
+
+  @override
+  String get menuDismissLabel => 'Менюны сығарыу';
+
+  @override
+  String get modalBarrierDismissLabel => 'Эштән ебәрергә';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Алмаштырыусылар табылмаған';
+
+  @override
+  String get pasteButtonLabel => 'Йәбештереү';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Эҙләргә';
+
+  @override
+  String get searchWebButtonLabel => 'Веб-эҙләү';
+
+  @override
+  String get selectAllButtonLabel => 'Барыһын да һайлағыҙ';
+
+  @override
+  String get shareButtonLabel => 'Бүлешергә...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ҡулланыу $вкладкаИндекс $вкладкаҺаны';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'сәғәт';
+
+  @override
+  String get timerPickerHourLabelOther => 'сәғәт';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Бөгөн';
+}
+
+/// The translations for Balinese (`ban`).
+class CupertinoLocalizationBan extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Balinese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBan({
+    super.localeName = 'ban',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Paringatan';
+
+  @override
+  String get anteMeridiemAbbreviation => 'JANI ADALAH';
+
+  @override
+  String get backButtonLabel => 'Kembali';
+
+  @override
+  String get cancelButtonLabel => 'Batalang';
+
+  @override
+  String get clearButtonLabel => 'Terang';
+
+  @override
+  String get collapsedHint => 'Kalimbakang';
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Motong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_galah_dinaPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'ketik ping kalih anggén nglimbakang';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Jimbarang anggén sajangkepnyané';
+
+  @override
+  String get expansionTileExpandedHint => 'ketik ping kalih anggén runtuh';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ulung';
+
+  @override
+  String get lookUpButtonLabel => 'Cingakin';
+
+  @override
+  String get menuDismissLabel => 'Icalang menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ngapus';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nénten wénten Pangentos sané kapanggih';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Ngalih';
+
+  @override
+  String get searchWebButtonLabel => 'Sliksik Wéb';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Makasami';
+
+  @override
+  String get shareButtonLabel => 'Bagi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekstab saking $Itungtab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'menit.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'menit.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Dina jani';
+}
+
+/// The translations for Batak Toba (`bbc`).
+class CupertinoLocalizationBbc extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Batak Toba.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBbc({
+    super.localeName = 'bbc',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Mangalumbahon';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Mulak';
+
+  @override
+  String get cancelButtonLabel => 'Manengsang';
+
+  @override
+  String get clearButtonLabel => 'Sirlak';
+
+  @override
+  String get collapsedHint => 'Dipabalga';
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Manggotap';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_hariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'ketuk dua hali asa lam bidang';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Pabolak ma asa lam tangkas .';
+
+  @override
+  String get expansionTileExpandedHint => 'tap dua hali asa runtuh .';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Rompas';
+
+  @override
+  String get lookUpButtonLabel => 'Bereng ma tu ginjang';
+
+  @override
+  String get menuDismissLabel => 'Menu Buang';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mambalihon';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ndang adong dapot panggantina .';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Mangalului';
+
+  @override
+  String get searchWebButtonLabel => 'Lului ma Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pillit ma Sude .';
+
+  @override
+  String get shareButtonLabel => 'Kongsi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekstab sian $hitungantab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jom';
+
+  @override
+  String get timerPickerHourLabelOther => 'jom';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => '10.00 mn.';
+
+  @override
+  String get timerPickerMinuteLabelOther => '10.00 mn.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ari on';
+}
+
 /// The translations for Belarusian (`be`).
 class CupertinoLocalizationBe extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Belarusian.
@@ -1007,7 +2907,7 @@ class CupertinoLocalizationBe extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Ачысціць';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Пашырана';
 
   @override
   String get copyButtonLabel => 'Капіраваць';
@@ -1016,10 +2916,10 @@ class CupertinoLocalizationBe extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'Выразаць';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'мды';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'дата_час_дзеньПерыяд';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour гадзіны нуль хвілін';
@@ -1058,19 +2958,19 @@ class CupertinoLocalizationBe extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Згорнута';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'двойчы націсніце, каб разгарнуць';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Разгарнуць для атрымання больш падрабязнай інфармацыі';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'двойчы націсніце, каб згарнуць';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Згарнуць';
 
   @override
   String get lookUpButtonLabel => 'Знайсці';
@@ -1163,6 +3063,386 @@ class CupertinoLocalizationBe extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Сёння';
 }
 
+/// The translations for Bemba (`bem`).
+class CupertinoLocalizationBem extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Bemba.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBem({
+    super.localeName = 'bem',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Ishibisha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'INE';
+
+  @override
+  String get backButtonLabel => 'Kunuma';
+
+  @override
+  String get cancelButtonLabel => 'Ukuleesha';
+
+  @override
+  String get clearButtonLabel => 'Ukubuuta';
+
+  @override
+  String get collapsedHint => 'Ukusansalikwa';
+
+  @override
+  String get copyButtonLabel => 'Kopa';
+
+  @override
+  String get cutButtonLabel => 'Ukuputula';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ubushiku_inshita_ubushikuInshita';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$insa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$insa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'mineti imo';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$amaminiti amamineti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ukuwa';
+
+  @override
+  String get expansionTileCollapsedHint => 'tinikeni imiku ibili pakuti mufushe';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Lundapo pakuti wishibe ifingi';
+
+  @override
+  String get expansionTileExpandedHint => 'ukutapa imiku ibili pakuti wine';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ukupona';
+
+  @override
+  String get lookUpButtonLabel => 'Moneni Mumulu';
+
+  @override
+  String get menuDismissLabel => 'Ukufumyapo menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ukufumyapo';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tapali ifyakubikapo ifyasangwa';
+
+  @override
+  String get pasteButtonLabel => 'Paka';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Fwaya fwaya';
+
+  @override
+  String get searchWebButtonLabel => 'Fwaya pa Webu';
+
+  @override
+  String get selectAllButtonLabel => 'Saleni fyonse';
+
+  @override
+  String get shareButtonLabel => 'Ukwakanya...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $Icilangililo ca $IcitaboIcipendo';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'insa';
+
+  @override
+  String get timerPickerHourLabelOther => 'amaora';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sekondi';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sekondi';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ilelo';
+}
+
+/// The translations for Betawi (`bew`).
+class CupertinoLocalizationBew extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Betawi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBew({
+    super.localeName = 'bew',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Peringatan';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ADALAH';
+
+  @override
+  String get backButtonLabel => 'Punggung';
+
+  @override
+  String get cancelButtonLabel => 'Ngusekin';
+
+  @override
+  String get clearButtonLabel => 'Danta';
+
+  @override
+  String get collapsedHint => 'Diperluas';
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Potong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_hariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'ketuk dua kali buat ngegedein';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Perluas untuk lebih jelasnya';
+
+  @override
+  String get expansionTileExpandedHint => 'ketuk dua kali buat ngeruntuhin';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Joprak';
+
+  @override
+  String get lookUpButtonLabel => 'Liat ke atas';
+
+  @override
+  String get menuDismissLabel => 'Buang menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ngebubarin';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Kagak ada pengganti yang ditemuin';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Nyari';
+
+  @override
+  String get searchWebButtonLabel => 'Cari Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Semua';
+
+  @override
+  String get shareButtonLabel => 'Angsrong...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hari nih';
+}
+
 /// The translations for Bulgarian (`bg`).
 class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Bulgarian.
@@ -1185,7 +3465,7 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Сигнал';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'сутринта';
 
   @override
   String get backButtonLabel => 'Назад';
@@ -1197,7 +3477,7 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Изчистване';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Разширено';
 
   @override
   String get copyButtonLabel => 'Копиране';
@@ -1209,7 +3489,7 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'дата_час_денПериод';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -1248,22 +3528,22 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Свито';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'докоснете двукратно за разгъване';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Разгънете за повече подробности';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'докоснете двукратно, за да свиете';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Свиване';
 
   @override
-  String get lookUpButtonLabel => 'Look Up';
+  String get lookUpButtonLabel => 'Погледни нагоре';
 
   @override
   String get menuDismissLabel => 'Отхвърляне на менюто';
@@ -1278,7 +3558,7 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Поставяне';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'вечер';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Търсене';
@@ -1353,6 +3633,576 @@ class CupertinoLocalizationBg extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Днес';
 }
 
+/// The translations for Bhojpuri (`bho`).
+class CupertinoLocalizationBho extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Bhojpuri.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBho({
+    super.localeName = 'bho',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'चेतावनी';
+
+  @override
+  String get anteMeridiemAbbreviation => 'एएम के बा';
+
+  @override
+  String get backButtonLabel => 'पीछे';
+
+  @override
+  String get cancelButtonLabel => 'मना कइ दीं';
+
+  @override
+  String get clearButtonLabel => 'साफ';
+
+  @override
+  String get collapsedHint => 'विस्तार कइल गइल';
+
+  @override
+  String get copyButtonLabel => 'कॉपी कइल जा सकेला';
+
+  @override
+  String get cutButtonLabel => 'काट दियाइल';
+
+  @override
+  String get datePickerDateOrderString => 'mdy के बा';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तारीख_समय_दिन अवधि के बा';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घंटा के बा';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घंटा के बा';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 मिनट के बा';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$मिनट के मिनट के बा';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ढह गइल';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तार करे खातिर डबल टैप करीं';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'अधिक जानकारी खातिर विस्तार करीं';
+
+  @override
+  String get expansionTileExpandedHint => 'डबल नल के ढह जाए के बा';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ढहल';
+
+  @override
+  String get lookUpButtonLabel => 'ऊपर देखल जाव';
+
+  @override
+  String get menuDismissLabel => 'मेनू के खारिज कर दिहल जाव';
+
+  @override
+  String get modalBarrierDismissLabel => 'खारिज';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'कवनो प्रतिस्थापन ना मिलल';
+
+  @override
+  String get pasteButtonLabel => 'पेस्ट कर लीं';
+
+  @override
+  String get postMeridiemAbbreviation => 'पीएम के बा';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'तलाशी';
+
+  @override
+  String get searchWebButtonLabel => 'वेब पर खोज करीं';
+
+  @override
+  String get selectAllButtonLabel => 'सब के चयन करीं';
+
+  @override
+  String get shareButtonLabel => 'बाँटीं...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'टैब $ tabIndex $ tabCount के बा';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घंटा';
+
+  @override
+  String get timerPickerHourLabelOther => 'घंटा';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मिनिट के बा।';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मिनिट के बा।';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेकंड के बा।';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेकंड के बा।';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'आजु';
+}
+
+/// The translations for Bikol (`bik`).
+class CupertinoLocalizationBik extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Bikol.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBik({
+    super.localeName = 'bik',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerto';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Likod';
+
+  @override
+  String get cancelButtonLabel => 'ikansela';
+
+  @override
+  String get clearButtonLabel => 'Malinaw';
+
+  @override
+  String get collapsedHint => 'Pinahiwas';
+
+  @override
+  String get copyButtonLabel => 'Kopyahon';
+
+  @override
+  String get cutButtonLabel => 'Putol';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minutos';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Natumba';
+
+  @override
+  String get expansionTileCollapsedHint => 'doblehon an pag-tap tanganing mapalawig';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Palawakon para sa dugang na detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'doblehon an pag-tap tanganing mag-collapse';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Nagaba';
+
+  @override
+  String get lookUpButtonLabel => 'Hilingon';
+
+  @override
+  String get menuDismissLabel => 'Ibaliwala an menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Tapuson';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Mayo nin Nakuang Kasalida';
+
+  @override
+  String get pasteButtonLabel => 'Idikit';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Maghanap';
+
+  @override
+  String get searchWebButtonLabel => 'Maghanap sa Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilion an Gabos';
+
+  @override
+  String get shareButtonLabel => 'Magtao...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex kan $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'mga oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ngonyan';
+}
+
+/// The translations for Bambara (`bm`).
+class CupertinoLocalizationBm extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Bambara.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBm({
+    super.localeName = 'bm',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Lasɔmini';
+
+  @override
+  String get anteMeridiemAbbreviation => 'N YE';
+
+  @override
+  String get backButtonLabel => 'Kɔ';
+
+  @override
+  String get cancelButtonLabel => 'ka dankari';
+
+  @override
+  String get clearButtonLabel => 'Jɛman';
+
+  @override
+  String get collapsedHint => 'A bonyalen don';
+
+  @override
+  String get copyButtonLabel => 'Kopi kɛ';
+
+  @override
+  String get cutButtonLabel => 'Ka tigɛ';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'don_waati_donWaati';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$lɛrɛ waati';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$lɛrɛ waati';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Miniti 1 ye';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti miniti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'A binna';
+
+  @override
+  String get expansionTileCollapsedHint => 'siɲɛ fila digi walasa ka a bonya';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Aw ye dɔ fara a kan walasa ka kunnafoni wɛrɛw sɔrɔ';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap ka bin';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ka bin';
+
+  @override
+  String get lookUpButtonLabel => 'Aw ye Sanfɛla lajɛ';
+
+  @override
+  String get menuDismissLabel => 'Menu (menu) min bɛ bɔ kɛnɛ kan';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ka gɛn';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Mɔgɔ si ma Sɔrɔ a nɔ na';
+
+  @override
+  String get pasteButtonLabel => 'Paste (Paste) kɛ';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM ye';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Ɲini';
+
+  @override
+  String get searchWebButtonLabel => 'Ɲini Wɛb yɔrɔ la';
+
+  @override
+  String get selectAllButtonLabel => 'Bɛɛ sugandi';
+
+  @override
+  String get shareButtonLabel => 'Niyɔrɔ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ka $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'lɛrɛ';
+
+  @override
+  String get timerPickerHourLabelOther => 'lɛrɛw';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Bi';
+}
+
 /// The translations for Bengali Bangla (`bn`).
 class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Bengali Bangla.
@@ -1375,7 +4225,7 @@ class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'সতর্কতা';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'সকাল';
 
   @override
   String get backButtonLabel => 'ফিরে যান';
@@ -1387,7 +4237,7 @@ class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'মুছুন';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'সম্প্রসারিত';
 
   @override
   String get copyButtonLabel => 'কপি করুন';
@@ -1396,10 +4246,10 @@ class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'কাট করুন';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'এমডিওয়াই';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'তারিখ_সময়_দিনকাল';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -1438,19 +4288,19 @@ class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'সঙ্কুচিত';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'প্রসারিত করতে দুবার আলতো চাপুন';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'আরও বিস্তারিত জানার জন্য প্রসারিত করুন';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'সঙ্কুচিত করতে ডবল ট্যাপ করুন';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'সঙ্কুচিত করুন';
 
   @override
   String get lookUpButtonLabel => 'লুক-আপ';
@@ -1468,7 +4318,7 @@ class CupertinoLocalizationBn extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'পেস্ট করুন';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'বিকেল';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'সার্চ করুন';
@@ -1568,7 +4418,7 @@ class CupertinoLocalizationBo extends GlobalCupertinoLocalizations {
   String get anteMeridiemAbbreviation => 'སྔ་དྲོ';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'རྒྱབ་ངོས';
 
   @override
   String get cancelButtonLabel => 'ཕྱིར་འཐེན།';
@@ -1577,7 +4427,7 @@ class CupertinoLocalizationBo extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'གཙང་བཟོ།';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'རྒྱ་བསྐྱེད་པ།';
 
   @override
   String get copyButtonLabel => 'བཤུས།';
@@ -1589,7 +4439,7 @@ class CupertinoLocalizationBo extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'ymd';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ཚེས_དུས་ཚོད་_ཉིན་དུས་ཡུན།';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -1628,19 +4478,19 @@ class CupertinoLocalizationBo extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'རྡིབ་སོང་།';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ཐེངས་གཉིས་མནན་ནས་རྒྱ་བསྐྱེད་པ།';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ཞིབ་ཕྲའི་ཆེད་དུ་རྒྱ་བསྐྱེད་བྱོས།';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'རྡིབ་པར་ཐེངས་གཉིས།';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'རྡིབ་པ';
 
   @override
   String get lookUpButtonLabel => 'འཚོལ་བ།';
@@ -1733,6 +4583,196 @@ class CupertinoLocalizationBo extends GlobalCupertinoLocalizations {
   String get todayLabel => 'དེ་རིང་།';
 }
 
+/// The translations for Breton (`br`).
+class CupertinoLocalizationBr extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Breton.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBr({
+    super.localeName = 'br',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Divorfil';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ON';
+
+  @override
+  String get backButtonLabel => 'Kein';
+
+  @override
+  String get cancelButtonLabel => 'Nullañ';
+
+  @override
+  String get clearButtonLabel => 'Sklaer';
+
+  @override
+  String get collapsedHint => 'Astennet';
+
+  @override
+  String get copyButtonLabel => 'Eilañ';
+
+  @override
+  String get cutButtonLabel => "Troc'hañ";
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'deiziad_amzer_deiz';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$eur eur';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$eur eur';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 vunutenn';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$munutenn munutennoù';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kouezhet';
+
+  @override
+  String get expansionTileCollapsedHint => 'pouezit div wech evit ledanaat';
+
+  @override
+  String get expansionTileCollapsedTapHint => "Astenn evit muioc'h a ditouroù";
+
+  @override
+  String get expansionTileExpandedHint => 'pouezit daou wech evit distrujañ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kouezhañ en e boull';
+
+  @override
+  String get lookUpButtonLabel => "Sellit war-zu an nec'h";
+
+  @override
+  String get menuDismissLabel => 'Dilezel al lañser';
+
+  @override
+  String get modalBarrierDismissLabel => 'Disteurel';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "N'eus bet kavet erlec'hier ebet";
+
+  @override
+  String get pasteButtonLabel => 'Pegañ';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Klask';
+
+  @override
+  String get searchWebButtonLabel => 'Klask war ar Genrouedad';
+
+  @override
+  String get selectAllButtonLabel => 'Dibab an holl';
+
+  @override
+  String get shareButtonLabel => 'Rannañ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'eur';
+
+  @override
+  String get timerPickerHourLabelOther => 'eurioù';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'eil.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'eil.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hiziv';
+}
+
 /// The translations for Bosnian (`bs`).
 class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Bosnian.
@@ -1767,7 +4807,7 @@ class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Obriši';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Prošireno';
 
   @override
   String get copyButtonLabel => 'Kopiraj';
@@ -1779,7 +4819,7 @@ class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_vrijeme_danPeriod';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour sata';
@@ -1818,19 +4858,19 @@ class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Suženo';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dvaput dodirnite za proširenje';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Proširi za više detalja';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dvaput dodirnite za sužavanje';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Sažmi';
 
   @override
   String get lookUpButtonLabel => 'Pogled nagore';
@@ -1908,10 +4948,10 @@ class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
   String? get timerPickerSecondLabelMany => null;
 
   @override
-  String? get timerPickerSecondLabelOne => 'sec.';
+  String? get timerPickerSecondLabelOne => 'sek.';
 
   @override
-  String get timerPickerSecondLabelOther => 'sec.';
+  String get timerPickerSecondLabelOther => 'sek.';
 
   @override
   String? get timerPickerSecondLabelTwo => null;
@@ -1921,6 +4961,576 @@ class CupertinoLocalizationBs extends GlobalCupertinoLocalizations {
 
   @override
   String get todayLabel => 'Danas';
+}
+
+/// The translations for Batak Simalungun (`bts`).
+class CupertinoLocalizationBts extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Batak Simalungun.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBts({
+    super.localeName = 'bts',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Paringatan';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AIMA';
+
+  @override
+  String get backButtonLabel => 'Pudi';
+
+  @override
+  String get cancelButtonLabel => 'Lang saud';
+
+  @override
+  String get clearButtonLabel => 'Jelas';
+
+  @override
+  String get collapsedHint => 'Iperluas';
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Mamotong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_panorang_ariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap dua hali laho pabolagkon';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Pabolag ma ase lambin torang';
+
+  @override
+  String get expansionTileExpandedHint => 'ketuk dua hali laho manrumbakkon';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Madabuh';
+
+  @override
+  String get lookUpButtonLabel => 'Tonggor ma hu atas';
+
+  @override
+  String get menuDismissLabel => 'Hapuskon menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ipalaho';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Lang dong jumpah panggantih';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Manorihi';
+
+  @override
+  String get searchWebButtonLabel => 'Mangindahi Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih haganup';
+
+  @override
+  String get shareButtonLabel => 'Marbagi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Sadarion';
+}
+
+/// The translations for Batak Karo (`btx`).
+class CupertinoLocalizationBtx extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Batak Karo.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBtx({
+    super.localeName = 'btx',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Metenget';
+
+  @override
+  String get anteMeridiemAbbreviation => 'IALAH';
+
+  @override
+  String get backButtonLabel => 'Ulih';
+
+  @override
+  String get cancelButtonLabel => 'la surung';
+
+  @override
+  String get clearButtonLabel => 'Terang';
+
+  @override
+  String get collapsedHint => 'Iperbesar';
+
+  @override
+  String get copyButtonLabel => 'Salin .';
+
+  @override
+  String get cutButtonLabel => 'Potong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_wariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'ketuk dua kali guna mpebelang';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Perbesarlah guna meteh terbuen .';
+
+  @override
+  String get expansionTileExpandedHint => 'tap dua kali gelah runtuh .';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Runtuh';
+
+  @override
+  String get lookUpButtonLabel => 'Natap ku datas';
+
+  @override
+  String get menuDismissLabel => 'Buang menu .';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mbubarken';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'La lit pengganti si idat .';
+
+  @override
+  String get pasteButtonLabel => 'Tempelken';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Terdaram';
+
+  @override
+  String get searchWebButtonLabel => 'Daramilah Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Kerina .';
+
+  @override
+  String get shareButtonLabel => 'Erbagi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekstab i bas $Hitungtab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Wari enda';
+}
+
+/// The translations for Buriat (`bua`).
+class CupertinoLocalizationBua extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Buriat.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationBua({
+    super.localeName = 'bua',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Аюулай дохёо';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Хойшоо';
+
+  @override
+  String get cancelButtonLabel => 'Болюулга';
+
+  @override
+  String get clearButtonLabel => 'Сэбэр';
+
+  @override
+  String get collapsedHint => 'Үргэдхэгдэһэн';
+
+  @override
+  String get copyButtonLabel => 'Хуулбари';
+
+  @override
+  String get cutButtonLabel => 'Отолхо';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'үдэр_саг_үдэрэй хугасаа';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$сагай саг';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$сагай саг';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 минута';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$минут минута';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Нурһан';
+
+  @override
+  String get expansionTileCollapsedHint => 'үргэдхэхэеэ хоёр дахин дараха';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Дэлгэрэнгы мэдээсэл абахын тула үргэдхэхэ';
+
+  @override
+  String get expansionTileExpandedHint => 'һандаргахын тула хоёр дахин дараха';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Бутаралга';
+
+  @override
+  String get lookUpButtonLabel => 'Дээшээ харагты';
+
+  @override
+  String get menuDismissLabel => 'Меню үгы болгохо';
+
+  @override
+  String get modalBarrierDismissLabel => 'Гаргаха';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Һэлгэхэ юумэн олдоогүй';
+
+  @override
+  String get pasteButtonLabel => 'Наалдуулха';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Бэдэрэлгэ';
+
+  @override
+  String get searchWebButtonLabel => 'Веб бэдэрхэ';
+
+  @override
+  String get selectAllButtonLabel => 'Бүхыень шэлэхэ';
+
+  @override
+  String get shareButtonLabel => 'Хубаалсаха...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$tabCount-ай $tabIndex';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'саг';
+
+  @override
+  String get timerPickerHourLabelOther => 'саг';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Мүнөөдэр';
 }
 
 /// The translations for Catalan Valencian (`ca`).
@@ -1957,7 +5567,7 @@ class CupertinoLocalizationCa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Esborra';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Expandit';
 
   @override
   String get copyButtonLabel => 'Copia';
@@ -1969,7 +5579,7 @@ class CupertinoLocalizationCa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'data_hora_diaPeríode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -2008,19 +5618,19 @@ class CupertinoLocalizationCa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Col·lapsat';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'doble toc per expandir';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Amplia per a més detalls';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'doble toc per reduir';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Replegar';
 
   @override
   String get lookUpButtonLabel => 'Mira amunt';
@@ -2038,7 +5648,7 @@ class CupertinoLocalizationCa extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Enganxa';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'Primer ministre';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Cerca';
@@ -2113,6 +5723,1526 @@ class CupertinoLocalizationCa extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Avui';
 }
 
+/// The translations for Cebuano (`ceb`).
+class CupertinoLocalizationCeb extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Cebuano.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCeb({
+    super.localeName = 'ceb',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerto';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Balik';
+
+  @override
+  String get cancelButtonLabel => 'Pagkanselar';
+
+  @override
+  String get clearButtonLabel => 'Klaro';
+
+  @override
+  String get collapsedHint => 'Gipalapad';
+
+  @override
+  String get copyButtonLabel => 'Kopyaha';
+
+  @override
+  String get cutButtonLabel => 'Giputol';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras nga takna';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras nga takna';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 ka minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto nga mga minuto';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Nahugno';
+
+  @override
+  String get expansionTileCollapsedHint => 'double tap para mapalapad';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Pagpalapad alang sa dugang nga mga detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap para ma-collapse';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Nahugno';
+
+  @override
+  String get lookUpButtonLabel => 'Pangitaa';
+
+  @override
+  String get menuDismissLabel => 'Isalikway ang menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Isalikway';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Walay Kapuli nga Makita';
+
+  @override
+  String get pasteButtonLabel => 'Idikit';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Pangitaa';
+
+  @override
+  String get searchWebButtonLabel => 'Pangita sa Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilia ang Tanan';
+
+  @override
+  String get shareButtonLabel => 'Ipakigbahin...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex sa $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Karon';
+}
+
+/// The translations for Chiga (`cgg`).
+class CupertinoLocalizationCgg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Chiga.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCgg({
+    super.localeName = 'cgg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Okurabura';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NYOWE';
+
+  @override
+  String get backButtonLabel => 'Enyima';
+
+  @override
+  String get cancelButtonLabel => 'okushazamu';
+
+  @override
+  String get clearButtonLabel => 'Nikwe';
+
+  @override
+  String get collapsedHint => 'Eyongyeirweho';
+
+  @override
+  String get copyButtonLabel => 'Kopa';
+
+  @override
+  String get cutButtonLabel => 'Kutema';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ekiro_obwire_ekiroObwire';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$eshaha';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$eshaha';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'edakiika 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$edakiika edakiika';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Okugwa';
+
+  @override
+  String get expansionTileCollapsedHint => 'kwata kabiri kwongyera';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Yongyera kumanya ebirikukiraho';
+
+  @override
+  String get expansionTileExpandedHint => 'teera emirundi ebiri kugwa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kugwa';
+
+  @override
+  String get lookUpButtonLabel => 'Reeba ahaiguru';
+
+  @override
+  String get menuDismissLabel => "Binga eby'okurya";
+
+  @override
+  String get modalBarrierDismissLabel => 'Okusetura';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tihariho abashangirwe omu mwanya gwabo';
+
+  @override
+  String get pasteButtonLabel => 'Teeka';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Kuronda';
+
+  @override
+  String get searchWebButtonLabel => 'Ronda aha weebu';
+
+  @override
+  String get selectAllButtonLabel => 'Toorana Byona';
+
+  @override
+  String get shareButtonLabel => 'Bagana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndekisi ya $tabOkubara';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'eshaaha';
+
+  @override
+  String get timerPickerHourLabelOther => 'eshaaha';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'akacweka.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'akacweka.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Eirizoba';
+}
+
+/// The translations for Mari (`chm`).
+class CupertinoLocalizationChm extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Mari.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationChm({
+    super.localeName = 'chm',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Тургыжланаш';
+
+  @override
+  String get anteMeridiemAbbreviation => 'УЛАШ';
+
+  @override
+  String get backButtonLabel => 'Ончыч';
+
+  @override
+  String get cancelButtonLabel => 'Шӧраш';
+
+  @override
+  String get clearButtonLabel => 'Эрыкташ';
+
+  @override
+  String get collapsedHint => 'Кумдаҥдыме';
+
+  @override
+  String get copyButtonLabel => 'Копий';
+
+  @override
+  String get cutButtonLabel => 'Пӱчкыт';
+
+  @override
+  String get datePickerDateOrderString => 'мды';
+
+  @override
+  String get datePickerDateTimeOrderString => 'кече_пагыт_кечеПериод';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$шагат шагат';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$шагат шагат';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 минут';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$минут минут';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Пудырген';
+
+  @override
+  String get expansionTileCollapsedHint => 'кумдаҥдаш кок гана темдал';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Подробнее кумдаҥдаш';
+
+  @override
+  String get expansionTileExpandedHint => 'кок гана темдал, шаланаш манын';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Системе';
+
+  @override
+  String get lookUpButtonLabel => 'Ӱлыкӧ ончал';
+
+  @override
+  String get menuDismissLabel => 'Менюм кораҥдаш';
+
+  @override
+  String get modalBarrierDismissLabel => 'Луктын';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Олмештышым мумо огыл';
+
+  @override
+  String get pasteButtonLabel => 'Пижыкташ';
+
+  @override
+  String get postMeridiemAbbreviation => 'ПМ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Кычалаш';
+
+  @override
+  String get searchWebButtonLabel => 'Веб-сайтыште кычалмаш';
+
+  @override
+  String get selectAllButtonLabel => 'Чыла ойырен налза';
+
+  @override
+  String get shareButtonLabel => 'Поделиться...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'шагат';
+
+  @override
+  String get timerPickerHourLabelOther => 'шагат паша';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Таче';
+}
+
+/// The translations for Central Kurdish (`ckb`).
+class CupertinoLocalizationCkb extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Central Kurdish.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCkb({
+    super.localeName = 'ckb',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'ئاگاداری';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'گەڕانەوە';
+
+  @override
+  String get cancelButtonLabel => 'ڕەتکردنەوە';
+
+  @override
+  String get clearButtonLabel => 'ڕوون';
+
+  @override
+  String get collapsedHint => 'فراوانتر کراوە';
+
+  @override
+  String get copyButtonLabel => 'کۆپی بکە';
+
+  @override
+  String get cutButtonLabel => 'بڕین';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'بەروار_کات_ڕۆژماوە';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$کاتژمێر';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$کاتژمێر';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 خولەک';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$خولەک خولەک';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'داڕما';
+
+  @override
+  String get expansionTileCollapsedHint => 'دوو جار لێبدە بۆ فراوانکردن';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'بۆ زانیاری زیاتر فراوان بکە';
+
+  @override
+  String get expansionTileExpandedHint => 'دوو جار لێدان بۆ داڕمان';
+
+  @override
+  String get expansionTileExpandedTapHint => 'شکست هێنان';
+
+  @override
+  String get lookUpButtonLabel => 'سەیری سەرەوە بکە';
+
+  @override
+  String get menuDismissLabel => 'مێنۆی دەرکردن';
+
+  @override
+  String get modalBarrierDismissLabel => 'بەلاوە نان';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'هیچ جێگرەوەیەک نەدۆزراوەتەوە';
+
+  @override
+  String get pasteButtonLabel => 'هەویر بکە';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'گەڕان';
+
+  @override
+  String get searchWebButtonLabel => 'وێبی گەڕان';
+
+  @override
+  String get selectAllButtonLabel => 'هەموو هەڵبژێرە';
+
+  @override
+  String get shareButtonLabel => 'هاوبەشکردن...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'تاب $tabIndex ی $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'کاتژمێر';
+
+  @override
+  String get timerPickerHourLabelOther => 'کاتژمێر';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'کەمترین.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'کەمترین.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'چرکە.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'چرکە.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'ئەمڕۆ';
+}
+
+/// The translations for Hakha Chin Haka Chin (`cnh`).
+class CupertinoLocalizationCnh extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hakha Chin Haka Chin.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCnh({
+    super.localeName = 'cnh',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Hliphlau tein um';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SI';
+
+  @override
+  String get backButtonLabel => 'Kir';
+
+  @override
+  String get cancelButtonLabel => 'Letthan';
+
+  @override
+  String get clearButtonLabel => 'A fiangmi';
+
+  @override
+  String get collapsedHint => 'Kauh';
+
+  @override
+  String get copyButtonLabel => 'Copy';
+
+  @override
+  String get cutButtonLabel => 'Tannak';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ni_caan_niCaan';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$suimilam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$suimilam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Minute 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minutes';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'A rawk';
+
+  @override
+  String get expansionTileCollapsedHint => 'kauh awkah voihnih hmet';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'A konglam tam deuh theih na duh ahcun kauh';
+
+  @override
+  String get expansionTileExpandedHint => 'rawk awkah voihnih hmet';
+
+  @override
+  String get expansionTileExpandedTapHint => 'A rawk';
+
+  @override
+  String get lookUpButtonLabel => 'Cunglei zoh';
+
+  @override
+  String get menuDismissLabel => 'Menu hlawt';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kalnak nawl pek';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Aiawhtu an hmu lo';
+
+  @override
+  String get pasteButtonLabel => 'Paste';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Kawl';
+
+  @override
+  String get searchWebButtonLabel => 'Web Kawl';
+
+  @override
+  String get selectAllButtonLabel => 'Dihlak Thim';
+
+  @override
+  String get shareButtonLabel => 'Cheuh...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'suimilam';
+
+  @override
+  String get timerPickerHourLabelOther => 'suimilam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Nihin';
+}
+
+/// The translations for Corsican (`co`).
+class CupertinoLocalizationCo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Corsican.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCo({
+    super.localeName = 'co',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerta';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Indietro';
+
+  @override
+  String get cancelButtonLabel => 'Annulà';
+
+  @override
+  String get clearButtonLabel => 'Chjaru';
+
+  @override
+  String get collapsedHint => 'Espansu';
+
+  @override
+  String get copyButtonLabel => 'Copia';
+
+  @override
+  String get cutButtonLabel => 'Tagliate';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_ora_ghjornuPeriodu';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => "l'ora di mane";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => "l'ora di mane";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minutu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuti minuti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Crollatu';
+
+  @override
+  String get expansionTileCollapsedHint => 'toccà duie volte per espande';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Espandi per più dettagli';
+
+  @override
+  String get expansionTileExpandedHint => 'toccà duie volte per riduce';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Crolla';
+
+  @override
+  String get lookUpButtonLabel => 'Circà';
+
+  @override
+  String get menuDismissLabel => 'Ignurà u menù';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ignurà';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nisun rimpiazzamentu trovu';
+
+  @override
+  String get pasteButtonLabel => 'Incolla';
+
+  @override
+  String get postMeridiemAbbreviation => 'Primu Ministru';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Ricerca';
+
+  @override
+  String get searchWebButtonLabel => 'Ricerca in u Web';
+
+  @override
+  String get selectAllButtonLabel => 'Selezziunà tuttu';
+
+  @override
+  String get shareButtonLabel => 'Sparte...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tabulazione $tabIndex di $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ora';
+
+  @override
+  String get timerPickerHourLabelOther => 'ore';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Oghje';
+}
+
+/// The translations for Crimean Tatar Crimean Turkish (`crh`).
+class CupertinoLocalizationCrh extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Crimean Tatar Crimean Turkish.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCrh({
+    super.localeName = 'crh',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Телюке ишарети';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АМ';
+
+  @override
+  String get backButtonLabel => 'Кери';
+
+  @override
+  String get cancelButtonLabel => 'Лягъу';
+
+  @override
+  String get clearButtonLabel => 'Шеффаф';
+
+  @override
+  String get collapsedHint => 'Кенълештирильген';
+
+  @override
+  String get copyButtonLabel => 'Кочюрмек .';
+
+  @override
+  String get cutButtonLabel => 'Кесмек';
+
+  @override
+  String get datePickerDateOrderString => 'мды';
+
+  @override
+  String get datePickerDateTimeOrderString => 'тарих_вакъыт_куньДевир';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$саат саат';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$саат саат';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 дакъкъа';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$дакъкъа дакъкъалар';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Йыкъылды';
+
+  @override
+  String get expansionTileCollapsedHint => 'кенишлетмек ичюн эки кере басынъыз';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Даа тафсилятлы малюмат ичюн кенишлетинъиз .';
+
+  @override
+  String get expansionTileExpandedHint => 'йыкъылмакъ ичюн эки кере басмакъ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Чёкмек';
+
+  @override
+  String get lookUpButtonLabel => 'Юкъарыгъа бакъ .';
+
+  @override
+  String get menuDismissLabel => 'Менюни чыкъармакъ';
+
+  @override
+  String get modalBarrierDismissLabel => 'Къабул этмемек';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Денъиштирильгенлер тапылмады';
+
+  @override
+  String get pasteButtonLabel => 'Япыштырмакъ .';
+
+  @override
+  String get postMeridiemAbbreviation => 'ПМ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Къыдырмакъ';
+
+  @override
+  String get searchWebButtonLabel => 'Интернетте къыдырув';
+
+  @override
+  String get selectAllButtonLabel => 'Эписини сечип алынъыз .';
+
+  @override
+  String get shareButtonLabel => 'Пай...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Вкладка $вкладкаИндекс $вкладкаСайысы';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'саат';
+
+  @override
+  String get timerPickerHourLabelOther => 'саатлар';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'дакъ.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'дакъ.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'с.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'с.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Бугунь';
+}
+
+/// The translations for Seselwa Creole French (`crs`).
+class CupertinoLocalizationCrs extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Seselwa Creole French.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCrs({
+    super.localeName = 'crs',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alert';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Deryer';
+
+  @override
+  String get cancelButtonLabel => 'kennsel';
+
+  @override
+  String get clearButtonLabel => 'Kler';
+
+  @override
+  String get collapsedHint => 'agrandi';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Koupe';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dat_ler_zourPeryod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$erdtan';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$erdtan';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'in tonbe';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap de fwa pou agrandi';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'agrandi pou plis detay';
+
+  @override
+  String get expansionTileExpandedHint => 'tap de fwa pou tonbe';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Grennen';
+
+  @override
+  String get lookUpButtonLabel => 'get anler';
+
+  @override
+  String get menuDismissLabel => 'meni rezete';
+
+  @override
+  String get modalBarrierDismissLabel => 'Les ale';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "napa ranplasan ki'n ganny trouve";
+
+  @override
+  String get pasteButtonLabel => 'Kole';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Rode';
+
+  @override
+  String get searchWebButtonLabel => 'rod lo web';
+
+  @override
+  String get selectAllButtonLabel => 'selekte tou';
+
+  @override
+  String get shareButtonLabel => 'Partaze...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'erdtan';
+
+  @override
+  String get timerPickerHourLabelOther => 'erdtan';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'segonn.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'segonn.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ozordi';
+}
+
 /// The translations for Czech (`cs`).
 class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Czech.
@@ -2135,7 +7265,7 @@ class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Upozornění';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'DOPOLEDNE';
 
   @override
   String get backButtonLabel => 'Zpět';
@@ -2147,7 +7277,7 @@ class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Vymazat';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Rozšířený';
 
   @override
   String get copyButtonLabel => 'Kopírovat';
@@ -2198,19 +7328,19 @@ class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Sbaleno';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dvojitým klepnutím rozbalíte';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Rozbalit pro více informací';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dvojitým klepnutím sbalíte';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kolaps';
 
   @override
   String get lookUpButtonLabel => 'Vyhledat';
@@ -2228,7 +7358,7 @@ class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Vložit';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'ODPOLEDNE';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Hledat';
@@ -2303,6 +7433,196 @@ class CupertinoLocalizationCs extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Dnes';
 }
 
+/// The translations for Chuvash (`cv`).
+class CupertinoLocalizationCv extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Chuvash.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationCv({
+    super.localeName = 'cv',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Асӑрхаттар';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АМ';
+
+  @override
+  String get backButtonLabel => 'Хыçал';
+
+  @override
+  String get cancelButtonLabel => 'Пӑрахӑç ту';
+
+  @override
+  String get clearButtonLabel => 'Ӑнланмалла';
+
+  @override
+  String get collapsedHint => 'Анлӑлатнӑ';
+
+  @override
+  String get copyButtonLabel => 'Копи';
+
+  @override
+  String get cutButtonLabel => 'Касӑк';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'дата_вӑхӑт_кунПериод';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$сехет сехет';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$сехет сехет';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 минут';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$минут минутсем';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Арканнӑ';
+
+  @override
+  String get expansionTileCollapsedHint => 'анлӑлатма икӗ хутчен пусмалла';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Тӗплӗнрех пӗлес тесен анлӑлатӑр';
+
+  @override
+  String get expansionTileExpandedHint => 'ҫӗмӗрме икӗ хутчен пусмалла';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Коллапс';
+
+  @override
+  String get lookUpButtonLabel => 'Ҫӳлелле пӑхӑр';
+
+  @override
+  String get menuDismissLabel => 'Менюна пӑрахӑҫла';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ан йышӑн';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Улӑштараканнисем тупӑнман';
+
+  @override
+  String get pasteButtonLabel => 'Ҫыпӑҫтар';
+
+  @override
+  String get postMeridiemAbbreviation => 'ПМ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Шырав';
+
+  @override
+  String get searchWebButtonLabel => 'Интернет шыравӗ';
+
+  @override
+  String get selectAllButtonLabel => 'Пурне те суйласа илӗр';
+
+  @override
+  String get shareButtonLabel => 'Пайла...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Таб $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'сехет';
+
+  @override
+  String get timerPickerHourLabelOther => 'сехет';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Паян';
+}
+
 /// The translations for Welsh (`cy`).
 class CupertinoLocalizationCy extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Welsh.
@@ -2337,7 +7657,7 @@ class CupertinoLocalizationCy extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Clirio';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => "Wedi'i ehangu";
 
   @override
   String get copyButtonLabel => 'Copïo';
@@ -2349,7 +7669,7 @@ class CupertinoLocalizationCy extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dyddiad_amser_dyddCyfnod';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r"$hour o'r gloch";
@@ -2388,19 +7708,19 @@ class CupertinoLocalizationCy extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => r'$minute munud';
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Wedi cwympo';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'tapiwch ddwywaith i ehangu';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Ehangu am fwy o fanylion';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'tapiwch ddwywaith i gwympo';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Cwymp';
 
   @override
   String get lookUpButtonLabel => 'Chwilio';
@@ -2515,7 +7835,7 @@ class CupertinoLocalizationDa extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Underretning';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ER';
 
   @override
   String get backButtonLabel => 'Tilbage';
@@ -2527,7 +7847,7 @@ class CupertinoLocalizationDa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Ryd';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Udvidet';
 
   @override
   String get copyButtonLabel => 'Kopiér';
@@ -2539,7 +7859,7 @@ class CupertinoLocalizationDa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dato_tidspunkt_dagPeriode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -2578,19 +7898,19 @@ class CupertinoLocalizationDa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Skjult';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dobbelttryk for at udvide';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Udvid for flere detaljer';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dobbelttryk for at skjule';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Bryde sammen';
 
   @override
   String get lookUpButtonLabel => 'Slå op';
@@ -2705,7 +8025,7 @@ class CupertinoLocalizationDe extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Benachrichtigung';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'BIN';
 
   @override
   String get backButtonLabel => 'Zurück';
@@ -2717,7 +8037,7 @@ class CupertinoLocalizationDe extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Löschen';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Erweitert';
 
   @override
   String get copyButtonLabel => 'Kopieren';
@@ -2768,19 +8088,19 @@ class CupertinoLocalizationDe extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Zusammengeklappt';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'Doppeltippen zum Erweitern';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Für weitere Details erweitern';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'Doppeltippen zum Ausblenden';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Zusammenbruch';
 
   @override
   String get lookUpButtonLabel => 'Nachschlagen';
@@ -2892,6 +8212,9 @@ class CupertinoLocalizationDeCh extends CupertinoLocalizationDe {
   });
 
   @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
   String get clearButtonLabel => 'Clear';
 
   @override
@@ -2899,6 +8222,1146 @@ class CupertinoLocalizationDeCh extends CupertinoLocalizationDe {
 
   @override
   String get modalBarrierDismissLabel => 'Schliessen';
+}
+
+/// The translations for Dinka (`din`).
+class CupertinoLocalizationDin extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Dinka.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationDin({
+    super.localeName = 'din',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Tɛ̈n yenë käŋ röt luɔɔi thïn';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AY';
+
+  @override
+  String get backButtonLabel => 'Dhuk ciëën';
+
+  @override
+  String get cancelButtonLabel => 'riɔ̈k';
+
+  @override
+  String get clearButtonLabel => 'Nɔ̈k';
+
+  @override
+  String get collapsedHint => 'Acï juak';
+
+  @override
+  String get copyButtonLabel => 'Copy';
+
+  @override
+  String get cutButtonLabel => 'Ye cut';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'köl_thaar_kölThɛɛr';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$thaa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$thaa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'minit tök';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Acï löny';
+
+  @override
+  String get expansionTileCollapsedHint => 'tääu ë rou ba juak';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Tääu ë wël juëc yiic';
+
+  @override
+  String get expansionTileExpandedHint => 'tääu ë rou bï löny';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Bɛ̈n piny';
+
+  @override
+  String get lookUpButtonLabel => 'Tïŋ Nhial';
+
+  @override
+  String get menuDismissLabel => 'Nyaai kë cï gɔ̈t';
+
+  @override
+  String get modalBarrierDismissLabel => 'Thiaŋ keɛr';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Acïn kë bï waar cï yök';
+
+  @override
+  String get pasteButtonLabel => 'Gääu';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Wïc';
+
+  @override
+  String get searchWebButtonLabel => 'Kɔɔr Wɛbthait';
+
+  @override
+  String get selectAllButtonLabel => 'Kuany kedhiɛ';
+
+  @override
+  String get shareButtonLabel => 'Tëëk...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $TäbIndëks de $TäbKuën';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'thaa';
+
+  @override
+  String get timerPickerHourLabelOther => 'läi';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'thök.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'thök.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Akölë';
+}
+
+/// The translations for Dogri (`doi`).
+class CupertinoLocalizationDoi extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Dogri.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationDoi({
+    super.localeName = 'doi',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'चकन्ना';
+
+  @override
+  String get anteMeridiemAbbreviation => 'दपैहर पैहलें';
+
+  @override
+  String get backButtonLabel => 'पिच्छै';
+
+  @override
+  String get cancelButtonLabel => 'रद्द';
+
+  @override
+  String get clearButtonLabel => 'साफ';
+
+  @override
+  String get collapsedHint => 'विस्तारित कीता';
+
+  @override
+  String get copyButtonLabel => 'नकल करो';
+
+  @override
+  String get cutButtonLabel => 'चीर';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तारीख_समय_दिन अवधि';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घंटे दी';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घंटे दी';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 मिनट दा';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$मिनट मिनट';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ढह गया';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तार करने लेई डबल टैप करो';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'होर मती जानकारी आस्तै विस्तार करो';
+
+  @override
+  String get expansionTileExpandedHint => 'डबल नल ढहने के लिए';
+
+  @override
+  String get expansionTileExpandedTapHint => 'डिग्गना';
+
+  @override
+  String get lookUpButtonLabel => 'ऊपर देखो';
+
+  @override
+  String get menuDismissLabel => 'मेनू खारिज कर दे';
+
+  @override
+  String get modalBarrierDismissLabel => 'रद्द';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'कोई रिप्लेसमेंट नेईं लब्भा';
+
+  @override
+  String get pasteButtonLabel => 'पेस्ट कर दे';
+
+  @override
+  String get postMeridiemAbbreviation => 'पीएम';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'तपाश';
+
+  @override
+  String get searchWebButtonLabel => 'वेब सर्च करो';
+
+  @override
+  String get selectAllButtonLabel => 'सारे चुनें';
+
+  @override
+  String get shareButtonLabel => 'सांझ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'टैब $ tabIndex $ tabCount दा';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घैंटा';
+
+  @override
+  String get timerPickerHourLabelOther => 'घैंटे';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मिंट।';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मिंट।';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेकंड।';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेकंड।';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'अज्ज';
+}
+
+/// The translations for Dombe (`dov`).
+class CupertinoLocalizationDov extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Dombe.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationDov({
+    super.localeName = 'dov',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Kukkala kozi';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NDILI';
+
+  @override
+  String get backButtonLabel => 'Kusule';
+
+  @override
+  String get cancelButtonLabel => 'kwiimika';
+
+  @override
+  String get clearButtonLabel => 'Kwalibonia';
+
+  @override
+  String get collapsedHint => 'Yakayungizyigwa';
+
+  @override
+  String get copyButtonLabel => 'Kopa';
+
+  @override
+  String get cutButtonLabel => 'Gonka';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'buzuba_chiindi_buzuba';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$woola';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$woola';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 miniti';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti maminiti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yakawida ansi';
+
+  @override
+  String get expansionTileCollapsedHint => 'kkopa ziindi zyobile kuti uyungizye';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Koyungizya kuti ujane makani manji';
+
+  @override
+  String get expansionTileExpandedHint => 'kkopa ziindi zyobile kuti ufwide';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kuwa';
+
+  @override
+  String get lookUpButtonLabel => 'langa kujulu';
+
+  @override
+  String get menuDismissLabel => 'Kugwisya menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kuchayizya';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Taakwe Zyakunjilila Zyajanwa';
+
+  @override
+  String get pasteButtonLabel => 'Namatizya';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Yanduula';
+
+  @override
+  String get searchWebButtonLabel => 'Yanduula awebbusaiti';
+
+  @override
+  String get selectAllButtonLabel => 'Sala Zyoonse';
+
+  @override
+  String get shareButtonLabel => 'Aaba...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ya $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'wola';
+
+  @override
+  String get timerPickerHourLabelOther => 'mawola';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Sunu';
+}
+
+/// The translations for Dhivehi Divehi Maldivian (`dv`).
+class CupertinoLocalizationDv extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Dhivehi Divehi Maldivian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationDv({
+    super.localeName = 'dv',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'އެލަރޓް';
+
+  @override
+  String get anteMeridiemAbbreviation => 'އޭއެމް';
+
+  @override
+  String get backButtonLabel => 'ފަހަތް';
+
+  @override
+  String get cancelButtonLabel => 'ކެންސަލް';
+
+  @override
+  String get clearButtonLabel => 'ސާފުކޮށް';
+
+  @override
+  String get collapsedHint => 'ފުޅާކޮށްފިއެވެ';
+
+  @override
+  String get copyButtonLabel => 'ކޮޕީ';
+
+  @override
+  String get cutButtonLabel => 'ކެފުން';
+
+  @override
+  String get datePickerDateOrderString => 'އެމްޑީ';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ތާރީޚު_ވަގުތު_ދުވަސްމުއްދަތު';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ގަޑިއިރުގަ އެވެ';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ގަޑިއިރުގަ އެވެ';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 މިނެޓް';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$މިނިޓް މިނެޓް';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ވެއްޓިއްޖެއެވެ';
+
+  @override
+  String get expansionTileCollapsedHint => 'ފުޅާކުރުމަށް ޑަބަލް ޓޭޕް ޖަހާށެވެ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'އިތުރު ތަފްސީލަށް ފުޅާކޮށްލައްވާށެވެ';
+
+  @override
+  String get expansionTileExpandedHint => 'ޑަބަލް ޓޭޕް ޖަހައިގެން ކޮލަޕްސް ކޮށްލާށެވެ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ހޭނެތިގެން ވެއްޓުން';
+
+  @override
+  String get lookUpButtonLabel => 'ލޫކް އަޕް';
+
+  @override
+  String get menuDismissLabel => 'ޑިސްމިސް މެނޫ';
+
+  @override
+  String get modalBarrierDismissLabel => 'ދުރުކޮށްލުން';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'އެއްވެސް ބަދަލެއް ނުފެނެއެވެ';
+
+  @override
+  String get pasteButtonLabel => 'ޕޭސްޓް ކޮށްލާށެވެ';
+
+  @override
+  String get postMeridiemAbbreviation => 'ޕީއެމް';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ހޯދުން';
+
+  @override
+  String get searchWebButtonLabel => 'ސަރޗް ވެބް';
+
+  @override
+  String get selectAllButtonLabel => 'ހުރިހާ އެއްޗެއް ހޮވާށެވެ';
+
+  @override
+  String get shareButtonLabel => 'ޙިއްސާ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'ޓެބް $tabIndex ގެ $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ގަޑިއިރު';
+
+  @override
+  String get timerPickerHourLabelOther => 'ގަޑިއިރުތަކެއް';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'މިން.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'މިން.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ސެކްޝަން.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ސެކްޝަން.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'މިއަދު';
+}
+
+/// The translations for Dzongkha (`dz`).
+class CupertinoLocalizationDz extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Dzongkha.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationDz({
+    super.localeName = 'dz',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'དྲན༌ཤེས༌ཅན';
+
+  @override
+  String get anteMeridiemAbbreviation => 'འབྲེལ་བའི་བྱ་ཚིག';
+
+  @override
+  String get backButtonLabel => 'ལོག་འོང་ནི';
+
+  @override
+  String get cancelButtonLabel => 'ཆ་མེད་བཏང་པ་';
+
+  @override
+  String get clearButtonLabel => 'གསལ་ཏོག་ཏོ';
+
+  @override
+  String get collapsedHint => 'རྒྱ་སྐྱེད་འབད་ཡོདཔ།';
+
+  @override
+  String get copyButtonLabel => 'འདྲ་བཤུས།';
+
+  @override
+  String get cutButtonLabel => 'བཏོག་ནི';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ཚེས་གྲངས་_དུས་ཚོད།_ཉིན་དུས་ཡུན།';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ཆུ་ཚོད་ཀྱི་ཆུ་ཚོད།';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ཆུ་ཚོད་ཀྱི་ཆུ་ཚོད།';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'སྐར་མ་༡།';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$སྐར་མ་སྐར་མ།';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'བརྡིབས་ཡོདཔ།';
+
+  @override
+  String get expansionTileCollapsedHint => 'རྒྱ་བསྐྱེད་འབད་ནི་ལུ་ཨེབ་གཏང་གཉིས།';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'ཁ་གསལ་གྱི་དོན་ལུ་རྒྱ་བསྐྱེད་འབད།';
+
+  @override
+  String get expansionTileExpandedHint => 'བརྡིབས་ནིའི་དོན་ལུ་ ཨེབ་ཐེངས་གཉིས།';
+
+  @override
+  String get expansionTileExpandedTapHint => 'རམ་པ';
+
+  @override
+  String get lookUpButtonLabel => 'ཡར་བལྟ།';
+
+  @override
+  String get menuDismissLabel => 'དཀར་ཆག་བཏོན་གཏང་།';
+
+  @override
+  String get modalBarrierDismissLabel => 'ཁུངས༌མེད༌བརྩི༌ནི';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ཚབ་མ་འཚོལ་མ་ཐོབ།';
+
+  @override
+  String get pasteButtonLabel => 'སྦྱར།';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'འཚོལ༌ནི';
+
+  @override
+  String get searchWebButtonLabel => 'ཡོངས་འབྲེལ་འཚོལ་ཞིབ།';
+
+  @override
+  String get selectAllButtonLabel => 'ཆ་མཉམ་སེལ་འཐུ་འབད།';
+
+  @override
+  String get shareButtonLabel => 'བགོ་བཤའ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$tabCount གི་ མཆོང་ལྡེ་ $མཆོང་ལྡེ་ཟུར་ཐོ།';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ཆུ༌ཚོད';
+
+  @override
+  String get timerPickerHourLabelOther => 'ཆུ༌ཚོད༌';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'སྐར་མ།';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'སྐར་མ།';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'ད་རེས';
+}
+
+/// The translations for Ewe (`ee`).
+class CupertinoLocalizationEe extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Ewe.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationEe({
+    super.localeName = 'ee',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Ŋute';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NYE';
+
+  @override
+  String get backButtonLabel => 'Megbe';
+
+  @override
+  String get cancelButtonLabel => 'Te fli ɖe eme';
+
+  @override
+  String get clearButtonLabel => 'Me kᴐ';
+
+  @override
+  String get collapsedHint => 'Wokekee ɖe enu';
+
+  @override
+  String get copyButtonLabel => 'Kpɔ eƒe kɔpi';
+
+  @override
+  String get cutButtonLabel => 'Lã';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ŋkeke_ɣeyiɣi_ŋkekePeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$gaƒoƒo ƒe gaƒoƒo';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$gaƒoƒo ƒe gaƒoƒo';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Aɖabaƒoƒo 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$aɖabaƒoƒo minitiwo';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Womu anyi';
+
+  @override
+  String get expansionTileCollapsedHint => 'zi eve be nàkekee ɖe enu';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Keke ɖe enu hena numeɖeɖe bubuwo';
+
+  @override
+  String get expansionTileExpandedHint => 'zi eve tap be wòadze anyi';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Dze anyi';
+
+  @override
+  String get lookUpButtonLabel => 'Kpɔ Dziƒo';
+
+  @override
+  String get menuDismissLabel => 'Ðe asi le menu ŋu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ɖe asi le eŋu';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Womekpɔ Ame aɖeke Ðe Eteƒe O';
+
+  @override
+  String get pasteButtonLabel => 'Kpe ɖe eŋu';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Di';
+
+  @override
+  String get searchWebButtonLabel => 'Di Nyatakakadzraɖoƒea';
+
+  @override
+  String get selectAllButtonLabel => 'Tia Wo Katã';
+
+  @override
+  String get shareButtonLabel => 'Ma...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ƒe $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'gaƒoƒo';
+
+  @override
+  String get timerPickerHourLabelOther => 'gaƒoƒowo';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Egbe';
 }
 
 /// The translations for Modern Greek (`el`).
@@ -2935,7 +9398,7 @@ class CupertinoLocalizationEl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Διαγραφή';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Αναπτυγμένος';
 
   @override
   String get copyButtonLabel => 'Αντιγραφή';
@@ -2947,7 +9410,7 @@ class CupertinoLocalizationEl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ημερομηνία_ώρα_ημέραΠερίοδος';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -2986,22 +9449,22 @@ class CupertinoLocalizationEl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Συμπτυγμένο';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'διπλό πάτημα για ανάπτυξη';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Αναπτύξτε για περισσότερες λεπτομέρειες';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'διπλό πάτημα για σύμπτυξη';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Κατάρρευση';
 
   @override
-  String get lookUpButtonLabel => 'Look Up';
+  String get lookUpButtonLabel => 'Κοιτάζω πάνω';
 
   @override
   String get menuDismissLabel => 'Παράβλεψη μενού';
@@ -3523,6 +9986,196 @@ class CupertinoLocalizationEnZa extends CupertinoLocalizationEn {
   String get selectAllButtonLabel => 'Select all';
 }
 
+/// The translations for Esperanto (`eo`).
+class CupertinoLocalizationEo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Esperanto.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationEo({
+    super.localeName = 'eo',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alarmo';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Reen';
+
+  @override
+  String get cancelButtonLabel => 'Nuligi';
+
+  @override
+  String get clearButtonLabel => 'Klara';
+
+  @override
+  String get collapsedHint => 'Vastigita';
+
+  @override
+  String get copyButtonLabel => 'Kopii';
+
+  @override
+  String get cutButtonLabel => 'Tranĉi';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dato_tempo_tagoPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => 'horo';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => 'horo';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minutoj';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kolapsinta';
+
+  @override
+  String get expansionTileCollapsedHint => 'duobla frapeto por pligrandigi';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Pligrandigi por pliaj detaloj';
+
+  @override
+  String get expansionTileExpandedHint => 'duobla frapeto por kolapsi';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kolapso';
+
+  @override
+  String get lookUpButtonLabel => 'Rigardu Supren';
+
+  @override
+  String get menuDismissLabel => 'Forigi menuon';
+
+  @override
+  String get modalBarrierDismissLabel => 'Malakcepti';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Neniuj anstataŭaĵoj trovitaj';
+
+  @override
+  String get pasteButtonLabel => 'Alglui';
+
+  @override
+  String get postMeridiemAbbreviation => 'Ĉefministro';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Serĉi';
+
+  @override
+  String get searchWebButtonLabel => 'Serĉi en la Reto';
+
+  @override
+  String get selectAllButtonLabel => 'Elektu Ĉion';
+
+  @override
+  String get shareButtonLabel => 'Kunhavigi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex de $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'horo';
+
+  @override
+  String get timerPickerHourLabelOther => 'horoj';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'minutoj';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'minutoj';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hodiaŭ';
+}
+
 /// The translations for Spanish Castilian (`es`).
 class CupertinoLocalizationEs extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Spanish Castilian.
@@ -3557,7 +10210,7 @@ class CupertinoLocalizationEs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Borrar';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Expandido';
 
   @override
   String get copyButtonLabel => 'Copiar';
@@ -3569,7 +10222,7 @@ class CupertinoLocalizationEs extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'fecha_hora_díaPeriodo';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -3608,19 +10261,19 @@ class CupertinoLocalizationEs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Colapsado';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'Toca dos veces para expandir';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Expandir para más detalles';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'doble toque para colapsar';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Colapsar';
 
   @override
   String get lookUpButtonLabel => 'Buscador visual';
@@ -3750,6 +10403,9 @@ class CupertinoLocalizationEs419 extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -3794,6 +10450,9 @@ class CupertinoLocalizationEsAr extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -3842,6 +10501,9 @@ class CupertinoLocalizationEsBo extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -3886,6 +10548,9 @@ class CupertinoLocalizationEsCl extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -3934,6 +10599,9 @@ class CupertinoLocalizationEsCo extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -3978,6 +10646,9 @@ class CupertinoLocalizationEsCr extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4026,6 +10697,9 @@ class CupertinoLocalizationEsDo extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4070,6 +10744,9 @@ class CupertinoLocalizationEsEc extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4118,6 +10795,9 @@ class CupertinoLocalizationEsGt extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4162,6 +10842,9 @@ class CupertinoLocalizationEsHn extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4210,6 +10893,9 @@ class CupertinoLocalizationEsMx extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4254,6 +10940,9 @@ class CupertinoLocalizationEsNi extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4302,6 +10991,9 @@ class CupertinoLocalizationEsPa extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4346,6 +11038,9 @@ class CupertinoLocalizationEsPe extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4394,6 +11089,9 @@ class CupertinoLocalizationEsPr extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4438,6 +11136,9 @@ class CupertinoLocalizationEsPy extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4486,6 +11187,9 @@ class CupertinoLocalizationEsSv extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4530,6 +11234,9 @@ class CupertinoLocalizationEsUs extends CupertinoLocalizationEs {
 
   @override
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
 
   @override
   String get anteMeridiemAbbreviation => 'a.m.';
@@ -4578,6 +11285,9 @@ class CupertinoLocalizationEsUy extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4624,6 +11334,9 @@ class CupertinoLocalizationEsVe extends CupertinoLocalizationEs {
   String get datePickerHourSemanticsLabelOther => r'$hour en punto';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'a.m.';
 
   @override
@@ -4667,7 +11380,7 @@ class CupertinoLocalizationEt extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Kustutamine';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Laiendatud';
 
   @override
   String get copyButtonLabel => 'Kopeeri';
@@ -4679,7 +11392,7 @@ class CupertinoLocalizationEt extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'kuupäev_kellaaeg_päevPeriood';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -4718,22 +11431,22 @@ class CupertinoLocalizationEt extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Kokkuvarisenud';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'topeltpuudutage laiendamiseks';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Lisateabe saamiseks laienda';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'topeltpuudutage kokkuvoldimiseks';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kokkuvarisemine';
 
   @override
-  String get lookUpButtonLabel => 'Look Up';
+  String get lookUpButtonLabel => 'Vaata üles';
 
   @override
   String get menuDismissLabel => 'Sulge menüü';
@@ -4857,7 +11570,7 @@ class CupertinoLocalizationEu extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Garbitu';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Zabalduta';
 
   @override
   String get copyButtonLabel => 'Kopiatu';
@@ -4869,7 +11582,7 @@ class CupertinoLocalizationEu extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'ymd';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'data_ordua_egunaAldia';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -4908,19 +11621,19 @@ class CupertinoLocalizationEu extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Tolestuta';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'sakatu bi aldiz zabaltzeko';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Xehetasun gehiago lortzeko zabaldu';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'sakatu bi aldiz tolesteko';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Tolestu';
 
   @override
   String get lookUpButtonLabel => 'Bilatu';
@@ -4938,7 +11651,7 @@ class CupertinoLocalizationEu extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Itsatsi';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'Lehen Ministroa';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Bilatu';
@@ -4980,10 +11693,10 @@ class CupertinoLocalizationEu extends GlobalCupertinoLocalizations {
   String? get timerPickerMinuteLabelMany => null;
 
   @override
-  String? get timerPickerMinuteLabelOne => 'min.';
+  String? get timerPickerMinuteLabelOne => 'minutu';
 
   @override
-  String get timerPickerMinuteLabelOther => 'min.';
+  String get timerPickerMinuteLabelOther => 'minutu';
 
   @override
   String? get timerPickerMinuteLabelTwo => null;
@@ -5047,7 +11760,7 @@ class CupertinoLocalizationFa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'پاک کردن';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'گسترش یافته';
 
   @override
   String get copyButtonLabel => 'کپی';
@@ -5059,7 +11772,7 @@ class CupertinoLocalizationFa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'ymd';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'تاریخ_زمان_روزدوره';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -5098,19 +11811,19 @@ class CupertinoLocalizationFa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'فروریخته';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'برای گسترش، دوبار ضربه بزنید';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'برای جزئیات بیشتر، گسترش دهید';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'برای جمع کردن، دوبار ضربه بزنید';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'جمع کردن';
 
   @override
   String get lookUpButtonLabel => 'جستجو';
@@ -5203,6 +11916,196 @@ class CupertinoLocalizationFa extends GlobalCupertinoLocalizations {
   String get todayLabel => 'امروز';
 }
 
+/// The translations for Fulah (`ff`).
+class CupertinoLocalizationFf extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Fulah.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationFf({
+    super.localeName = 'ff',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Hakika';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Bawo';
+
+  @override
+  String get cancelButtonLabel => 'Willugo';
+
+  @override
+  String get clearButtonLabel => 'Labde';
+
+  @override
+  String get collapsedHint => 'Yaajnaama';
+
+  @override
+  String get copyButtonLabel => 'Koppir';
+
+  @override
+  String get cutButtonLabel => "Ta'ugo";
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ñalngu_waktu_ñalngu';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$waktu waktu';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$waktu waktu';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Hojomaaji 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$hojomaaji hojomaaji';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yanii';
+
+  @override
+  String get expansionTileCollapsedHint => 'tappude laabi ɗiɗi ngam yaajnude';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Yaajnu ngam ɓeydaade humpitaade';
+
+  @override
+  String get expansionTileExpandedHint => 'tap ɗiɗo ngam ɓuuɓde';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Fallugo';
+
+  @override
+  String get lookUpButtonLabel => 'Ƴeew Dow';
+
+  @override
+  String get menuDismissLabel => 'Jaɓde menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Yoftugo';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Alaa Lomtooji Tawaa';
+
+  @override
+  String get pasteButtonLabel => 'Ɓoorno-ɗaa';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Teffol';
+
+  @override
+  String get searchWebButtonLabel => 'Yiylo Web';
+
+  @override
+  String get selectAllButtonLabel => 'Suɓo Fof';
+
+  @override
+  String get shareButtonLabel => 'Seendugo...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex e $tabLimre';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'njamdi';
+
+  @override
+  String get timerPickerHourLabelOther => 'njamɗe';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'Hojomaaji.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'Hojomaaji.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hande';
+}
+
 /// The translations for Finnish (`fi`).
 class CupertinoLocalizationFi extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Finnish.
@@ -5237,7 +12140,7 @@ class CupertinoLocalizationFi extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Tyhjennä';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Laajennettu';
 
   @override
   String get copyButtonLabel => 'Kopioi';
@@ -5249,7 +12152,7 @@ class CupertinoLocalizationFi extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'päivämäärä_aika_päiväJakso';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -5288,19 +12191,19 @@ class CupertinoLocalizationFi extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Romahtanut';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'kaksoisnapauta laajentaaksesi';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Laajenna saadaksesi lisätietoja';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'kaksoisnapauta kutistaaksesi';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Romahdus';
 
   @override
   String get lookUpButtonLabel => 'Hae';
@@ -5583,6 +12486,196 @@ class CupertinoLocalizationFil extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Ngayon';
 }
 
+/// The translations for Fijian (`fj`).
+class CupertinoLocalizationFj extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Fijian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationFj({
+    super.localeName = 'fj',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Veivakasalataki';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AU';
+
+  @override
+  String get backButtonLabel => 'Lesu tale';
+
+  @override
+  String get cancelButtonLabel => 'Biuta laivi';
+
+  @override
+  String get clearButtonLabel => 'Savasava';
+
+  @override
+  String get collapsedHint => 'Vakarabailevutaki';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Tagutu';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'siga_gauna_sigaGauna';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$auwa na kaloko';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$auwa na kaloko';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 na miniti';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti miniti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Sa lutu';
+
+  @override
+  String get expansionTileCollapsedHint => 'tabaka vakarua me vakarabailevutaki';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Vakarabailevutaka na ikuri ni itukutuku';
+
+  @override
+  String get expansionTileExpandedHint => 'tabaka vakarua me lutu';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Rusa';
+
+  @override
+  String get lookUpButtonLabel => 'Raica cake';
+
+  @override
+  String get menuDismissLabel => 'Vakasuka na menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Vakasivoi';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Sega ni kune e dua na kena isosomi';
+
+  @override
+  String get pasteButtonLabel => 'Vakabira';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Vakasaqaqara';
+
+  @override
+  String get searchWebButtonLabel => 'Vakasaqara na itukutuku';
+
+  @override
+  String get selectAllButtonLabel => 'Digitaka kece';
+
+  @override
+  String get shareButtonLabel => 'Ivotavota...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Taba $ index ni tabana ni $ wiliwili ni tabana';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'auwa';
+
+  @override
+  String get timerPickerHourLabelOther => 'aua';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sekodi.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sekodi.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Nikua';
+}
+
 /// The translations for French (`fr`).
 class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for French.
@@ -5605,7 +12698,7 @@ class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Alerte';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'SUIS';
 
   @override
   String get backButtonLabel => 'Retour';
@@ -5617,7 +12710,7 @@ class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Effacer';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Étendu';
 
   @override
   String get copyButtonLabel => 'Copier';
@@ -5629,7 +12722,7 @@ class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'date_heure_jourPériode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -5668,19 +12761,19 @@ class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Effondré';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'appuyez deux fois pour développer';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Développer pour plus de détails';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'appuyez deux fois pour réduire';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Effondrement';
 
   @override
   String get lookUpButtonLabel => 'Recherche visuelle';
@@ -5698,7 +12791,7 @@ class CupertinoLocalizationFr extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Coller';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'Premier ministre';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Rechercher';
@@ -5804,6 +12897,9 @@ class CupertinoLocalizationFrCa extends CupertinoLocalizationFr {
   String get datePickerHourSemanticsLabelOther => r'$hour heures';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String get anteMeridiemAbbreviation => 'am';
 
   @override
@@ -5817,6 +12913,196 @@ class CupertinoLocalizationFrCa extends CupertinoLocalizationFr {
 
   @override
   String get timerPickerMinuteLabelOther => 'min';
+}
+
+/// The translations for Western Frisian (`fy`).
+class CupertinoLocalizationFy extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Western Frisian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationFy({
+    super.localeName = 'fy',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Warskôging';
+
+  @override
+  String get anteMeridiemAbbreviation => 'BIN';
+
+  @override
+  String get backButtonLabel => 'Rêch';
+
+  @override
+  String get cancelButtonLabel => 'Annulearje';
+
+  @override
+  String get clearButtonLabel => 'Klear';
+
+  @override
+  String get collapsedHint => 'Útwreide';
+
+  @override
+  String get copyButtonLabel => 'Kopy';
+
+  @override
+  String get cutButtonLabel => 'Snije';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'datum_tiid_deiPerioade';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ oere oere';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ oere oere';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minút';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minút minuten';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ynstoart';
+
+  @override
+  String get expansionTileCollapsedHint => 'dûbeltikje om út te wreidzjen';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Útwreidzje foar mear details';
+
+  @override
+  String get expansionTileExpandedHint => 'dûbeltikje om yn te klappen';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ynstoarting';
+
+  @override
+  String get lookUpButtonLabel => 'Omheech sjen';
+
+  @override
+  String get menuDismissLabel => 'Menu ôfslute';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ofwize';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Gjin ferfangingen fûn';
+
+  @override
+  String get pasteButtonLabel => 'Plak';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Sykje';
+
+  @override
+  String get searchWebButtonLabel => 'Sykje op it web';
+
+  @override
+  String get selectAllButtonLabel => 'Selektearje alles';
+
+  @override
+  String get shareButtonLabel => 'Diele...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabYndeks fan $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oere';
+
+  @override
+  String get timerPickerHourLabelOther => 'oeren';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hjoed';
 }
 
 /// The translations for Irish (`ga`).
@@ -5853,7 +13139,7 @@ class CupertinoLocalizationGa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Glan';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Leathnaithe';
 
   @override
   String get copyButtonLabel => 'Cóipeáil';
@@ -5865,7 +13151,7 @@ class CupertinoLocalizationGa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dáta_am_láTréimhse';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour a chlog';
@@ -5904,19 +13190,19 @@ class CupertinoLocalizationGa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Tite';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'tapáil faoi dhó le leathnú';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Leathnaigh le haghaidh tuilleadh sonraí';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'tapáil faoi dhó le filleadh';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Laghdaigh';
 
   @override
   String get lookUpButtonLabel => 'Cuardaigh';
@@ -6009,6 +13295,386 @@ class CupertinoLocalizationGa extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Inniu';
 }
 
+/// The translations for Ga (`gaa`).
+class CupertinoLocalizationGaa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Ga.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationGaa({
+    super.localeName = 'gaa',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Hɛlemɔ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'YE';
+
+  @override
+  String get backButtonLabel => 'Sɛɛ';
+
+  @override
+  String get cancelButtonLabel => 'foo mli';
+
+  @override
+  String get clearButtonLabel => 'Miitsemɔ';
+
+  @override
+  String get collapsedHint => 'Alɛɛ mli';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Fala';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'gbi_be_gbiBe';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ŋmɛlɛtswaa ŋmɛlɛtswaa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ŋmɛlɛtswaa ŋmɛlɛtswaa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Minitii 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti minitii';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Egbee shi';
+
+  @override
+  String get expansionTileCollapsedHint => 'nyɛɛ nɔ shii enyɔ koni okɛgbala mli';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Gbalamɔ mli kɛha saji krokomɛi';
+
+  @override
+  String get expansionTileExpandedHint => 'tswaa shii enyɔ koni egbee shi';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Gbeeshi';
+
+  @override
+  String get lookUpButtonLabel => 'Kwɛmɔ Ŋwɛi';
+
+  @override
+  String get menuDismissLabel => 'Shĩ menyu lɛ';
+
+  @override
+  String get modalBarrierDismissLabel => 'Shweemɔ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Anaaa Nɔ ni Akɛbaato Najiaŋ';
+
+  @override
+  String get pasteButtonLabel => 'Kpɛtɛ he';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Taomɔ';
+
+  @override
+  String get searchWebButtonLabel => 'Taomɔ Wɛb lɛ nɔ';
+
+  @override
+  String get selectAllButtonLabel => 'Halamɔ Fɛɛ';
+
+  @override
+  String get shareButtonLabel => 'Jaa...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndeks ni ji $tabKante';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ŋmɛlɛtswa';
+
+  @override
+  String get timerPickerHourLabelOther => 'ŋmɛlɛtswaa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => '10.00.';
+
+  @override
+  String get timerPickerMinuteLabelOther => '10.00.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sɛkɛn.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sɛkɛn.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ŋmene';
+}
+
+/// The translations for Scottish Gaelic Gaelic (`gd`).
+class CupertinoLocalizationGd extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Scottish Gaelic Gaelic.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationGd({
+    super.localeName = 'gd',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Rabhadh';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Air ais';
+
+  @override
+  String get cancelButtonLabel => 'Sguir dheth';
+
+  @override
+  String get clearButtonLabel => 'Glan';
+
+  @override
+  String get collapsedHint => 'Leudaichte';
+
+  @override
+  String get copyButtonLabel => 'Dèan lethbhreac';
+
+  @override
+  String get cutButtonLabel => 'Gearr';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ceann-latha_àm_lathaÙine';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$uair a thìde';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$uair a thìde';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 mionaid';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$mionaid mionaidean';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Air a thuit';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap dà uair gus leudachadh';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Leudaich airson tuilleadh fiosrachaidh';
+
+  @override
+  String get expansionTileExpandedHint => 'tap dùbailte gus a dhùnadh sìos';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Crìonadh';
+
+  @override
+  String get lookUpButtonLabel => 'Thoir sùil air';
+
+  @override
+  String get menuDismissLabel => "Dùin a' chlàr-taice";
+
+  @override
+  String get modalBarrierDismissLabel => 'Cuir às';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Cha deach ath-chur a lorg';
+
+  @override
+  String get pasteButtonLabel => 'Cuir a-steach';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Lorg';
+
+  @override
+  String get searchWebButtonLabel => 'Lorg an Lìon';
+
+  @override
+  String get selectAllButtonLabel => 'Tagh Uile';
+
+  @override
+  String get shareButtonLabel => 'Roinn...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Clàr-amais $tab de $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'uair';
+
+  @override
+  String get timerPickerHourLabelOther => 'uairean';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'mion.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'mion.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'diog.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'diog.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'An-diugh';
+}
+
 /// The translations for Galician (`gl`).
 class CupertinoLocalizationGl extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Galician.
@@ -6043,7 +13709,7 @@ class CupertinoLocalizationGl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Borrar';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Expandido';
 
   @override
   String get copyButtonLabel => 'Copiar';
@@ -6055,7 +13721,7 @@ class CupertinoLocalizationGl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'data_hora_díaPeríodo';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -6094,19 +13760,19 @@ class CupertinoLocalizationGl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Contraído';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'toca dúas veces para expandir';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Expandir para obter máis detalles';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'Toca dúas veces para contraer';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Contraer';
 
   @override
   String get lookUpButtonLabel => 'Mirar cara arriba';
@@ -6197,6 +13863,386 @@ class CupertinoLocalizationGl extends GlobalCupertinoLocalizations {
 
   @override
   String get todayLabel => 'Hoxe';
+}
+
+/// The translations for Guarani (`gn`).
+class CupertinoLocalizationGn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Guarani.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationGn({
+    super.localeName = 'gn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Marandu';
+
+  @override
+  String get anteMeridiemAbbreviation => 'CHE';
+
+  @override
+  String get backButtonLabel => 'Kupe';
+
+  @override
+  String get cancelButtonLabel => 'Heja';
+
+  @override
+  String get clearButtonLabel => 'Hesakã';
+
+  @override
+  String get collapsedHint => 'Oñembotuichave';
+
+  @override
+  String get copyButtonLabel => 'Kopia rehegua';
+
+  @override
+  String get cutButtonLabel => 'Kytĩ';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ára_aravo_áraPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$aravo aravo';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$aravo aravo';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minuto rehegua';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ho’apaite';
+
+  @override
+  String get expansionTileCollapsedHint => 'doble tapépe oñembotuichave haguã';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Embotuichave reikuaave hag̃ua';
+
+  @override
+  String get expansionTileExpandedHint => 'doble grifo ho’a haguã';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ñembyaipa';
+
+  @override
+  String get lookUpButtonLabel => 'Emaña Yvate gotyo';
+
+  @override
+  String get menuDismissLabel => 'Menú desestimación rehegua';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mboyke';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ndojejuhúi Ñemyengovia';
+
+  @override
+  String get pasteButtonLabel => 'Pega rehegua';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Jeheka';
+
+  @override
+  String get searchWebButtonLabel => 'Ojeporeka Web-pe';
+
+  @override
+  String get selectAllButtonLabel => 'Eiporavo Opavave';
+
+  @override
+  String get shareButtonLabel => "Mboja'o...";
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex $tabCount rehegua';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'aravo';
+
+  @override
+  String get timerPickerHourLabelOther => 'aravokuéra';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ko árape';
+}
+
+/// The translations for Goan Konkani (`gom`).
+class CupertinoLocalizationGom extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Goan Konkani.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationGom({
+    super.localeName = 'gom',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'दक्ष';
+
+  @override
+  String get anteMeridiemAbbreviation => 'हांव';
+
+  @override
+  String get backButtonLabel => 'फाटीं';
+
+  @override
+  String get cancelButtonLabel => 'रद्द';
+
+  @override
+  String get clearButtonLabel => 'नितळ';
+
+  @override
+  String get collapsedHint => 'विस्तारीत केला';
+
+  @override
+  String get copyButtonLabel => 'प्रत करप';
+
+  @override
+  String get cutButtonLabel => 'कातरप';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तारीख_वेळ_दिसकाळ';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$तास वरांचेर';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$तास वरांचेर';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '१ मिनट';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$मिनिट मिनटां';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'कोसळ्ळें';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तार करपाक डबल टॅप करचो';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'चड तपशीलां खातीर विस्तार करात';
+
+  @override
+  String get expansionTileExpandedHint => 'कोसळपाक डबल टॅप करप';
+
+  @override
+  String get expansionTileExpandedTapHint => 'कडसरावचें';
+
+  @override
+  String get lookUpButtonLabel => 'वयर पळयात';
+
+  @override
+  String get menuDismissLabel => 'मेनू डिसमिस करचें';
+
+  @override
+  String get modalBarrierDismissLabel => 'बडतर्फ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ताचे सुवातेर बदल मेळूंक नात';
+
+  @override
+  String get pasteButtonLabel => 'पेस्ट करप';
+
+  @override
+  String get postMeridiemAbbreviation => 'पीएम';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'सोद';
+
+  @override
+  String get searchWebButtonLabel => 'वेब सोदप';
+
+  @override
+  String get selectAllButtonLabel => 'सगळे निवडात';
+
+  @override
+  String get shareButtonLabel => 'वांटो...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'टॅब $tabCount चो अनुक्रमणिका';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'वर';
+
+  @override
+  String get timerPickerHourLabelOther => 'वरां';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मि.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मि.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेक.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेक.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'आयज';
 }
 
 /// The translations for Swiss German Alemannic Alsatian (`gsw`).
@@ -6411,7 +14457,7 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'અલર્ટ';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'સવારે';
 
   @override
   String get backButtonLabel => 'પાછળ';
@@ -6423,7 +14469,7 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'સાફ કરો';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'વિસ્તૃત';
 
   @override
   String get copyButtonLabel => 'કૉપિ કરો';
@@ -6435,7 +14481,7 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'તારીખ_સમય_દિવસનો સમયગાળો';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -6474,19 +14520,19 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'સંકુચિત';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'વિસ્તૃત કરવા માટે બે વાર ટેપ કરો';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'વધુ વિગતો માટે વિસ્તૃત કરો';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'નાનું કરવા માટે બે વાર ટેપ કરો';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'સંકુચિત કરો';
 
   @override
   String get lookUpButtonLabel => 'શોધો';
@@ -6504,7 +14550,7 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'પેસ્ટ કરો';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'પીએમ';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'શોધો';
@@ -6579,6 +14625,386 @@ class CupertinoLocalizationGu extends GlobalCupertinoLocalizations {
   String get todayLabel => 'આજે';
 }
 
+/// The translations for Hausa (`ha`).
+class CupertinoLocalizationHa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hausa.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHa({
+    super.localeName = 'ha',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Fadakarwa';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Baya';
+
+  @override
+  String get cancelButtonLabel => 'Soke';
+
+  @override
+  String get clearButtonLabel => 'Share';
+
+  @override
+  String get collapsedHint => 'Fadada';
+
+  @override
+  String get copyButtonLabel => 'Kwafi';
+
+  @override
+  String get cutButtonLabel => 'Yanke';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'karfe awa $';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'karfe awa $';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Minti 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'mintina $minti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ya ruguje';
+
+  @override
+  String get expansionTileCollapsedHint => 'danna sau biyu don faɗaɗa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Fadada don ƙarin bayani';
+
+  @override
+  String get expansionTileExpandedHint => 'danna sau biyu don rushewa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Rushewa';
+
+  @override
+  String get lookUpButtonLabel => 'Duba sama';
+
+  @override
+  String get menuDismissLabel => 'Korar menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Korar';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ba a Samu Canje-canje ba';
+
+  @override
+  String get pasteButtonLabel => 'Manna';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Bincika';
+
+  @override
+  String get searchWebButtonLabel => 'Bincika Yanar Gizo';
+
+  @override
+  String get selectAllButtonLabel => 'Zaɓi Duk';
+
+  @override
+  String get shareButtonLabel => 'Raba...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $ tabIndex na $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'awa';
+
+  @override
+  String get timerPickerHourLabelOther => 'hours';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'dakika';
+
+  @override
+  String get timerPickerSecondLabelOther => 'dakika';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Yau';
+}
+
+/// The translations for Hawaiian (`haw`).
+class CupertinoLocalizationHaw extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hawaiian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHaw({
+    super.localeName = 'haw',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Makaʻala';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Ke kua';
+
+  @override
+  String get cancelButtonLabel => 'Hoʻopau';
+
+  @override
+  String get clearButtonLabel => 'Akaka';
+
+  @override
+  String get collapsedHint => 'Hoʻonui ʻia';
+
+  @override
+  String get copyButtonLabel => 'kope';
+
+  @override
+  String get cutButtonLabel => 'ʻOki';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ hora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ hora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuke';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ minuke minuke';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ua hāʻule';
+
+  @override
+  String get expansionTileCollapsedHint => 'paʻi pālua e hoʻonui';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'E hoʻonui no nā kikoʻī hou aku';
+
+  @override
+  String get expansionTileExpandedHint => 'paʻi pālua e hāʻule';
+
+  @override
+  String get expansionTileExpandedTapHint => 'E hāʻule';
+
+  @override
+  String get lookUpButtonLabel => 'Nānā i lune';
+
+  @override
+  String get menuDismissLabel => 'Hoʻopau i ka papa kuhikuhi';
+
+  @override
+  String get modalBarrierDismissLabel => 'Hoʻokuʻu';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ʻAʻohe mea pani i loaʻa';
+
+  @override
+  String get pasteButtonLabel => 'Hoʻopili';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Huli';
+
+  @override
+  String get searchWebButtonLabel => 'Huli Pūnaewele';
+
+  @override
+  String get selectAllButtonLabel => 'E koho i nā mea a pau';
+
+  @override
+  String get shareButtonLabel => 'Kaʻana like...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $ tabIndex o $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'hola';
+
+  @override
+  String get timerPickerHourLabelOther => 'hola';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'I kēia lā';
+}
+
 /// The translations for Hebrew (`he`).
 class CupertinoLocalizationHe extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Hebrew.
@@ -6613,7 +15039,7 @@ class CupertinoLocalizationHe extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ניקוי';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'מוּרחָב';
 
   @override
   String get copyButtonLabel => 'העתקה';
@@ -6625,7 +15051,7 @@ class CupertinoLocalizationHe extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'תאריך_שעה_יוםתקופה';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -6664,19 +15090,19 @@ class CupertinoLocalizationHe extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'מכווץ';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'הקש פעמיים כדי להרחיב';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'הרחב לפרטים נוספים';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'הקש פעמיים כדי לכווץ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'הִתמוֹטְטוּת';
 
   @override
   String get lookUpButtonLabel => 'חיפוש';
@@ -6694,7 +15120,7 @@ class CupertinoLocalizationHe extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'הדבקה';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'רֹאשׁ הַמֶמשָׁלָה';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'חיפוש';
@@ -6791,7 +15217,7 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'अलर्ट';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'पूर्वाह्न';
 
   @override
   String get backButtonLabel => 'वापस जाएं';
@@ -6803,7 +15229,7 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'मिटाएं';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'विस्तारित';
 
   @override
   String get copyButtonLabel => 'कॉपी करें';
@@ -6815,7 +15241,7 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'दिनांक_समय_दिनअवधि';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -6854,19 +15280,19 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'संक्षिप्त किए गए';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'विस्तार करने के लिए डबल टैप करें';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'अधिक जानकारी के लिए विस्तृत करें';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'संक्षिप्त करने के लिए डबल टैप करें';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'गिर जाना';
 
   @override
   String get lookUpButtonLabel => 'लुक अप बटन';
@@ -6884,7 +15310,7 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'चिपकाएं';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'बजे';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'खोजें';
@@ -6959,6 +15385,386 @@ class CupertinoLocalizationHi extends GlobalCupertinoLocalizations {
   String get todayLabel => 'आज';
 }
 
+/// The translations for Hiligaynon (`hil`).
+class CupertinoLocalizationHil extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hiligaynon.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHil({
+    super.localeName = 'hil',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerto';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AKO';
+
+  @override
+  String get backButtonLabel => 'Balik';
+
+  @override
+  String get cancelButtonLabel => 'I-kansel';
+
+  @override
+  String get clearButtonLabel => 'Maathag';
+
+  @override
+  String get collapsedHint => 'Ginpasangkad';
+
+  @override
+  String get copyButtonLabel => 'Kopyaha';
+
+  @override
+  String get cutButtonLabel => 'Utod';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 ka minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto nga mga minuto';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Narumpag';
+
+  @override
+  String get expansionTileCollapsedHint => 'dobleha ang pag-tap para mapasangkad';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Palaparon para sa dugang nga mga detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'doble nga pag-tap sa pag-collapse';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Nalipong';
+
+  @override
+  String get lookUpButtonLabel => 'Tan-awa';
+
+  @override
+  String get menuDismissLabel => 'Isikway ang menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Maghalin';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Wala sing Nakita nga Kapuli';
+
+  @override
+  String get pasteButtonLabel => 'Ipapilit';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Magpangita';
+
+  @override
+  String get searchWebButtonLabel => 'Pangitaa ang Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilia ang Tanan';
+
+  @override
+  String get shareButtonLabel => 'Paambit...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex sang $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Subong nga adlaw';
+}
+
+/// The translations for Hmong Mong (`hmn`).
+class CupertinoLocalizationHmn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hmong Mong.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHmn({
+    super.localeName = 'hmn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Ceeb toom';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Rov qab';
+
+  @override
+  String get cancelButtonLabel => 'Tso tseg';
+
+  @override
+  String get clearButtonLabel => 'Ntshiab';
+
+  @override
+  String get collapsedHint => 'Nthuav';
+
+  @override
+  String get copyButtonLabel => 'Luam';
+
+  @override
+  String get cutButtonLabel => 'Txiav';
+
+  @override
+  String get datePickerDateOrderString => 'mdy ua';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ teev';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ teev';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 feeb';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ feeb feeb';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Poob lawm';
+
+  @override
+  String get expansionTileCollapsedHint => 'kais ob zaug kom nthuav dav';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Nthuav kom paub meej ntxiv';
+
+  @override
+  String get expansionTileExpandedHint => 'kais ob zaug kom tawg';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kaw';
+
+  @override
+  String get lookUpButtonLabel => 'Saib';
+
+  @override
+  String get menuDismissLabel => 'Tshem tawm cov ntawv qhia zaub mov';
+
+  @override
+  String get modalBarrierDismissLabel => 'Tso tseg';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tsis Muaj Kev Hloov Pauv Pom';
+
+  @override
+  String get pasteButtonLabel => 'Muab tshuaj txhuam';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Nrhiav';
+
+  @override
+  String get searchWebButtonLabel => 'Nrhiav Web';
+
+  @override
+  String get selectAllButtonLabel => 'Xaiv Txhua';
+
+  @override
+  String get shareButtonLabel => 'Qhia...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'teev';
+
+  @override
+  String get timerPickerHourLabelOther => 'teev';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hnub no';
+}
+
 /// The translations for Croatian (`hr`).
 class CupertinoLocalizationHr extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Croatian.
@@ -6993,7 +15799,7 @@ class CupertinoLocalizationHr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Izbriši';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Prošireno';
 
   @override
   String get copyButtonLabel => 'Kopiraj';
@@ -7005,7 +15811,7 @@ class CupertinoLocalizationHr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_vrijeme_danRazdoblje';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour sata';
@@ -7044,19 +15850,19 @@ class CupertinoLocalizationHr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Sažeto';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dvaput dodirnite za proširenje';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Proširi za više detalja';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dvaput dodirnite za sažimanje';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kolaps';
 
   @override
   String get lookUpButtonLabel => 'Pogled prema gore';
@@ -7149,6 +15955,386 @@ class CupertinoLocalizationHr extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Danas';
 }
 
+/// The translations for Hunsrik (`hrx`).
+class CupertinoLocalizationHrx extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Hunsrik.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHrx({
+    super.localeName = 'hrx',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alarm';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SIN';
+
+  @override
+  String get backButtonLabel => 'Tsurik';
+
+  @override
+  String get cancelButtonLabel => 'ap saan';
+
+  @override
+  String get clearButtonLabel => 'Taytlich';
+
+  @override
+  String get collapsedHint => 'Ferkreest';
+
+  @override
+  String get copyButtonLabel => 'Kopie';
+
+  @override
+  String get cutButtonLabel => 'Xnayte';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'taach_uer_taachPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$xtun uer';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$xtun uer';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minut';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minute';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kolaps';
+
+  @override
+  String get expansionTileCollapsedHint => 'tswaay mool klike fer se aus prayte';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Tuu tich aus prayte fer mee informatsioone';
+
+  @override
+  String get expansionTileExpandedHint => 'tswaay krap fer se xmayse';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Samerfale';
+
+  @override
+  String get lookUpButtonLabel => 'Kuk uf';
+
+  @override
+  String get menuDismissLabel => 'Menü wech xafe';
+
+  @override
+  String get modalBarrierDismissLabel => 'Fray lose';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Keen ersatz kefun';
+
+  @override
+  String get pasteButtonLabel => 'Kleef';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Suuche';
+
+  @override
+  String get searchWebButtonLabel => 'Suuch in te Web';
+
+  @override
+  String get selectAllButtonLabel => 'Ales raus suuche .';
+
+  @override
+  String get shareButtonLabel => 'Aus teele...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex fon $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'xtun';
+
+  @override
+  String get timerPickerHourLabelOther => 'xtuune';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hayt';
+}
+
+/// The translations for Haitian Haitian Creole (`ht`).
+class CupertinoLocalizationHt extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Haitian Haitian Creole.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationHt({
+    super.localeName = 'ht',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alèt';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Retounen';
+
+  @override
+  String get cancelButtonLabel => 'Anile';
+
+  @override
+  String get clearButtonLabel => 'Klè';
+
+  @override
+  String get collapsedHint => 'Elaji';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Koupe';
+
+  @override
+  String get datePickerDateOrderString => 'mèdi';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dat_lè_jouPeryòd';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'lè $è';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'lè $è';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Tonbe';
+
+  @override
+  String get expansionTileCollapsedHint => 'tape de fwa pou elaji';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Elaji pou plis detay';
+
+  @override
+  String get expansionTileExpandedHint => 'Tape de fwa pou redui';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Redwi';
+
+  @override
+  String get lookUpButtonLabel => 'Gade anlè';
+
+  @override
+  String get menuDismissLabel => 'Kite meni an';
+
+  @override
+  String get modalBarrierDismissLabel => 'Rejte';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Pa gen ranplasman yo jwenn';
+
+  @override
+  String get pasteButtonLabel => 'Kole';
+
+  @override
+  String get postMeridiemAbbreviation => 'Premye Minis';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Rechèch';
+
+  @override
+  String get searchWebButtonLabel => 'Rechèch sou entènèt';
+
+  @override
+  String get selectAllButtonLabel => 'Chwazi tout';
+
+  @override
+  String get shareButtonLabel => 'Pataje...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabEndèks nan $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'èdtan';
+
+  @override
+  String get timerPickerHourLabelOther => 'èdtan';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'minit';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'minit';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'seg.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'seg.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Jodi a';
+}
+
 /// The translations for Hungarian (`hu`).
 class CupertinoLocalizationHu extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Hungarian.
@@ -7183,7 +16369,7 @@ class CupertinoLocalizationHu extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Törlés';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Kiterjesztett';
 
   @override
   String get copyButtonLabel => 'Másolás';
@@ -7234,19 +16420,19 @@ class CupertinoLocalizationHu extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Összeomlott';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dupla koppintás a kibontáshoz';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'További részletekért bontsa ki';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dupla koppintás az összecsukáshoz';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Összeomlás';
 
   @override
   String get lookUpButtonLabel => 'Felfelé nézés';
@@ -7361,7 +16547,7 @@ class CupertinoLocalizationHy extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Ծանուցում';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'Առավոտյան';
 
   @override
   String get backButtonLabel => 'Հետ';
@@ -7373,7 +16559,7 @@ class CupertinoLocalizationHy extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Մաքրել';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Ընդլայնված';
 
   @override
   String get copyButtonLabel => 'Պատճենել';
@@ -7385,7 +16571,7 @@ class CupertinoLocalizationHy extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ամսաթիվ_ժամանակ_օրՊարբերություն';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -7424,19 +16610,19 @@ class CupertinoLocalizationHy extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Ծալված է';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'կրկնակի հպեք՝ ընդարձակելու համար';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Ընդարձակել՝ ավելի շատ մանրամասների համար';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'կրկնակի հպեք՝ ծալելու համար';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Ծալել';
 
   @override
   String get lookUpButtonLabel => 'Փնտրել';
@@ -7551,7 +16737,7 @@ class CupertinoLocalizationId extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Notifikasi';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'PAGI';
 
   @override
   String get backButtonLabel => 'Kembali';
@@ -7563,7 +16749,7 @@ class CupertinoLocalizationId extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Hapus';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Diperluas';
 
   @override
   String get copyButtonLabel => 'Salin';
@@ -7575,7 +16761,7 @@ class CupertinoLocalizationId extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_hariPeriode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -7614,19 +16800,19 @@ class CupertinoLocalizationId extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Runtuh';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ketuk dua kali untuk memperluas';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Perluas untuk detail lebih lanjut';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ketuk dua kali untuk menciutkan';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Runtuh';
 
   @override
   String get lookUpButtonLabel => 'Cari';
@@ -7719,6 +16905,386 @@ class CupertinoLocalizationId extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Hari ini';
 }
 
+/// The translations for Igbo (`ig`).
+class CupertinoLocalizationIg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Igbo.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationIg({
+    super.localeName = 'ig',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Njikere';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Azu';
+
+  @override
+  String get cancelButtonLabel => 'Kagbuo';
+
+  @override
+  String get clearButtonLabel => 'Kpochapụ';
+
+  @override
+  String get collapsedHint => 'Gbasaa';
+
+  @override
+  String get copyButtonLabel => 'Detuo';
+
+  @override
+  String get cutButtonLabel => 'Bee';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'elekere $ elekere';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'elekere $ elekere';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Nkeji 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'nkeji $nkeji';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'dara';
+
+  @override
+  String get expansionTileCollapsedHint => 'Pịa ugboro abụọ iji gbasaa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Gbasaa maka nkọwa ndị ọzọ';
+
+  @override
+  String get expansionTileExpandedHint => 'Pịa ugboro abụọ ka ọ daa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'daa';
+
+  @override
+  String get lookUpButtonLabel => 'Lelie anya';
+
+  @override
+  String get menuDismissLabel => 'Wepụ menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Wepụ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Enweghị Ndochi Ahụrụ';
+
+  @override
+  String get pasteButtonLabel => 'Tapawa';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Chọọ';
+
+  @override
+  String get searchWebButtonLabel => 'Chọọ Webụsaịtị';
+
+  @override
+  String get selectAllButtonLabel => 'Họrọ Ha niile';
+
+  @override
+  String get shareButtonLabel => 'Kekọrịta...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex nke $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'awa';
+
+  @override
+  String get timerPickerHourLabelOther => 'awa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sk.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sk.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Taa';
+}
+
+/// The translations for Iloko (`ilo`).
+class CupertinoLocalizationIlo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Iloko.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationIlo({
+    super.localeName = 'ilo',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerto';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Likud';
+
+  @override
+  String get cancelButtonLabel => 'Ikansela';
+
+  @override
+  String get clearButtonLabel => 'Nalawag';
+
+  @override
+  String get collapsedHint => 'Napalawa';
+
+  @override
+  String get copyButtonLabel => 'Kopiaen';
+
+  @override
+  String get cutButtonLabel => 'Puteden';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'petsa_oras_aldawPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras ti oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras ti oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 a minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto nga minuto';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Narbek';
+
+  @override
+  String get expansionTileCollapsedHint => 'doble i-tap tapno lumawa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Palawaen para iti ad-adu pay a detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'doble a tap tapno agrupsa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Marpuog';
+
+  @override
+  String get lookUpButtonLabel => 'Kitaen ti Ngato';
+
+  @override
+  String get menuDismissLabel => 'Dismiss ti menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Papanawen';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Awan ti Nasarakan a Kasukat';
+
+  @override
+  String get pasteButtonLabel => 'I-paste ti';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Agbirok';
+
+  @override
+  String get searchWebButtonLabel => 'Agbirok iti Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilien ti Amin';
+
+  @override
+  String get shareButtonLabel => 'Iparabur...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ti $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'dagiti oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ita nga aldaw';
+}
+
 /// The translations for Icelandic (`is`).
 class CupertinoLocalizationIs extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Icelandic.
@@ -7753,7 +17319,7 @@ class CupertinoLocalizationIs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Hreinsa';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Stækkað';
 
   @override
   String get copyButtonLabel => 'Afrita';
@@ -7765,7 +17331,7 @@ class CupertinoLocalizationIs extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dagsetning_tími_dagurTímabil';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -7804,22 +17370,22 @@ class CupertinoLocalizationIs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Hrunið saman';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'Ýttu tvisvar til að stækka';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Stækka fyrir frekari upplýsingar';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'Ýttu tvisvar til að fella saman';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Hrun';
 
   @override
-  String get lookUpButtonLabel => 'Look Up';
+  String get lookUpButtonLabel => 'Horfa upp';
 
   @override
   String get menuDismissLabel => 'Loka valmynd';
@@ -7931,7 +17497,7 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Avviso';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'SONO';
 
   @override
   String get backButtonLabel => 'Indietro';
@@ -7943,7 +17509,7 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Cancella';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Espanso';
 
   @override
   String get copyButtonLabel => 'Copia';
@@ -7994,19 +17560,19 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Crollato';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'tocca due volte per espandere';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Espandi per maggiori dettagli';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'tocca due volte per comprimere';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Crollo';
 
   @override
   String get lookUpButtonLabel => 'Cerca';
@@ -8024,7 +17590,7 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Incolla';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'Primo Ministro';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Cerca';
@@ -8066,10 +17632,10 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String? get timerPickerMinuteLabelMany => null;
 
   @override
-  String? get timerPickerMinuteLabelOne => 'min.';
+  String? get timerPickerMinuteLabelOne => 'minimo';
 
   @override
-  String get timerPickerMinuteLabelOther => 'min.';
+  String get timerPickerMinuteLabelOther => 'minimo';
 
   @override
   String? get timerPickerMinuteLabelTwo => null;
@@ -8084,10 +17650,10 @@ class CupertinoLocalizationIt extends GlobalCupertinoLocalizations {
   String? get timerPickerSecondLabelMany => null;
 
   @override
-  String? get timerPickerSecondLabelOne => 'sec.';
+  String? get timerPickerSecondLabelOne => 'secondo';
 
   @override
-  String get timerPickerSecondLabelOther => 'sec.';
+  String get timerPickerSecondLabelOther => 'secondo';
 
   @override
   String? get timerPickerSecondLabelTwo => null;
@@ -8121,7 +17687,7 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => '通知';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => '午前';
 
   @override
   String get backButtonLabel => '戻る';
@@ -8133,7 +17699,7 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => '消去';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => '拡大';
 
   @override
   String get copyButtonLabel => 'コピー';
@@ -8145,7 +17711,7 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'ymd';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => '日付_時間_曜日期間';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -8184,19 +17750,19 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => '崩壊';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ダブルタップして拡大';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => '詳細を表示するには展開してください';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ダブルタップして折りたたむ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => '崩壊';
 
   @override
   String get lookUpButtonLabel => '調べる';
@@ -8214,7 +17780,7 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => '貼り付け';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => '首相';
 
   @override
   String get searchTextFieldPlaceholderLabel => '検索';
@@ -8289,6 +17855,386 @@ class CupertinoLocalizationJa extends GlobalCupertinoLocalizations {
   String get todayLabel => '今日';
 }
 
+/// The translations for Javanese (`jv`).
+class CupertinoLocalizationJv extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Javanese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationJv({
+    super.localeName = 'jv',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Tandha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Mbalik';
+
+  @override
+  String get cancelButtonLabel => 'Batal';
+
+  @override
+  String get clearButtonLabel => 'Cetha';
+
+  @override
+  String get collapsedHint => 'Digedhekake';
+
+  @override
+  String get copyButtonLabel => 'Nyalin';
+
+  @override
+  String get cutButtonLabel => 'Cut';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ambruk';
+
+  @override
+  String get expansionTileCollapsedHint => 'tunyuk pindho kanggo nggedhekake';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Expand kanggo rincian liyane';
+
+  @override
+  String get expansionTileExpandedHint => 'tunyuk pindho kanggo ambruk';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ambruk';
+
+  @override
+  String get lookUpButtonLabel => 'Katon munggah';
+
+  @override
+  String get menuDismissLabel => 'Mbusak menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mbucal';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ora Ana Panggantos';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Nggoleki';
+
+  @override
+  String get searchWebButtonLabel => 'Telusuri Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Kabeh';
+
+  @override
+  String get shareButtonLabel => 'Nuduhake...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex saka $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Dina iki';
+}
+
+/// The translations for Javanese (`jw`).
+class CupertinoLocalizationJw extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Javanese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationJw({
+    super.localeName = 'jw',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Tandha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Mbalik';
+
+  @override
+  String get cancelButtonLabel => 'Batal';
+
+  @override
+  String get clearButtonLabel => 'Cetha';
+
+  @override
+  String get collapsedHint => 'Digedhekake';
+
+  @override
+  String get copyButtonLabel => 'Nyalin';
+
+  @override
+  String get cutButtonLabel => 'Cut';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ambruk';
+
+  @override
+  String get expansionTileCollapsedHint => 'tunyuk pindho kanggo nggedhekake';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Expand kanggo rincian liyane';
+
+  @override
+  String get expansionTileExpandedHint => 'tunyuk pindho kanggo ambruk';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ambruk';
+
+  @override
+  String get lookUpButtonLabel => 'Katon munggah';
+
+  @override
+  String get menuDismissLabel => 'Mbusak menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mbucal';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ora Ana Panggantos';
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Nggoleki';
+
+  @override
+  String get searchWebButtonLabel => 'Telusuri Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Kabeh';
+
+  @override
+  String get shareButtonLabel => 'Nuduhake...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex saka $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Dina iki';
+}
+
 /// The translations for Georgian (`ka`).
 class CupertinoLocalizationKa extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Georgian.
@@ -8311,7 +18257,7 @@ class CupertinoLocalizationKa extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'გაფრთხილება';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'დილა';
 
   @override
   String get backButtonLabel => 'უკან';
@@ -8323,7 +18269,7 @@ class CupertinoLocalizationKa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'გასუფთავება';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'გაფართოებული';
 
   @override
   String get copyButtonLabel => 'კოპირება';
@@ -8374,19 +18320,19 @@ class CupertinoLocalizationKa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ჩაკეცილი';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ორჯერ შეეხეთ გასაშლელად';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'გაშლა დამატებითი დეტალებისთვის';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ორჯერ შეეხეთ ჩასაკეცად';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ჩაკეცვა';
 
   @override
   String get lookUpButtonLabel => 'აიხედეთ ზემოთ';
@@ -8404,7 +18350,7 @@ class CupertinoLocalizationKa extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ჩასმა';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'პრემიერ-მინისტრი';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'ძიება';
@@ -8513,7 +18459,7 @@ class CupertinoLocalizationKk extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Өшіру';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Кеңейтілген';
 
   @override
   String get copyButtonLabel => 'Көшіру';
@@ -8525,7 +18471,7 @@ class CupertinoLocalizationKk extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'дата_уақыт_күнКезең';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -8564,19 +18510,19 @@ class CupertinoLocalizationKk extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Жығылған';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'кеңейту үшін екі рет түртіңіз';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Қосымша мәліметтер алу үшін кеңейтіңіз';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'жию үшін екі рет түртіңіз';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Жыйрату';
 
   @override
   String get lookUpButtonLabel => 'Іздеу';
@@ -8691,7 +18637,7 @@ class CupertinoLocalizationKm extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'ជូនដំណឹង';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ព្រឹក';
 
   @override
   String get backButtonLabel => 'ថយក្រោយ';
@@ -8703,7 +18649,7 @@ class CupertinoLocalizationKm extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'សម្អាត';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'បានពង្រីក';
 
   @override
   String get copyButtonLabel => 'ចម្លង';
@@ -8754,19 +18700,19 @@ class CupertinoLocalizationKm extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ដួលរលំ';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ចុចពីរដងដើម្បីពង្រីក';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ពង្រីកសម្រាប់ព័ត៌មានលម្អិតបន្ថែម';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ចុចពីរដងដើម្បីបង្រួម';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ដួលរលំ';
 
   @override
   String get lookUpButtonLabel => 'រកមើល';
@@ -8784,7 +18730,7 @@ class CupertinoLocalizationKm extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ដាក់​ចូល';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'ន';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'ស្វែងរក';
@@ -8893,7 +18839,7 @@ class CupertinoLocalizationKn extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => '\u{ca4}\u{cc6}\u{cb0}\u{cb5}\u{cc1}\u{c97}\u{cca}\u{cb3}\u{cbf}\u{cb8}\u{cbf}';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => '\u{cb5}\u{cbf}\u{cb8}\u{ccd}\u{ca4}\u{cb0}\u{cbf}\u{cb8}\u{cb2}\u{cbe}\u{c97}\u{cbf}\u{ca6}\u{cc6}';
 
   @override
   String get copyButtonLabel => '\u{c95}\u{cbe}\u{caa}\u{cbf}\u{20}\u{cae}\u{cbe}\u{ca1}\u{cbf}';
@@ -8905,7 +18851,7 @@ class CupertinoLocalizationKn extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => '\u{ca6}\u{cbf}\u{ca8}\u{cbe}\u{c82}\u{c95}\u{5f}\u{cb8}\u{cae}\u{caf}\u{5f}\u{ca6}\u{cbf}\u{ca8}\u{ca6}\u{20}\u{c85}\u{cb5}\u{ca7}\u{cbf}';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -8944,19 +18890,19 @@ class CupertinoLocalizationKn extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => '\u{c95}\u{cc1}\u{c97}\u{ccd}\u{c97}\u{cbf}\u{cb8}\u{cb2}\u{cbe}\u{c97}\u{cbf}\u{ca6}\u{cc6}';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => '\u{cb5}\u{cbf}\u{cb8}\u{ccd}\u{ca4}\u{cb0}\u{cbf}\u{cb8}\u{cb2}\u{cc1}\u{20}\u{ca1}\u{cac}\u{cb2}\u{ccd}\u{20}\u{c9f}\u{ccd}\u{caf}\u{cbe}\u{caa}\u{ccd}\u{20}\u{cae}\u{cbe}\u{ca1}\u{cbf}';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => '\u{cb9}\u{cc6}\u{c9a}\u{ccd}\u{c9a}\u{cbf}\u{ca8}\u{20}\u{cb5}\u{cbf}\u{cb5}\u{cb0}\u{c97}\u{cb3}\u{cbf}\u{c97}\u{cbe}\u{c97}\u{cbf}\u{20}\u{cb5}\u{cbf}\u{cb8}\u{ccd}\u{ca4}\u{cb0}\u{cbf}\u{cb8}\u{cbf}';
 
   @override
   String get expansionTileExpandedHint => "double tap to collapse'";
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => '\u{c95}\u{cc1}\u{c97}\u{ccd}\u{c97}\u{cbf}\u{cb8}\u{cc1}';
 
   @override
   String get lookUpButtonLabel => '\u{cae}\u{cc7}\u{cb2}\u{cc6}\u{20}\u{ca8}\u{ccb}\u{ca1}\u{cbf}';
@@ -9083,7 +19029,7 @@ class CupertinoLocalizationKo extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => '삭제';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => '퍼지는';
 
   @override
   String get copyButtonLabel => '복사';
@@ -9134,19 +19080,19 @@ class CupertinoLocalizationKo extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => '붕괴됨';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => '두 번 탭하여 확장';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => '자세한 내용을 보려면 확장하세요';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => '두 번 탭하여 접으세요';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => '무너지다';
 
   @override
   String get lookUpButtonLabel => '찾기';
@@ -9239,6 +19185,576 @@ class CupertinoLocalizationKo extends GlobalCupertinoLocalizations {
   String get todayLabel => '오늘';
 }
 
+/// The translations for Krio (`kri`).
+class CupertinoLocalizationKri extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Krio.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationKri({
+    super.localeName = 'kri',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Pe atɛnshɔn';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Bak';
+
+  @override
+  String get cancelButtonLabel => 'nɔ';
+
+  @override
+  String get clearButtonLabel => 'Klia';
+
+  @override
+  String get collapsedHint => 'Dɛn dɔn mek am big';
+
+  @override
+  String get copyButtonLabel => 'Kɔpi';
+
+  @override
+  String get cutButtonLabel => 'Kɔt';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'deti_taym_dePɛriɔd';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$awa oklɔk';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$awa oklɔk';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit dɛn';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'I dɔn fɔdɔm';
+
+  @override
+  String get expansionTileCollapsedHint => 'dabl tap fɔ mek yu go ebul fɔ go bifo';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Ɛkspɛn fɔ no mɔ bɔt dis';
+
+  @override
+  String get expansionTileExpandedHint => 'dabl tap fɔ mek i fɔdɔm';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Fɔdɔm';
+
+  @override
+  String get lookUpButtonLabel => 'Luk Ɔp';
+
+  @override
+  String get menuDismissLabel => 'Dismis di mɛnyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Pul';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'No Riplesmɛnt Nɔ Fayn';
+
+  @override
+  String get pasteButtonLabel => 'Paste we yu kin yuz';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM na di PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Luk fɔ';
+
+  @override
+  String get searchWebButtonLabel => 'Sɔch Wɛbsayt';
+
+  @override
+  String get selectAllButtonLabel => 'Pik Ɔl di ɔda wan dɛn';
+
+  @override
+  String get shareButtonLabel => 'Shɛb...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndeks fɔ $tabKaunt';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'awa';
+
+  @override
+  String get timerPickerHourLabelOther => 'awa dɛn';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sɛk.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sɛk.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Tide';
+}
+
+/// The translations for Kituba (`ktu`).
+class CupertinoLocalizationKtu extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Kituba.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationKtu({
+    super.localeName = 'ktu',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Kukebisa';
+
+  @override
+  String get anteMeridiemAbbreviation => 'KELE';
+
+  @override
+  String get backButtonLabel => 'Nima';
+
+  @override
+  String get cancelButtonLabel => 'Kuyambula';
+
+  @override
+  String get clearButtonLabel => 'Bunkete';
+
+  @override
+  String get collapsedHint => 'Kuyedisa';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'Mputa';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dati_ntangu_kilumbuNsungi';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ngunga';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ngunga';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Munitu 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti miniti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kubwa';
+
+  @override
+  String get expansionTileCollapsedHint => 'fina mbala zole sambu na kukangula';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Yalumuna sambu na bansangu mingi';
+
+  @override
+  String get expansionTileExpandedHint => 'robinet zole sambu na kubwa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kubwa';
+
+  @override
+  String get lookUpButtonLabel => 'Tala Na Zulu';
+
+  @override
+  String get menuDismissLabel => 'Kukatula menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kukatuka';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Bo me mona ve bantu ya nkaka';
+
+  @override
+  String get pasteButtonLabel => 'Kukanga';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Kusosa';
+
+  @override
+  String get searchWebButtonLabel => 'Sosa Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pona Nionso';
+
+  @override
+  String get shareButtonLabel => 'Kukabula...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $index ya tab ya $ntalu ya tab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ngunga';
+
+  @override
+  String get timerPickerHourLabelOther => 'bangunga';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'Min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'Min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Bubu yai';
+}
+
+/// The translations for Kurdish (`ku`).
+class CupertinoLocalizationKu extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Kurdish.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationKu({
+    super.localeName = 'ku',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Hişyar';
+
+  @override
+  String get anteMeridiemAbbreviation => 'IM';
+
+  @override
+  String get backButtonLabel => 'Paş';
+
+  @override
+  String get cancelButtonLabel => 'Bişûndekirin';
+
+  @override
+  String get clearButtonLabel => 'Zelal';
+
+  @override
+  String get collapsedHint => 'Berfirehkirî';
+
+  @override
+  String get copyButtonLabel => 'Kopî';
+
+  @override
+  String get cutButtonLabel => 'Birrîn';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayDemjimêr';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$saet';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$saet';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 deqîqe';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute deqe';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Hilweşiya';
+
+  @override
+  String get expansionTileCollapsedHint => 'du caran bikirtînin da ku berfireh bikin';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Ji bo bêtir hûrgiliyan berfireh bike';
+
+  @override
+  String get expansionTileExpandedHint => 'du caran bikirtînin da ku bigirin';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Jiberhevketin';
+
+  @override
+  String get lookUpButtonLabel => 'Peyda kirin';
+
+  @override
+  String get menuDismissLabel => 'Menuyê betal bike';
+
+  @override
+  String get modalBarrierDismissLabel => 'Berdan';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tu Şûngir nehatin dîtin';
+
+  @override
+  String get pasteButtonLabel => 'Pêvekirin';
+
+  @override
+  String get postMeridiemAbbreviation => 'Serokwezîr';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Gerr';
+
+  @override
+  String get searchWebButtonLabel => 'Lêgerîna Webê';
+
+  @override
+  String get selectAllButtonLabel => 'Hemûyan Hilbijêre';
+
+  @override
+  String get shareButtonLabel => 'Par...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ji $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'seet';
+
+  @override
+  String get timerPickerHourLabelOther => 'demjimêr';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'deqe';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'deqe';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'çîrk';
+
+  @override
+  String get timerPickerSecondLabelOther => 'çîrk';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Îro';
+}
+
 /// The translations for Kirghiz Kyrgyz (`ky`).
 class CupertinoLocalizationKy extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Kirghiz Kyrgyz.
@@ -9273,7 +19789,7 @@ class CupertinoLocalizationKy extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Тазалоо';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Кеңейтилген';
 
   @override
   String get copyButtonLabel => 'Көчүрүү';
@@ -9324,19 +19840,19 @@ class CupertinoLocalizationKy extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Жыгылды';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'кеңейтүү үчүн эки жолу таптаңыз';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Көбүрөөк маалымат алуу үчүн жайыңыз';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'жыйыштыруу үчүн эки жолу басыңыз';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Жыйыштыруу';
 
   @override
   String get lookUpButtonLabel => 'Издөө';
@@ -9429,6 +19945,1336 @@ class CupertinoLocalizationKy extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Бүгүн';
 }
 
+/// The translations for Latin (`la`).
+class CupertinoLocalizationLa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Latin.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLa({
+    super.localeName = 'la',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Monitio';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Retro';
+
+  @override
+  String get cancelButtonLabel => 'Abrogare';
+
+  @override
+  String get clearButtonLabel => 'Clarus';
+
+  @override
+  String get collapsedHint => 'Expansum';
+
+  @override
+  String get copyButtonLabel => 'Exemplar';
+
+  @override
+  String get cutButtonLabel => 'Secare';
+
+  @override
+  String get datePickerDateOrderString => 'Md';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dies_hora_dies_Periodus';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => 'hora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => 'hora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Unum minutum';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'minuta $';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Collapsus';
+
+  @override
+  String get expansionTileCollapsedHint => 'Bis tange ut expandas';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Plura detalia expande.';
+
+  @override
+  String get expansionTileExpandedHint => 'Bis tange ut contrahas';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Collapsus';
+
+  @override
+  String get lookUpButtonLabel => 'Suspice';
+
+  @override
+  String get menuDismissLabel => 'Dimitte indicem';
+
+  @override
+  String get modalBarrierDismissLabel => 'Dimitte';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nullae Substitutiones Inventae';
+
+  @override
+  String get pasteButtonLabel => 'Inglutina';
+
+  @override
+  String get postMeridiemAbbreviation => 'Primus Minister';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Quaerere';
+
+  @override
+  String get searchWebButtonLabel => 'Quaerere in Tela';
+
+  @override
+  String get selectAllButtonLabel => 'Omnia Elige';
+
+  @override
+  String get shareButtonLabel => 'Communica...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tabulam $tabIndex de $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'hora';
+
+  @override
+  String get timerPickerHourLabelOther => 'horae';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hodie';
+}
+
+/// The translations for Luxembourgish Letzeburgesch (`lb`).
+class CupertinoLocalizationLb extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Luxembourgish Letzeburgesch.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLb({
+    super.localeName = 'lb',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alarm';
+
+  @override
+  String get anteMeridiemAbbreviation => 'Moies';
+
+  @override
+  String get backButtonLabel => 'Zréck';
+
+  @override
+  String get cancelButtonLabel => 'Ofbriechen';
+
+  @override
+  String get clearButtonLabel => 'Kloer';
+
+  @override
+  String get collapsedHint => 'Erweidert';
+
+  @override
+  String get copyButtonLabel => 'Kopéieren';
+
+  @override
+  String get cutButtonLabel => 'Schnëtt';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'Datum_Zäit_DagPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$Stonn Auer';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$Stonn Auer';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 Minutt';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$Minutt Minutten';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Zesummegeklappt';
+
+  @override
+  String get expansionTileCollapsedHint => 'zweemol tippen fir opzemaachen';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Fir méi Detailer ausklappen';
+
+  @override
+  String get expansionTileExpandedHint => 'zweemol tippen fir zesummenzeklappen';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Zesummebroch';
+
+  @override
+  String get lookUpButtonLabel => 'Eropkucken';
+
+  @override
+  String get menuDismissLabel => 'Menü zoumaachen';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ofweisen';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Keng Ersatz fonnt';
+
+  @override
+  String get pasteButtonLabel => 'Paste';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Sich';
+
+  @override
+  String get searchWebButtonLabel => 'Sich am Internet';
+
+  @override
+  String get selectAllButtonLabel => 'Alles auswielen';
+
+  @override
+  String get shareButtonLabel => 'Deelen...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex vun $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'Stonn';
+
+  @override
+  String get timerPickerHourLabelOther => 'Stonnen';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'Minutt';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'Minutt';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'Sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'Sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Haut';
+}
+
+/// The translations for Ganda Luganda (`lg`).
+class CupertinoLocalizationLg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Ganda Luganda.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLg({
+    super.localeName = 'lg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Okulabula';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NDI';
+
+  @override
+  String get backButtonLabel => 'Mabega';
+
+  @override
+  String get cancelButtonLabel => 'okusazaamu';
+
+  @override
+  String get clearButtonLabel => 'Okumalawo';
+
+  @override
+  String get collapsedHint => 'Egaziyiziddwa';
+
+  @override
+  String get copyButtonLabel => 'Koppa';
+
+  @override
+  String get cutButtonLabel => 'Okusala';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'olunaku_essaawa_olunakuEkiseera';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$essaawa ssaawa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$essaawa ssaawa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Eddakiika emu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$eddakiika eddakiika';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yagudde';
+
+  @override
+  String get expansionTileCollapsedHint => 'double tap okugaziya';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Gaziya okumanya ebisingawo';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap okugwa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Okuzirika';
+
+  @override
+  String get lookUpButtonLabel => 'Tunuulira Waggulu';
+
+  @override
+  String get menuDismissLabel => 'Goba menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Okusiibula';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tewali Bakyusiddwa Bazuuliddwa';
+
+  @override
+  String get pasteButtonLabel => 'Okusiiga';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Okunoonya';
+
+  @override
+  String get searchWebButtonLabel => 'Okunoonya ku mukutu gwa yintaneeti';
+
+  @override
+  String get selectAllButtonLabel => 'Londa Byonna';
+
+  @override
+  String get shareButtonLabel => 'Omugabo...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ya $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'essaawa';
+
+  @override
+  String get timerPickerHourLabelOther => 'saawa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Leero';
+}
+
+/// The translations for Limburgan Limburger Limburgish (`li`).
+class CupertinoLocalizationLi extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Limburgan Limburger Limburgish.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLi({
+    super.localeName = 'li',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alèrt';
+
+  @override
+  String get anteMeridiemAbbreviation => 'BIN';
+
+  @override
+  String get backButtonLabel => 'Teruuk';
+
+  @override
+  String get cancelButtonLabel => 'Annulere';
+
+  @override
+  String get clearButtonLabel => 'Helder';
+
+  @override
+  String get collapsedHint => 'Oetgebreid';
+
+  @override
+  String get copyButtonLabel => 'Kopie';
+
+  @override
+  String get cutButtonLabel => 'Sjnieje';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'datum_tied_daagPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oor oor';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oor oor';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuut';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuut minute';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ingestorte';
+
+  @override
+  String get expansionTileCollapsedHint => 'dubbel tik um oet te breie';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Breid oet veur meer details';
+
+  @override
+  String get expansionTileExpandedHint => 'dubbel tik um same te sjlaon';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ineinsjtorte';
+
+  @override
+  String get lookUpButtonLabel => 'Kiek op';
+
+  @override
+  String get menuDismissLabel => 'Menu verwerpe';
+
+  @override
+  String get modalBarrierDismissLabel => 'Aafwieze';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Gein vervanginge gevoonde';
+
+  @override
+  String get pasteButtonLabel => 'Plak';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Zeuke';
+
+  @override
+  String get searchWebButtonLabel => 'Zeuk op ‘t web';
+
+  @override
+  String get selectAllButtonLabel => 'Selecteer Alle';
+
+  @override
+  String get shareButtonLabel => 'Deile...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oer';
+
+  @override
+  String get timerPickerHourLabelOther => 'oere';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Vandaag';
+}
+
+/// The translations for Ligurian (`lij`).
+class CupertinoLocalizationLij extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Ligurian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLij({
+    super.localeName = 'lij',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Avviso';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SON';
+
+  @override
+  String get backButtonLabel => 'Scheña';
+
+  @override
+  String get cancelButtonLabel => 'Scassa';
+
+  @override
+  String get clearButtonLabel => 'Ciæo';
+
+  @override
+  String get collapsedHint => 'Allargou';
+
+  @override
+  String get copyButtonLabel => 'Copia';
+
+  @override
+  String get cutButtonLabel => 'Taggio';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'dæta_ora_giornoPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$oa de l'oa";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$oa de l'oa";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menûto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menuto menuti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Collassou';
+
+  @override
+  String get expansionTileCollapsedHint => 'tocca doggio pe espandi';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Allargâ pe ciù dettaggi';
+
+  @override
+  String get expansionTileExpandedHint => 'doggio tocco pe collassâ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Collassâ';
+
+  @override
+  String get lookUpButtonLabel => 'Guarda in çimma';
+
+  @override
+  String get menuDismissLabel => 'Menù scartâ';
+
+  @override
+  String get modalBarrierDismissLabel => 'Liçensiâ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "No s'é attrovou de sostituçioin";
+
+  @override
+  String get pasteButtonLabel => 'Incolla';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Çercâ';
+
+  @override
+  String get searchWebButtonLabel => 'Reçerca Web';
+
+  @override
+  String get selectAllButtonLabel => 'Seleçionâ Tutti .';
+
+  @override
+  String get shareButtonLabel => 'Scompartî...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indiçeTab de $TabConto';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oa';
+
+  @override
+  String get timerPickerHourLabelOther => 'oe';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ancheu';
+}
+
+/// The translations for Lombard (`lmo`).
+class CupertinoLocalizationLmo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Lombard.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLmo({
+    super.localeName = 'lmo',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Avis';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SONT';
+
+  @override
+  String get backButtonLabel => "S'ciena";
+
+  @override
+  String get cancelButtonLabel => 'scancella';
+
+  @override
+  String get clearButtonLabel => 'Ciar';
+
+  @override
+  String get collapsedHint => 'Amplià';
+
+  @override
+  String get copyButtonLabel => 'Copia';
+
+  @override
+  String get cutButtonLabel => 'Tai';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_ora_dìPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minut';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minut minut';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Classà';
+
+  @override
+  String get expansionTileCollapsedHint => 'doppi tocc per espander';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Espandi per olter detai';
+
+  @override
+  String get expansionTileExpandedHint => 'doppi tocc per cullassà';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Collassar';
+
+  @override
+  String get lookUpButtonLabel => 'Guarda in su';
+
+  @override
+  String get menuDismissLabel => 'Menù scartà';
+
+  @override
+  String get modalBarrierDismissLabel => 'Licenziar';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nissun sostitut truvà';
+
+  @override
+  String get pasteButtonLabel => 'Incolla';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Cercar';
+
+  @override
+  String get searchWebButtonLabel => 'Cerca Web';
+
+  @override
+  String get selectAllButtonLabel => 'Seleziuna Tüt';
+
+  @override
+  String get shareButtonLabel => 'Compartir...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $Indice de scheda de $Cunt de scheda';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ora';
+
+  @override
+  String get timerPickerHourLabelOther => 'ore';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Incœ';
+}
+
+/// The translations for Lingala (`ln`).
+class CupertinoLocalizationLn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Lingala.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLn({
+    super.localeName = 'ln',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Koyebisa';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NAZA';
+
+  @override
+  String get backButtonLabel => 'Mukongo';
+
+  @override
+  String get cancelButtonLabel => 'Kolongola';
+
+  @override
+  String get clearButtonLabel => 'Polele';
+
+  @override
+  String get collapsedHint => 'Epanzani';
+
+  @override
+  String get copyButtonLabel => 'Kopi na yango';
+
+  @override
+  String get cutButtonLabel => 'Kokata';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_ntango_mokoloPériode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$heure ya ngonga';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$heure ya ngonga';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minute';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti ya miniti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ekweaki';
+
+  @override
+  String get expansionTileCollapsedHint => 'double tap mpo na ko panzana';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Panza mpo na koyeba makambo mosusu';
+
+  @override
+  String get expansionTileExpandedHint => 'double robinet mpo na kokweya';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kokwea';
+
+  @override
+  String get lookUpButtonLabel => 'Talá Likolo';
+
+  @override
+  String get menuDismissLabel => 'Bolongola menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kolongola';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ba Remplacements Ezwami Te';
+
+  @override
+  String get pasteButtonLabel => 'Kosala coller';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Koluka';
+
+  @override
+  String get searchWebButtonLabel => 'Boluka na Web';
+
+  @override
+  String get selectAllButtonLabel => 'Poná Nyonso';
+
+  @override
+  String get shareButtonLabel => 'Kokabola...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ya $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ngonga';
+
+  @override
+  String get timerPickerHourLabelOther => 'bangonga';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Lelo';
+}
+
 /// The translations for Lao (`lo`).
 class CupertinoLocalizationLo extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Lao.
@@ -9463,7 +21309,7 @@ class CupertinoLocalizationLo extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ລຶບລ້າງ';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ຂະຫຍາຍ';
 
   @override
   String get copyButtonLabel => 'ສຳເນົາ';
@@ -9514,19 +21360,19 @@ class CupertinoLocalizationLo extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ພັງລົງ';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ແຕະສອງເທື່ອເພື່ອຂະຫຍາຍ';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ຂະຫຍາຍສໍາລັບລາຍລະອຽດເພີ່ມເຕີມ';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ແຕະສອງເທື່ອເພື່ອຫຍໍ້ລົງ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ຫຍໍ້ລົງ';
 
   @override
   String get lookUpButtonLabel => 'ຊອກຫາຂໍ້ມູນ';
@@ -9653,7 +21499,7 @@ class CupertinoLocalizationLt extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Išvalyti';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Išplėstas';
 
   @override
   String get copyButtonLabel => 'Kopijuoti';
@@ -9665,7 +21511,7 @@ class CupertinoLocalizationLt extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'ymd';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datos_laiko_dienos_laikotarpis';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour val.';
@@ -9704,19 +21550,19 @@ class CupertinoLocalizationLt extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Sugriuvęs';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dukart palieskite, kad išskleistumėte';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Išskleiskite, jei norite gauti daugiau informacijos';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dukart palieskite, kad sutrauktumėte';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Sutraukti';
 
   @override
   String get lookUpButtonLabel => 'Ieškoti';
@@ -9809,6 +21655,576 @@ class CupertinoLocalizationLt extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Šiandien';
 }
 
+/// The translations for Latgalian (`ltg`).
+class CupertinoLocalizationLtg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Latgalian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLtg({
+    super.localeName = 'ltg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Breidynuojums';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ASMU';
+
+  @override
+  String get backButtonLabel => 'Mugura';
+
+  @override
+  String get cancelButtonLabel => 'atceļt';
+
+  @override
+  String get clearButtonLabel => 'Skaidrs';
+
+  @override
+  String get collapsedHint => 'Paplašynuots';
+
+  @override
+  String get copyButtonLabel => 'Kopeja .';
+
+  @override
+  String get cutButtonLabel => 'Grīzt';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'datums_laiks_dīnaPeriods';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$stuņdis stuņdēs';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$stuņdis stuņdēs';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minute';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minutu minotys';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Sabrukušs';
+
+  @override
+  String get expansionTileCollapsedHint => 'dubultais pīspīdīņs , lai paplašynuotu .';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Paplašynuot, lai sajimtu vaira informacejis .';
+
+  @override
+  String get expansionTileExpandedHint => 'dubultais pīspīdums , lai sabruktu .';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Sabrukt';
+
+  @override
+  String get lookUpButtonLabel => 'Pasaver augšā';
+
+  @override
+  String get menuDismissLabel => 'Atlaist izvēlni';
+
+  @override
+  String get modalBarrierDismissLabel => 'Atlaist';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nav atrosti aizstuojieji .';
+
+  @override
+  String get pasteButtonLabel => 'Īlīkt';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Meklēt';
+
+  @override
+  String get searchWebButtonLabel => 'Meklēt škārsteiklā';
+
+  @override
+  String get selectAllButtonLabel => 'Izvēlētīs Vysus .';
+
+  @override
+  String get shareButtonLabel => 'Daleit...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Cilnis $cilnisIndekss nu $cilnisSkaits';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'stuņde';
+
+  @override
+  String get timerPickerHourLabelOther => 'stuņdis';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Šudiņ';
+}
+
+/// The translations for Luo (`luo`).
+class CupertinoLocalizationLuo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Luo.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLuo({
+    super.localeName = 'luo',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Akicha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AN';
+
+  @override
+  String get backButtonLabel => 'Chien';
+
+  @override
+  String get cancelButtonLabel => 'ketho';
+
+  @override
+  String get clearButtonLabel => 'Maliw';
+
+  @override
+  String get collapsedHint => 'Omedore';
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => "Ng'ado";
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => "tarik_saa_chieng'Kinde";
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$saa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$saa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Dakika 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$dakika dakika';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Opodho';
+
+  @override
+  String get expansionTileCollapsedHint => 'duol nyadi riyo mondo omed';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Law mondo iyud weche mathoth';
+
+  @override
+  String get expansionTileExpandedHint => 'Goyo nyadi riyo mondo otur';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Gorruok piny';
+
+  @override
+  String get lookUpButtonLabel => 'Neno malo';
+
+  @override
+  String get menuDismissLabel => 'Goli oko menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Riembo';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Onge Joma Oyudore Manyalo Kalo';
+
+  @override
+  String get pasteButtonLabel => 'Romb';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Manyo';
+
+  @override
+  String get searchWebButtonLabel => 'Many e mbui';
+
+  @override
+  String get selectAllButtonLabel => 'Yier Duto';
+
+  @override
+  String get shareButtonLabel => 'Pok...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indeks mar tab mar $kwan mar tab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'saa';
+
+  @override
+  String get timerPickerHourLabelOther => 'seche';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'dakika';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'dakika';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sekon.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sekon.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Kawuono';
+}
+
+/// The translations for Lushai (`lus`).
+class CupertinoLocalizationLus extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Lushai.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationLus({
+    super.localeName = 'lus',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Inring';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NI';
+
+  @override
+  String get backButtonLabel => 'Hnung';
+
+  @override
+  String get cancelButtonLabel => 'Titawp';
+
+  @override
+  String get clearButtonLabel => 'Fiah';
+
+  @override
+  String get collapsedHint => 'A zau zawk';
+
+  @override
+  String get copyButtonLabel => 'Copy rawh';
+
+  @override
+  String get cutButtonLabel => 'Zai';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_hun_niPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$darkar vel a ni';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$darkar vel a ni';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Minute 1 vel a ni';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minute khat chhung a ni';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'A tlakbuak ta';
+
+  @override
+  String get expansionTileCollapsedHint => 'double tap la, a zau thei ang';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'A chipchiar zawkna chu expand rawh';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap la, a tlakbuak';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Chim';
+
+  @override
+  String get lookUpButtonLabel => 'Chunglam chu han en teh';
+
+  @override
+  String get menuDismissLabel => 'Menu chu paih chhuak rawh';
+
+  @override
+  String get modalBarrierDismissLabel => 'Hnawl';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'A thlaktu tur hmuh tur a awm lo';
+
+  @override
+  String get pasteButtonLabel => 'Paste rawh';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM a ni';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Zawng';
+
+  @override
+  String get searchWebButtonLabel => 'Web-ah zawng rawh';
+
+  @override
+  String get selectAllButtonLabel => 'All tih kha thlang rawh';
+
+  @override
+  String get shareButtonLabel => 'Intawm...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex chu $tabCount a ni';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'darkar';
+
+  @override
+  String get timerPickerHourLabelOther => 'darkar';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Vawiin';
+}
+
 /// The translations for Latvian (`lv`).
 class CupertinoLocalizationLv extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Latvian.
@@ -9843,7 +22259,7 @@ class CupertinoLocalizationLv extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Notīrīt';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Izvērsts';
 
   @override
   String get copyButtonLabel => 'Kopēt';
@@ -9855,7 +22271,7 @@ class CupertinoLocalizationLv extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datums_laiks_dienaPeriods';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -9894,19 +22310,19 @@ class CupertinoLocalizationLv extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => r'$minute minūtes';
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Sabruka';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'Veiciet dubultskārienu, lai izvērstu';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Izvērst, lai skatītu sīkāku informāciju';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'divreiz pieskarieties, lai sakļautu';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Sakļaut';
 
   @override
   String get lookUpButtonLabel => 'Meklēt';
@@ -9999,6 +22415,956 @@ class CupertinoLocalizationLv extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Šodien';
 }
 
+/// The translations for Maithili (`mai`).
+class CupertinoLocalizationMai extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Maithili.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMai({
+    super.localeName = 'mai',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'चेतावनी';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ए एम';
+
+  @override
+  String get backButtonLabel => 'पाछू';
+
+  @override
+  String get cancelButtonLabel => 'रद्द';
+
+  @override
+  String get clearButtonLabel => 'साफ';
+
+  @override
+  String get collapsedHint => 'विस्तारित';
+
+  @override
+  String get copyButtonLabel => 'प्रतिलिपि';
+
+  @override
+  String get cutButtonLabel => 'काटनाइ';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तिथि_समय_दिनअवधि';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घंटा बजे';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घंटा बजे';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '१ मिनट';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$मिनट मिनट';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ढह गेल';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तार करबाक लेल डबल टैप करू';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'अधिक जानकारी के लिये विस्तार करे |';
+
+  @override
+  String get expansionTileExpandedHint => 'डबल नल ढहबाक लेल';
+
+  @override
+  String get expansionTileExpandedTapHint => 'खसि पड़नाइ';
+
+  @override
+  String get lookUpButtonLabel => 'ऊपर देखू';
+
+  @override
+  String get menuDismissLabel => 'मेनू खारिज करू';
+
+  @override
+  String get modalBarrierDismissLabel => 'खारिज';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'कोनो प्रतिस्थापन नहि भेटल';
+
+  @override
+  String get pasteButtonLabel => 'पेस्ट करू';
+
+  @override
+  String get postMeridiemAbbreviation => 'पीएम';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'खोजनाइ';
+
+  @override
+  String get searchWebButtonLabel => 'खोज वेब';
+
+  @override
+  String get selectAllButtonLabel => 'सब चुनू';
+
+  @override
+  String get shareButtonLabel => 'साझा करु...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'टैब $ tabIndex के $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घंटा';
+
+  @override
+  String get timerPickerHourLabelOther => 'घंटा';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मिनेट।';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मिनेट।';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेक.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेक.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'आइ';
+}
+
+/// The translations for Makasar (`mak`).
+class CupertinoLocalizationMak extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Makasar.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMak({
+    super.localeName = 'mak',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Peringatan';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Motere';
+
+  @override
+  String get cancelButtonLabel => 'Cmbatalkan';
+
+  @override
+  String get clearButtonLabel => 'Tangkasa';
+
+  @override
+  String get collapsedHint => "Nipa'la'bangi";
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Potongan';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_hariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuh';
+
+  @override
+  String get expansionTileCollapsedHint => "tap rua untu' ampa'la'bangi";
+
+  @override
+  String get expansionTileCollapsedTapHint => "Pa'la'bangi untu' la'bi rinci";
+
+  @override
+  String get expansionTileExpandedHint => 'tap rua untu ancuru';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Runtung';
+
+  @override
+  String get lookUpButtonLabel => 'Ciniki nai';
+
+  @override
+  String get menuDismissLabel => 'Buang menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Appabubara';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "Tena ni gappa pa'gantiang";
+
+  @override
+  String get pasteButtonLabel => 'Tempel';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Abboya';
+
+  @override
+  String get searchWebButtonLabel => "Pa'boyai web";
+
+  @override
+  String get selectAllButtonLabel => 'Pilei ngaseng';
+
+  @override
+  String get shareButtonLabel => 'Abbage...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Anne alloa';
+}
+
+/// The translations for Malagasy (`mg`).
+class CupertinoLocalizationMg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Malagasy.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMg({
+    super.localeName = 'mg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Fanairana';
+
+  @override
+  String get anteMeridiemAbbreviation => 'pm';
+
+  @override
+  String get backButtonLabel => 'indray';
+
+  @override
+  String get cancelButtonLabel => 'hanafoana';
+
+  @override
+  String get clearButtonLabel => 'Mazava';
+
+  @override
+  String get collapsedHint => 'nitarina';
+
+  @override
+  String get copyButtonLabel => 'dika mitovy';
+
+  @override
+  String get cutButtonLabel => 'Hetezo';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minitra';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ minitra minitra';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'nirodana';
+
+  @override
+  String get expansionTileCollapsedHint => 'kitiho indroa hanitatra';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Ampitomboy raha mila fanazavana fanampiny';
+
+  @override
+  String get expansionTileExpandedHint => 'tsindrio indroa raha hirodana';
+
+  @override
+  String get expansionTileExpandedTapHint => "firodanan'ny";
+
+  @override
+  String get lookUpButtonLabel => 'Hitady';
+
+  @override
+  String get menuDismissLabel => 'Esory ny sakafo';
+
+  @override
+  String get modalBarrierDismissLabel => 'handroaka';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tsy misy fanoloana hita';
+
+  @override
+  String get pasteButtonLabel => 'Mametaka';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'karohy';
+
+  @override
+  String get searchWebButtonLabel => 'Search Web';
+
+  @override
+  String get selectAllButtonLabel => 'Select All';
+
+  @override
+  String get shareButtonLabel => 'Zarao...';
+
+  @override
+  String get tabSemanticsLabelRaw => r"Tab $ tabIndex amin'ny $ tabCount";
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ora';
+
+  @override
+  String get timerPickerHourLabelOther => 'ORA';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'ankehitriny';
+}
+
+/// The translations for Maori (`mi`).
+class CupertinoLocalizationMi extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Maori.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMi({
+    super.localeName = 'mi',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Matohi';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Whakamuri';
+
+  @override
+  String get cancelButtonLabel => 'Whakakore';
+
+  @override
+  String get clearButtonLabel => 'Maamaa';
+
+  @override
+  String get collapsedHint => 'Kua whakawhānuihia';
+
+  @override
+  String get copyButtonLabel => 'Tārua';
+
+  @override
+  String get cutButtonLabel => 'Tapahia';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$haora karaka';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$haora karaka';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 meneti';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$meneti meneti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kua hinga';
+
+  @override
+  String get expansionTileCollapsedHint => 'pao rua ki te whakawhānui';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Whakanuia mo etahi atu korero';
+
+  @override
+  String get expansionTileExpandedHint => 'paopao rua kia hinga';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Tiango';
+
+  @override
+  String get lookUpButtonLabel => 'Titiro Runga';
+
+  @override
+  String get menuDismissLabel => 'Tukua te tahua';
+
+  @override
+  String get modalBarrierDismissLabel => 'Whakakore';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Kaore i kitea he whakakapinga';
+
+  @override
+  String get pasteButtonLabel => 'Whakapiri';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Rapu';
+
+  @override
+  String get searchWebButtonLabel => 'Rapu Tukutuku';
+
+  @override
+  String get selectAllButtonLabel => 'Tīpakohia Katoa';
+
+  @override
+  String get shareButtonLabel => 'Tiri...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ripa $tabIndex o $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'haora';
+
+  @override
+  String get timerPickerHourLabelOther => 'haora';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'hekona';
+
+  @override
+  String get timerPickerSecondLabelOther => 'hekona';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'I tenei ra';
+}
+
+/// The translations for Minangkabau (`min`).
+class CupertinoLocalizationMin extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Minangkabau.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMin({
+    super.localeName = 'min',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Paringatan';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AMBO';
+
+  @override
+  String get backButtonLabel => 'Baliak';
+
+  @override
+  String get cancelButtonLabel => 'Bata';
+
+  @override
+  String get clearButtonLabel => 'Barasiah';
+
+  @override
+  String get collapsedHint => 'Diluaskan';
+
+  @override
+  String get copyButtonLabel => 'Salin';
+
+  @override
+  String get cutButtonLabel => 'Potong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'tanggal_waktu_hariPeriode';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minik';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minik minik';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Runtuah';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap duo kali untuak mangambangkan';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Panjang untuak labiah jalehnyo';
+
+  @override
+  String get expansionTileExpandedHint => 'tap duo kali untuak runtuah';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Runtuah';
+
+  @override
+  String get lookUpButtonLabel => 'Caliak ka ateh';
+
+  @override
+  String get menuDismissLabel => 'Menu buang';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mambubaran';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Indak ado pangganti nan ditamukan';
+
+  @override
+  String get pasteButtonLabel => 'Tempelkan';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Manari';
+
+  @override
+  String get searchWebButtonLabel => 'Cari Web';
+
+  @override
+  String get selectAllButtonLabel => 'Piliah Sadonyo';
+
+  @override
+  String get shareButtonLabel => 'Bagi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekstab dari $hitungantab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'wakatu';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'detik.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'detik.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Hari iko';
+}
+
 /// The translations for Macedonian (`mk`).
 class CupertinoLocalizationMk extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Macedonian.
@@ -10033,7 +23399,7 @@ class CupertinoLocalizationMk extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Избриши';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Проширено';
 
   @override
   String get copyButtonLabel => 'Копирај';
@@ -10045,7 +23411,7 @@ class CupertinoLocalizationMk extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'датум_време_денПериод';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -10084,19 +23450,19 @@ class CupertinoLocalizationMk extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Собрано';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'допрете двапати за да проширите';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Прошири за повеќе детали';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'допрете двапати за да соберете';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Собери';
 
   @override
   String get lookUpButtonLabel => 'Погледнете нагоре';
@@ -10211,7 +23577,7 @@ class CupertinoLocalizationMl extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'മുന്നറിയിപ്പ്';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'രാവിലെ';
 
   @override
   String get backButtonLabel => 'മടങ്ങുക';
@@ -10223,7 +23589,7 @@ class CupertinoLocalizationMl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'മായ്ക്കുക';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'വികസിപ്പിച്ചു';
 
   @override
   String get copyButtonLabel => 'പകർത്തുക';
@@ -10235,7 +23601,7 @@ class CupertinoLocalizationMl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'തീയതി_സമയം_ദിവസകാലയളവ്';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -10274,19 +23640,19 @@ class CupertinoLocalizationMl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ചുരുക്കി';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'വികസിപ്പിക്കാൻ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'കൂടുതൽ വിശദാംശങ്ങൾക്ക് വികസിപ്പിക്കുക';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ചുരുക്കാൻ രണ്ടുതവണ ടാപ്പ് ചെയ്യുക';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ചുരുക്കുക';
 
   @override
   String get lookUpButtonLabel => 'മുകളിലേക്ക് നോക്കുക';
@@ -10304,7 +23670,7 @@ class CupertinoLocalizationMl extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ഒട്ടിക്കുക';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'പ്രധാനമന്ത്രി';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'തിരയുക';
@@ -10413,7 +23779,7 @@ class CupertinoLocalizationMn extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Арилгах';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Өргөтгөсөн';
 
   @override
   String get copyButtonLabel => 'Хуулах';
@@ -10425,7 +23791,7 @@ class CupertinoLocalizationMn extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'огноо_цаг_өдөр Хугацаа';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -10464,19 +23830,19 @@ class CupertinoLocalizationMn extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Нурсан';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'өргөжүүлэхийн тулд давхар товшино уу';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Дэлгэрэнгүй мэдээллийг дэлгэнэ үү';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'буулгахын тулд давхар товшино уу';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Нурах';
 
   @override
   String get lookUpButtonLabel => 'Дээшээ харах';
@@ -10569,6 +23935,215 @@ class CupertinoLocalizationMn extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Өнөөдөр';
 }
 
+/// The translations for Manipuri (`mni`).
+class CupertinoLocalizationMni extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Manipuri.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMni({
+    super.localeName = 'mni',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'ꯆꯦꯛꯁꯤꯟꯋꯥ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ꯑꯦ.ꯑꯦꯝ';
+
+  @override
+  String get backButtonLabel => 'ꯃꯇꯨꯡ';
+
+  @override
+  String get cancelButtonLabel => 'ꯀꯛꯄ';
+
+  @override
+  String get clearButtonLabel => 'ꯑꯁꯦꯡꯕ';
+
+  @override
+  String get collapsedHint => 'ꯄꯥꯀꯊꯣꯛ ꯆꯥꯎꯊꯣꯀꯈ꯭ꯔꯦ꯫';
+
+  @override
+  String get copyButtonLabel => 'ꯀꯣꯄꯤ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get cutButtonLabel => 'ꯀꯛꯄ';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ꯇꯥꯡ_ꯃꯇꯝ_ꯅꯨꯃꯤꯠꯀꯤ ꯃꯇꯝ꯫';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ꯄꯨꯡꯒꯤ ꯄꯨꯡꯗꯥ꯫';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ꯄꯨꯡꯒꯤ ꯄꯨꯡꯗꯥ꯫';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'ꯃꯤꯅꯤꯠ ꯱ꯗꯥ ꯆꯠꯀꯅꯤ꯫';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ꯃꯤꯅꯤꯠ ꯃꯤꯅꯤꯠ ꯑꯃꯗꯥ꯫';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ꯁꯣꯀꯍꯜꯂꯦ꯫';
+
+  @override
+  String get expansionTileCollapsedHint => 'ꯄꯥꯀꯊꯣꯛ ꯆꯥꯎꯊꯣꯀꯍꯟꯅꯕꯥ ꯗꯕꯜ ꯇꯦꯞ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'ꯑꯀꯨꯞꯄꯥ ꯃꯔꯣꯂꯒꯤꯗꯃꯛꯇꯥ ꯄꯥꯀꯊꯣꯛ ꯆꯥꯎꯊꯣꯀꯍꯅꯕꯤꯌꯨ꯫';
+
+  @override
+  String get expansionTileExpandedHint => 'ꯊꯨꯒꯥꯏꯅꯕꯥ ꯗꯕꯜ ꯇꯦꯞ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ꯋꯥꯟꯡꯕ';
+
+  @override
+  String get lookUpButtonLabel => 'ꯂꯨꯛ ꯑꯥꯞ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get menuDismissLabel => 'ꯃꯦꯅꯨ ꯗꯤꯁꯃꯤꯁꯟ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get modalBarrierDismissLabel => 'ꯈꯠꯇꯣꯛꯄ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ꯃꯍꯨꯠ ꯁꯤꯅꯕꯥ ꯌꯥꯕꯥ ꯑꯃꯠꯇꯥ ꯐꯪꯈꯤꯗꯦ꯫';
+
+  @override
+  String get pasteButtonLabel => 'ꯄꯦꯁ꯭ꯠ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get postMeridiemAbbreviation => 'ꯄꯤ.ꯑꯦꯝ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ꯊꯤꯕ';
+
+  @override
+  String get searchWebButtonLabel => 'ꯋꯦꯕ ꯁꯥꯔꯆ ꯇꯧꯕꯥ꯫';
+
+  @override
+  String get selectAllButtonLabel => 'ꯄꯨꯝꯅꯃꯛ ꯈꯜꯂꯨ꯫';
+
+  @override
+  String get shareButtonLabel => 'ꯂꯥꯟꯅꯕ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$tabCountꯒꯤ ꯇꯦꯕ $tabIndex';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ꯄꯨꯡ';
+
+  @override
+  String get timerPickerHourLabelOther => 'ꯄꯨꯡ';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'ꯃꯤꯟ.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'ꯃꯤꯟ.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ꯁꯦꯛ.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ꯁꯦꯛ.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'ꯉꯁꯤ';
+}
+
+/// The translations for Manipuri (`mni_mtei`).
+class CupertinoLocalizationMniMtei extends CupertinoLocalizationMni {
+  /// Create an instance of the translation bundle for Manipuri.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMniMtei({
+    super.localeName = 'mni_mtei',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+}
+
 /// The translations for Marathi (`mr`).
 class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Marathi.
@@ -10591,7 +24166,7 @@ class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'सूचना';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'सकाळी';
 
   @override
   String get backButtonLabel => 'मागे जा';
@@ -10603,7 +24178,7 @@ class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'साफ करा';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'विस्तारित';
 
   @override
   String get copyButtonLabel => 'कॉपी करा';
@@ -10612,10 +24187,10 @@ class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'कट करा';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'एमडीवाय';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'तारीख_वेळ_दिवस कालावधी';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -10654,19 +24229,19 @@ class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'कोलॅप्स झाले';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'विस्तृत करण्यासाठी दोनदा टॅप करा';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'अधिक तपशीलांसाठी विस्तृत करा';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'कोलॅप्स करण्यासाठी दोनदा टॅप करा';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'संकुचित करा';
 
   @override
   String get lookUpButtonLabel => 'शोध घ्या';
@@ -10684,7 +24259,7 @@ class CupertinoLocalizationMr extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'पेस्ट करा';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'दुपारी';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'शोधा';
@@ -10793,7 +24368,7 @@ class CupertinoLocalizationMs extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Kosongkan';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Dikembangkan';
 
   @override
   String get copyButtonLabel => 'Salin';
@@ -10805,7 +24380,7 @@ class CupertinoLocalizationMs extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'tarikh_masa_hariTempoh';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -10844,19 +24419,19 @@ class CupertinoLocalizationMs extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Runtuh';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ketik dua kali untuk mengembangkan';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Kembangkan untuk mendapatkan butiran lanjut';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ketik dua kali untuk runtuh';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Runtuh';
 
   @override
   String get lookUpButtonLabel => 'Lihat ke Atas';
@@ -10949,6 +24524,269 @@ class CupertinoLocalizationMs extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Hari ini';
 }
 
+/// The translations for Malay (`ms_arab`).
+class CupertinoLocalizationMsArab extends CupertinoLocalizationMs {
+  /// Create an instance of the translation bundle for Malay.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMsArab({
+    super.localeName = 'ms_arab',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get anteMeridiemAbbreviation => 'pagi';
+
+  @override
+  String get backButtonLabel => 'belakang';
+
+  @override
+  String get clearButtonLabel => 'Jelas';
+
+  @override
+  String get copyButtonLabel => 'salin';
+
+  @override
+  String get cutButtonLabel => 'potong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minit';
+
+  @override
+  String get lookUpButtonLabel => 'Tengok Atas';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Tiada Pengganti Ditemui';
+
+  @override
+  String get pasteButtonLabel => 'tampal';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchWebButtonLabel => 'Cari Web';
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+}
+
+/// The translations for Maltese (`mt`).
+class CupertinoLocalizationMt extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Maltese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationMt({
+    super.localeName = 'mt',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Twissija';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Lura';
+
+  @override
+  String get cancelButtonLabel => 'Ikkanċella';
+
+  @override
+  String get clearButtonLabel => 'Ċar';
+
+  @override
+  String get collapsedHint => 'Espandut';
+
+  @override
+  String get copyButtonLabel => 'Kopja';
+
+  @override
+  String get cutButtonLabel => "Aqta'";
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_ħin_ġurnataPerjodu';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => 'siegħa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => 'siegħa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'minuta';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuta minuti';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Iġġarraf';
+
+  @override
+  String get expansionTileCollapsedHint => 'tektek darbtejn biex tespandi';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Espandi għal aktar dettalji';
+
+  @override
+  String get expansionTileExpandedHint => 'tektek darbtejn biex tiċkien';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kollass';
+
+  @override
+  String get lookUpButtonLabel => "Ħares 'il fuq";
+
+  @override
+  String get menuDismissLabel => 'Agħlaq il-menù';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ċaħad';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ma nstab l-ebda Sostituzzjoni';
+
+  @override
+  String get pasteButtonLabel => 'Pejst';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Fittex';
+
+  @override
+  String get searchWebButtonLabel => 'Fittex fuq il-Web';
+
+  @override
+  String get selectAllButtonLabel => 'Agħżel Kollox';
+
+  @override
+  String get shareButtonLabel => 'Aqsam...';
+
+  @override
+  String get tabSemanticsLabelRaw => r"Tab $tabIndiċi ta' $tabCount";
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'siegħa';
+
+  @override
+  String get timerPickerHourLabelOther => 'sigħat';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'minuta';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'minuta';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Illum';
+}
+
 /// The translations for Burmese (`my`).
 class CupertinoLocalizationMy extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Burmese.
@@ -10971,7 +24809,7 @@ class CupertinoLocalizationMy extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'သတိပေးချက်';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'မနက်';
 
   @override
   String get backButtonLabel => 'နောက်သို့';
@@ -10983,7 +24821,7 @@ class CupertinoLocalizationMy extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ဖယ်ရှားရန်';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ချဲ့ထွင်သည်။';
 
   @override
   String get copyButtonLabel => 'မိတ္တူကူးရန်';
@@ -11034,19 +24872,19 @@ class CupertinoLocalizationMy extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ပြိုကျသွားတယ်။';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ချဲ့ရန် နှစ်ချက်တို့ပါ။';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'အသေးစိတ်အချက်အလက်များအတွက် ချဲ့ထွင်ပါ။';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ပြိုကျရန် နှစ်ချက်တို့ပါ။';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ပြိုကျသည်။';
 
   @override
   String get lookUpButtonLabel => 'အပေါ်ကြည့်ရန်';
@@ -11351,7 +25189,7 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'अलर्ट';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'बिहान';
 
   @override
   String get backButtonLabel => 'पछाडि';
@@ -11363,7 +25201,7 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'हटाउनुहोस्';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'विस्तारित';
 
   @override
   String get copyButtonLabel => 'कपी गर्नुहोस्';
@@ -11372,10 +25210,10 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'काट्नुहोस्';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'एमडीवाई';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'मिति_समय_दिनअवधि';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -11414,19 +25252,19 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'संक्षिप्त गरियो';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'विस्तार गर्न डबल ट्याप गर्नुहोस्';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'थप विवरणहरूको लागि विस्तार गर्नुहोस्';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'संक्षिप्त गर्न डबल ट्याप गर्नुहोस्';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'संक्षिप्त गर्नुहोस्';
 
   @override
   String get lookUpButtonLabel => 'माथितिर हेर्नुहोस्';
@@ -11444,7 +25282,7 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'टाँस्नुहोस्';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'अपराह्न';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'खोज्नुहोस्';
@@ -11519,6 +25357,196 @@ class CupertinoLocalizationNe extends GlobalCupertinoLocalizations {
   String get todayLabel => 'आज';
 }
 
+/// The translations for Newari Nepal Bhasa (`new`).
+class CupertinoLocalizationNew extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Newari Nepal Bhasa.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationNew({
+    super.localeName = 'new',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'अलर्ट';
+
+  @override
+  String get anteMeridiemAbbreviation => 'जि';
+
+  @override
+  String get backButtonLabel => 'लिने';
+
+  @override
+  String get cancelButtonLabel => 'रोक्का';
+
+  @override
+  String get clearButtonLabel => 'यचु';
+
+  @override
+  String get collapsedHint => 'विस्तारित';
+
+  @override
+  String get copyButtonLabel => 'प्रतिलिपि';
+
+  @override
+  String get cutButtonLabel => 'च्याउगु';
+
+  @override
+  String get datePickerDateOrderString => 'एमडीवाई';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तिथि_समय_न्हि_अवधि';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घौ बजे';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घौ बजे';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '१ मिनेट';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ मिनेट मिनेट';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'कुतुं वन';
+
+  @override
+  String get expansionTileCollapsedHint => 'तब्याकेत निक्वः तियादिसँ ।';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'अप्वः विवरणया निंतिं विस्तार या ।';
+
+  @override
+  String get expansionTileExpandedHint => 'कुतुं वयेत निक्व ट्याप या';
+
+  @override
+  String get expansionTileExpandedTapHint => 'दुने';
+
+  @override
+  String get lookUpButtonLabel => 'च्वय् स्व ।';
+
+  @override
+  String get menuDismissLabel => 'मेनु लिका ।';
+
+  @override
+  String get modalBarrierDismissLabel => 'खारेज';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'हिलेगु मलू';
+
+  @override
+  String get pasteButtonLabel => 'तिकि';
+
+  @override
+  String get postMeridiemAbbreviation => 'प्रधानमन्त्री';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'मालेउ';
+
+  @override
+  String get searchWebButtonLabel => 'वेब मालादिसँ';
+
+  @override
+  String get selectAllButtonLabel => 'दक्वं ल्य ।';
+
+  @override
+  String get shareButtonLabel => 'इनि गु...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$ ट्याब काउन्टया ट्याब $ ट्याब इन्डेक्स';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घण्टा';
+
+  @override
+  String get timerPickerHourLabelOther => 'घण्टा';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => '३ मि.';
+
+  @override
+  String get timerPickerMinuteLabelOther => '३ मि.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेकेण्ड';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेकेण्ड';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'थौं';
+}
+
 /// The translations for Dutch Flemish (`nl`).
 class CupertinoLocalizationNl extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Dutch Flemish.
@@ -11553,7 +25581,7 @@ class CupertinoLocalizationNl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Wissen';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Uitgebreid';
 
   @override
   String get copyButtonLabel => 'Kopiëren';
@@ -11565,7 +25593,7 @@ class CupertinoLocalizationNl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_tijd_dagPeriode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -11604,19 +25632,19 @@ class CupertinoLocalizationNl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Ingestort';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dubbeltik om uit te vouwen';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Uitvouwen voor meer details';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dubbeltik om in te klappen';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Instorten';
 
   @override
   String get lookUpButtonLabel => 'Opzoeken';
@@ -11676,10 +25704,10 @@ class CupertinoLocalizationNl extends GlobalCupertinoLocalizations {
   String? get timerPickerMinuteLabelMany => null;
 
   @override
-  String? get timerPickerMinuteLabelOne => 'min.';
+  String? get timerPickerMinuteLabelOne => 'minuten';
 
   @override
-  String get timerPickerMinuteLabelOther => 'min.';
+  String get timerPickerMinuteLabelOther => 'minuten';
 
   @override
   String? get timerPickerMinuteLabelTwo => null;
@@ -11731,7 +25759,7 @@ class CupertinoLocalizationNo extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Varsel';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ER';
 
   @override
   String get backButtonLabel => 'Tilbake';
@@ -11743,7 +25771,7 @@ class CupertinoLocalizationNo extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Slett';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Utvidet';
 
   @override
   String get copyButtonLabel => 'Kopiér';
@@ -11755,7 +25783,7 @@ class CupertinoLocalizationNo extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dato_tid_dagPeriode';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -11794,19 +25822,19 @@ class CupertinoLocalizationNo extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Kollapset';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dobbelttrykk for å utvide';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Utvid for mer informasjon';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dobbelttrykk for å skjule';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kollapse';
 
   @override
   String get lookUpButtonLabel => 'Slå opp';
@@ -11899,6 +25927,1146 @@ class CupertinoLocalizationNo extends GlobalCupertinoLocalizations {
   String get todayLabel => 'I dag';
 }
 
+/// The translations for South Ndebele (`nr`).
+class CupertinoLocalizationNr extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for South Ndebele.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationNr({
+    super.localeName = 'nr',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Isilemukiso';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NGI';
+
+  @override
+  String get backButtonLabel => 'Emuva';
+
+  @override
+  String get cancelButtonLabel => 'Sula';
+
+  @override
+  String get clearButtonLabel => 'Zwakalako';
+
+  @override
+  String get collapsedHint => 'Inwetshiwe';
+
+  @override
+  String get copyButtonLabel => 'Kopisha';
+
+  @override
+  String get cutButtonLabel => 'Ukusika';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ilanga_isikhathi_ilangaIsikhathi';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$i-awa';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$i-awa';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 umzuzu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$umzuzu imizuzu';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ibhidlikile';
+
+  @override
+  String get expansionTileCollapsedHint => 'thepha kabili ukunweba';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Nabisa ukuthola imininingwana eminengi';
+
+  @override
+  String get expansionTileExpandedHint => 'thepha kabili ukuvala';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Iwa';
+
+  @override
+  String get lookUpButtonLabel => 'Khangela phezulu';
+
+  @override
+  String get menuDismissLabel => 'Lahla imenyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Qotha';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Akukatholwa okujamiselelako';
+
+  @override
+  String get pasteButtonLabel => 'Namathisela';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Rhubhulula';
+
+  @override
+  String get searchWebButtonLabel => 'Setjha iwebhu';
+
+  @override
+  String get selectAllButtonLabel => 'Khetha koke';
+
+  @override
+  String get shareButtonLabel => 'Abelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ithebhu $tabIndex ye-$tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'i-iri';
+
+  @override
+  String get timerPickerHourLabelOther => 'ama-iri';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'imiz.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'imiz.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'umzuzwana.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'umzuzwana.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Namhlanjesi';
+}
+
+/// The translations for Pedi Northern Sotho Sepedi (`nso`).
+class CupertinoLocalizationNso extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Pedi Northern Sotho Sepedi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationNso({
+    super.localeName = 'nso',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Temošo';
+
+  @override
+  String get anteMeridiemAbbreviation => 'A';
+
+  @override
+  String get backButtonLabel => 'Morago';
+
+  @override
+  String get cancelButtonLabel => 'Khansela';
+
+  @override
+  String get clearButtonLabel => 'Tloša';
+
+  @override
+  String get collapsedHint => 'E atološitšwe';
+
+  @override
+  String get copyButtonLabel => 'Khopiša';
+
+  @override
+  String get cutButtonLabel => 'Ripa';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'letšatšikgwedi_nako_letšatšiNako';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$iri ya iri';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$iri ya iri';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Motsotso o le 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ metsotso ya motsotso';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'E phuhlame';
+
+  @override
+  String get expansionTileCollapsedHint => 'pompo habeli ho atolosa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Katološa bakeng sa dintlha tše dingwe';
+
+  @override
+  String get expansionTileExpandedHint => 'pompo habeli ho phuhlama';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Phuhlama';
+
+  @override
+  String get lookUpButtonLabel => 'Lebelela Godimo';
+
+  @override
+  String get menuDismissLabel => 'Lahla menu ya';
+
+  @override
+  String get modalBarrierDismissLabel => 'Raka';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ga go na Dilo tše di Tšeago Legato tše di Hweditšwego';
+
+  @override
+  String get pasteButtonLabel => 'Kgomaretša';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Nyaka';
+
+  @override
+  String get searchWebButtonLabel => 'Batla Web';
+
+  @override
+  String get selectAllButtonLabel => 'Kgetha Ka moka';
+
+  @override
+  String get shareButtonLabel => 'Abelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $ tabIndex ya $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'iri';
+
+  @override
+  String get timerPickerHourLabelOther => 'diiri';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Lehono';
+}
+
+/// The translations for Nuer (`nus`).
+class CupertinoLocalizationNus extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Nuer.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationNus({
+    super.localeName = 'nus',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Pɛ̱ɛ̱th kɛ ŋäc kɛ min tuɔ̱k';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ƔÄN';
+
+  @override
+  String get backButtonLabel => 'Jɔk';
+
+  @override
+  String get cancelButtonLabel => 'wuɔ̱c';
+
+  @override
+  String get clearButtonLabel => 'Lɛ̱ylɛ̱y';
+
+  @override
+  String get collapsedHint => 'Cua rep';
+
+  @override
+  String get copyButtonLabel => 'Kɔpi̱';
+
+  @override
+  String get cutButtonLabel => 'Tɛm';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'cäŋ_thaak_cäŋPiri̱öd';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$thaakä';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$thaakä';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'minit kɛl';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minit minitni̱';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Cɛ pɛ̈ɛ̈n';
+
+  @override
+  String get expansionTileCollapsedHint => 'tap kä rɛɛw kɛ rëpdɛ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Ɛkpɛnd kɛ kui̱ ruaacni̱ ti̱ ŋuan';
+
+  @override
+  String get expansionTileExpandedHint => 'tap kä rɛɛw kɛ ɣöö bɛ pɛ̈ɛ̈n';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Tɛɛth';
+
+  @override
+  String get lookUpButtonLabel => 'Guɛc Nhial';
+
+  @override
+  String get menuDismissLabel => 'Kämni menu raar';
+
+  @override
+  String get modalBarrierDismissLabel => 'Woc';
+
+  @override
+  String get noSpellCheckReplacementsLabel => '/Thiɛlɛ mi̱ ca jiek mi̱ ca gɛr';
+
+  @override
+  String get pasteButtonLabel => 'Paste';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Go̱̱r kä duɔ̱r';
+
+  @override
+  String get searchWebButtonLabel => 'Gör Wɛb';
+
+  @override
+  String get selectAllButtonLabel => 'Kuɛn kɛn diaal';
+
+  @override
+  String get shareButtonLabel => 'Nyua̱k...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex duŋ $tabKuën';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'tha̱k';
+
+  @override
+  String get timerPickerHourLabelOther => 'thaakni';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'minit.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'minit.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'thɛk.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'thɛk.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ɛnwa̱lɛ';
+}
+
+/// The translations for Nyanja Chewa Chichewa (`ny`).
+class CupertinoLocalizationNy extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Nyanja Chewa Chichewa.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationNy({
+    super.localeName = 'ny',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Chenjezo';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Kubwerera';
+
+  @override
+  String get cancelButtonLabel => 'Letsani';
+
+  @override
+  String get clearButtonLabel => 'Zomveka';
+
+  @override
+  String get collapsedHint => 'Zokulitsidwa';
+
+  @override
+  String get copyButtonLabel => 'Koperani';
+
+  @override
+  String get cutButtonLabel => 'Dulani';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ola koloko';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ola koloko';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 miniti';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'Mphindi $mphindi';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Zagwa';
+
+  @override
+  String get expansionTileCollapsedHint => 'dinani kawiri kuti mukulitse';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Wonjezerani kuti mumve zambiri';
+
+  @override
+  String get expansionTileExpandedHint => 'dinani kawiri kuti mugwe';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kugwa';
+
+  @override
+  String get lookUpButtonLabel => "Yang'anani";
+
+  @override
+  String get menuDismissLabel => 'Chotsani menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Chotsani';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Palibe Zowonjezera Zomwe Zapezeka';
+
+  @override
+  String get pasteButtonLabel => 'Matani';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Sakani';
+
+  @override
+  String get searchWebButtonLabel => 'Sakani Webusaiti';
+
+  @override
+  String get selectAllButtonLabel => 'Sankhani Zonse';
+
+  @override
+  String get shareButtonLabel => 'Gawani...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Dinani $tabIndex ya $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ola';
+
+  @override
+  String get timerPickerHourLabelOther => 'maola';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'mphindi.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'mphindi.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Lero';
+}
+
+/// The translations for Occitan (`oc`).
+class CupertinoLocalizationOc extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Occitan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationOc({
+    super.localeName = 'oc',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alertar';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SOI';
+
+  @override
+  String get backButtonLabel => 'Arrièr';
+
+  @override
+  String get cancelButtonLabel => 'Anullar';
+
+  @override
+  String get clearButtonLabel => 'Clar';
+
+  @override
+  String get collapsedHint => 'Espandit';
+
+  @override
+  String get copyButtonLabel => 'Còpia';
+
+  @override
+  String get cutButtonLabel => 'Copar';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_ora_jornPeriòde';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$ora de l'ora";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$ora de l'ora";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuta';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuta minutas';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Esfondrat';
+
+  @override
+  String get expansionTileCollapsedHint => 'picatz dos còps per espandir';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Espandir per mai de detalhs';
+
+  @override
+  String get expansionTileExpandedHint => "picatz dos còps per s'esfondrar";
+
+  @override
+  String get expansionTileExpandedTapHint => "S'estavanir";
+
+  @override
+  String get lookUpButtonLabel => 'Agachatz en naut';
+
+  @override
+  String get menuDismissLabel => 'Menú de descartar';
+
+  @override
+  String get modalBarrierDismissLabel => 'Fòragetar';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Pas de remplaçament trobat';
+
+  @override
+  String get pasteButtonLabel => 'Pegar';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Cercar';
+
+  @override
+  String get searchWebButtonLabel => 'Cercar Web';
+
+  @override
+  String get selectAllButtonLabel => 'Seleccionar tot';
+
+  @override
+  String get shareButtonLabel => 'Partejar...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex de $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ora';
+
+  @override
+  String get timerPickerHourLabelOther => 'oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Uèi';
+}
+
+/// The translations for Oromo (`om`).
+class CupertinoLocalizationOm extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Oromo.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationOm({
+    super.localeName = 'om',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Akeekkachiisuu';
+
+  @override
+  String get anteMeridiemAbbreviation => 'DHA';
+
+  @override
+  String get backButtonLabel => 'Dugda';
+
+  @override
+  String get cancelButtonLabel => 'Haquu';
+
+  @override
+  String get clearButtonLabel => 'Ifaa';
+
+  @override
+  String get collapsedHint => "Babal'ate";
+
+  @override
+  String get copyButtonLabel => 'Koppii godhaa';
+
+  @override
+  String get cutButtonLabel => 'Kutuu';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => "guyyaa_sa'aatii_guyyaaPeriod";
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$sa'aatii";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$sa'aatii";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Daqiiqaa 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$daqiiqaa daqiiqaa';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kufe';
+
+  @override
+  String get expansionTileCollapsedHint => 'bal’isuuf dachaa lama tuquu';
+
+  @override
+  String get expansionTileCollapsedTapHint => "Bal'ina isaaf bal'isaa";
+
+  @override
+  String get expansionTileExpandedHint => 'dachaa lama tuquun akka kufuuf';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ijaarsi kufuu';
+
+  @override
+  String get lookUpButtonLabel => 'Ol Ilaali';
+
+  @override
+  String get menuDismissLabel => "Menuu hojii irraa ari'i";
+
+  @override
+  String get modalBarrierDismissLabel => 'Balleessuu';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "Bakka Bu'aan Hin Argamne";
+
+  @override
+  String get pasteButtonLabel => 'Maxxansi';
+
+  @override
+  String get postMeridiemAbbreviation => 'MM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Barbaaduu';
+
+  @override
+  String get searchWebButtonLabel => 'Search Web';
+
+  @override
+  String get selectAllButtonLabel => 'Hundaa filadhu';
+
+  @override
+  String get shareButtonLabel => 'Qooduu...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Caancala $tabIndex kan $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => "sa'a";
+
+  @override
+  String get timerPickerHourLabelOther => "sa'aatiiwwan";
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'kwt.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'kwt.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => "Har'a";
+}
+
 /// The translations for Oriya (`or`).
 class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Oriya.
@@ -11921,10 +27089,10 @@ class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'ଆଲର୍ଟ';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ପୂର୍ବାହ୍ନ';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'ପଛକୁ';
 
   @override
   String get cancelButtonLabel => 'ବାତିଲ କରନ୍ତୁ';
@@ -11933,7 +27101,7 @@ class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ଖାଲି କରନ୍ତୁ';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ବିସ୍ତାର କରାଯାଇଛି';
 
   @override
   String get copyButtonLabel => 'କପି କରନ୍ତୁ';
@@ -11942,10 +27110,10 @@ class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'କଟ୍ କରନ୍ତୁ';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'ଏମ୍ଡି';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ତାରିଖ_ସମୟ_ଦିନଅବଧି';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -11984,19 +27152,19 @@ class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ସଙ୍କୁଚିତ ହୋଇଛି';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ବିସ୍ତାର କରିବାକୁ ଦୁଇଥର ଟାପ୍ କରନ୍ତୁ';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ଅଧିକ ବିବରଣୀ ପାଇଁ ବିସ୍ତାର କରନ୍ତୁ';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ସଙ୍କୁଚିତ କରିବାକୁ ଦୁଇଥର ଟାପ୍ କରନ୍ତୁ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ସଙ୍କୁଚିତ କରନ୍ତୁ';
 
   @override
   String get lookUpButtonLabel => 'ଉପରକୁ ଦେଖନ୍ତୁ';
@@ -12014,7 +27182,7 @@ class CupertinoLocalizationOr extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ପେଷ୍ଟ କରନ୍ତୁ';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'ଅପରାହ୍ନ';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'ସନ୍ଧାନ କରନ୍ତୁ';
@@ -12111,7 +27279,7 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'ਅਲਰਟ';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ਸਵੇਰੇ';
 
   @override
   String get backButtonLabel => 'ਪਿੱਛੇ';
@@ -12123,7 +27291,7 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ਕਲੀਅਰ ਕਰੋ';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ਫੈਲਾਇਆ ਗਿਆ';
 
   @override
   String get copyButtonLabel => 'ਕਾਪੀ ਕਰੋ';
@@ -12135,7 +27303,7 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ਤਾਰੀਖ_ਸਮਾਂ_ਦਿਨ ਦੀ ਮਿਆਦ';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -12174,19 +27342,19 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'ਸਮੇਟਿਆ ਗਿਆ';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'ਵਿਸਤਾਰ ਕਰਨ ਲਈ ਡਬਲ ਟੈਪ ਕਰੋ';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ਹੋਰ ਵੇਰਵਿਆਂ ਲਈ ਫੈਲਾਓ';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'ਸਮੇਟਣ ਲਈ ਡਬਲ ਟੈਪ ਕਰੋ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ਸਮੇਟਣਾ';
 
   @override
   String get lookUpButtonLabel => 'ਖੋਜੋ';
@@ -12204,7 +27372,7 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ਪੇਸਟ ਕਰੋ';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'ਪ੍ਰਧਾਨ ਮੰਤਰੀ';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'ਖੋਜੋ';
@@ -12279,6 +27447,643 @@ class CupertinoLocalizationPa extends GlobalCupertinoLocalizations {
   String get todayLabel => 'ਅੱਜ';
 }
 
+/// The translations for Panjabi Punjabi (`pa_arab`).
+class CupertinoLocalizationPaArab extends CupertinoLocalizationPa {
+  /// Create an instance of the translation bundle for Panjabi Punjabi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationPaArab({
+    super.localeName = 'pa_arab',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'ਚੇਤਾਵਨੀ';
+
+  @override
+  String get clearButtonLabel => 'ਸਾਫ਼';
+
+  @override
+  String get cutButtonLabel => 'ਕੱਟੋ';
+
+  @override
+  String get datePickerDateOrderString => 'ਐਮਡੀਵਾਈ';
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ਘੰਟਾ ਵਜੇ';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ਘੰਟਾ ਵਜੇ';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ਮਿੰਟ ਮਿੰਟ';
+
+  @override
+  String get lookUpButtonLabel => 'ਝਾਂਕਨਾ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ਕੋਈ ਬਦਲ ਨਹੀਂ ਮਿਲਿਆ';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ਖੋਜ';
+
+  @override
+  String get searchWebButtonLabel => "ਵੈੱਬ 'ਤੇ ਖੋਜ ਕਰੋ";
+
+  @override
+  String get tabSemanticsLabelRaw => r'$tabCount ਦਾ ਟੈਬ $tabਇੰਡੈਕਸ';
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'ਘੱਟੋ-ਘੱਟ';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'ਘੱਟੋ-ਘੱਟ';
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ਸਕਿੰਟ';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ਸਕਿੰਟ';
+}
+
+/// The translations for Pangasinan (`pag`).
+class CupertinoLocalizationPag extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Pangasinan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationPag({
+    super.localeName = 'pag',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerto';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AK';
+
+  @override
+  String get backButtonLabel => 'Beneg';
+
+  @override
+  String get cancelButtonLabel => 'Kanselaen';
+
+  @override
+  String get clearButtonLabel => 'Malinew';
+
+  @override
+  String get collapsedHint => 'Pinalaknab';
+
+  @override
+  String get copyButtonLabel => 'Kopyaen';
+
+  @override
+  String get cutButtonLabel => 'Puter';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minutes';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Atumba';
+
+  @override
+  String get expansionTileCollapsedHint => 'doblien so pindoten pian napalaknab';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Palaknaben parad kaaruman iran detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'doblien so pan-collapse';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Inkaderal';
+
+  @override
+  String get lookUpButtonLabel => 'Nengnengen ed tagey';
+
+  @override
+  String get menuDismissLabel => 'Ibaliwala so menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ibaliwala';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Anggapoy Naromog ya Kasalat';
+
+  @override
+  String get pasteButtonLabel => 'Ipeket';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Anapen';
+
+  @override
+  String get searchWebButtonLabel => 'Mananap ed Web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilien so Amin';
+
+  @override
+  String get shareButtonLabel => 'Inabang...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex na $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'saray oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Natan';
+}
+
+/// The translations for Pampanga Kapampangan (`pam`).
+class CupertinoLocalizationPam extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Pampanga Kapampangan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationPam({
+    super.localeName = 'pam',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alertu';
+
+  @override
+  String get anteMeridiemAbbreviation => 'MAN';
+
+  @override
+  String get backButtonLabel => 'Gulut';
+
+  @override
+  String get cancelButtonLabel => 'ala';
+
+  @override
+  String get clearButtonLabel => 'Malino';
+
+  @override
+  String get collapsedHint => 'Mepalapad';
+
+  @override
+  String get copyButtonLabel => 'kopya';
+
+  @override
+  String get cutButtonLabel => 'Putut';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minutu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minutes';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'mebagsak ya';
+
+  @override
+  String get expansionTileCollapsedHint => 'pindutan meng dobli para lumawak';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Palawakan para kareng karagdagang detalye';
+
+  @override
+  String get expansionTileExpandedHint => 'dobli ing pindutan para mibagsak';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Natumba';
+
+  @override
+  String get lookUpButtonLabel => 'lumawe babo';
+
+  @override
+  String get menuDismissLabel => 'Ilako ing menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Mapagaluguran';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ala nang ikit a kapalit';
+
+  @override
+  String get pasteButtonLabel => 'Idikit';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Patntunan';
+
+  @override
+  String get searchWebButtonLabel => 'Manintun keng web';
+
+  @override
+  String get selectAllButtonLabel => 'Pilinan la ngan';
+
+  @override
+  String get shareButtonLabel => 'Biye...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ning $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'horas';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ngeni';
+}
+
+/// The translations for Papiamento (`pap`).
+class CupertinoLocalizationPap extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Papiamento.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationPap({
+    super.localeName = 'pap',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerta';
+
+  @override
+  String get anteMeridiemAbbreviation => 'TA';
+
+  @override
+  String get backButtonLabel => 'Patras';
+
+  @override
+  String get cancelButtonLabel => 'Kanselá';
+
+  @override
+  String get clearButtonLabel => 'Transparente';
+
+  @override
+  String get collapsedHint => 'Ampliá';
+
+  @override
+  String get copyButtonLabel => 'Kopia';
+
+  @override
+  String get cutButtonLabel => 'Kòrta';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'fecha_ora_diaPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ora di or';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ora di or';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minüt';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minüt minüt';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'A basha abou';
+
+  @override
+  String get expansionTileCollapsedHint => 'primi dòbel pa ekspandé';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Amplia pa mas detaye';
+
+  @override
+  String get expansionTileExpandedHint => 'dòbel primi pa kai';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kolapsá';
+
+  @override
+  String get lookUpButtonLabel => 'Wak Ariba';
+
+  @override
+  String get menuDismissLabel => 'Menú di despedí';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kita for di trabou';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'No a haña remplaso';
+
+  @override
+  String get pasteButtonLabel => 'Pega';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Buska';
+
+  @override
+  String get searchWebButtonLabel => 'Buska riba wèp';
+
+  @override
+  String get selectAllButtonLabel => 'Selektá Tur';
+
+  @override
+  String get shareButtonLabel => 'Parti...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ora';
+
+  @override
+  String get timerPickerHourLabelOther => 'oranan';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Awe';
+}
+
 /// The translations for Polish (`pl`).
 class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Polish.
@@ -12298,10 +28103,10 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   });
 
   @override
-  String get alertDialogLabel => 'Alert';
+  String get alertDialogLabel => 'Alarm';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'JESTEM';
 
   @override
   String get backButtonLabel => 'Wstecz';
@@ -12313,7 +28118,7 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Wyczyść';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Rozszerzony';
 
   @override
   String get copyButtonLabel => 'Kopiuj';
@@ -12325,7 +28130,7 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'data_godzina_dzieńOkres';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour';
@@ -12364,19 +28169,19 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Zawalony';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dotknij dwukrotnie, aby rozwinąć';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Rozwiń, aby uzyskać więcej szczegółów';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dotknij dwukrotnie, aby zwinąć';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Zawalić się';
 
   @override
   String get lookUpButtonLabel => 'Sprawdź';
@@ -12394,7 +28199,7 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Wklej';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'PO POŁUDNIU';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Szukaj';
@@ -12469,6 +28274,196 @@ class CupertinoLocalizationPl extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Dziś';
 }
 
+/// The translations for Pushto Pashto (`ps`).
+class CupertinoLocalizationPs extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Pushto Pashto.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationPs({
+    super.localeName = 'ps',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'خبرتیا';
+
+  @override
+  String get anteMeridiemAbbreviation => 'سهار';
+
+  @override
+  String get backButtonLabel => 'شاته';
+
+  @override
+  String get cancelButtonLabel => 'لغوه کول';
+
+  @override
+  String get clearButtonLabel => 'روښانه';
+
+  @override
+  String get collapsedHint => 'پراخ شوی';
+
+  @override
+  String get copyButtonLabel => 'کاپي';
+
+  @override
+  String get cutButtonLabel => 'پرې کول';
+
+  @override
+  String get datePickerDateOrderString => 'میډیا';
+
+  @override
+  String get datePickerDateTimeOrderString => 'نیټه_وخت_ورځ';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ساعت بجې';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ساعت بجې';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '۱ دقیقه';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute دقیقې';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'سقوط شوی';
+
+  @override
+  String get expansionTileCollapsedHint => 'د پراخولو لپاره دوه ځله کیکاږئ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'د نورو جزیاتو لپاره پراخه کړئ';
+
+  @override
+  String get expansionTileExpandedHint => 'د سقوط لپاره دوه ځله کیکاږئ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'سقوط کول';
+
+  @override
+  String get lookUpButtonLabel => 'لټون';
+
+  @override
+  String get menuDismissLabel => 'مینو رد کړئ';
+
+  @override
+  String get modalBarrierDismissLabel => 'رد کړئ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'هیڅ بدیل ونه موندل شو';
+
+  @override
+  String get pasteButtonLabel => 'پیسټ کړئ';
+
+  @override
+  String get postMeridiemAbbreviation => 'ماښام';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'د لټون';
+
+  @override
+  String get searchWebButtonLabel => 'ویب لټون';
+
+  @override
+  String get selectAllButtonLabel => 'ټول غوره کړئ';
+
+  @override
+  String get shareButtonLabel => 'شریکول...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'د $tabCount د $tab شاخص $tabTab';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ساعت';
+
+  @override
+  String get timerPickerHourLabelOther => 'ساعتونه';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'لږترلږه.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'لږترلږه.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ثانیه.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ثانیه.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'نن';
+}
+
 /// The translations for Portuguese (`pt`).
 class CupertinoLocalizationPt extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Portuguese.
@@ -12491,7 +28486,7 @@ class CupertinoLocalizationPt extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Alerta';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'SOU';
 
   @override
   String get backButtonLabel => 'Voltar';
@@ -12503,7 +28498,7 @@ class CupertinoLocalizationPt extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Limpar';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Expandido';
 
   @override
   String get copyButtonLabel => 'Copiar';
@@ -12515,7 +28510,7 @@ class CupertinoLocalizationPt extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'data_hora_diaPeríodo';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -12554,19 +28549,19 @@ class CupertinoLocalizationPt extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Desmoronou';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'toque duas vezes para expandir';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Expanda para mais detalhes';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'toque duas vezes para recolher';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Colapso';
 
   @override
   String get lookUpButtonLabel => 'Pesquisar';
@@ -12702,6 +28697,12 @@ class CupertinoLocalizationPtPt extends CupertinoLocalizationPt {
   String get datePickerHourSemanticsLabelOther => r'$hour hora';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
   String? get timerPickerSecondLabelOne => 'seg';
 
   @override
@@ -12709,6 +28710,386 @@ class CupertinoLocalizationPtPt extends CupertinoLocalizationPt {
 
   @override
   String get modalBarrierDismissLabel => 'Ignorar';
+}
+
+/// The translations for Quechua (`qu`).
+class CupertinoLocalizationQu extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Quechua.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationQu({
+    super.localeName = 'qu',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Willariq';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Qipaman';
+
+  @override
+  String get cancelButtonLabel => 'Sayachiy';
+
+  @override
+  String get clearButtonLabel => 'Pichay';
+
+  @override
+  String get collapsedHint => 'Mast’arisqa';
+
+  @override
+  String get copyButtonLabel => 'Copia';
+
+  @override
+  String get cutButtonLabel => 'Kuchuy';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => "p'unchaw_pacha_p'unchawPeriodo";
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$hora hora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$hora hora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minutu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minutokuna';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Tuñisqa';
+
+  @override
+  String get expansionTileCollapsedHint => 'iskay kutita ñit’iy mast’arinaykipaq';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Astawan yachaykunaykipaq mastariy';
+
+  @override
+  String get expansionTileExpandedHint => 'iskay kutita ñit’iy thuñinanpaq';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Tuñiy';
+
+  @override
+  String get lookUpButtonLabel => 'Wichayman qhaway';
+
+  @override
+  String get menuDismissLabel => 'Menú despido nisqa';
+
+  @override
+  String get modalBarrierDismissLabel => 'Chanqapuy';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Mana Sustituykunapas Tarisqachu';
+
+  @override
+  String get pasteButtonLabel => 'K’askachiy';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Maskay';
+
+  @override
+  String get searchWebButtonLabel => 'Web nisqapi maskay';
+
+  @override
+  String get selectAllButtonLabel => 'Llapan akllay';
+
+  @override
+  String get shareButtonLabel => 'Qunakuy...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex de $tabCount nisqa';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'hora';
+
+  @override
+  String get timerPickerHourLabelOther => 'horakuna';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Kunan';
+}
+
+/// The translations for Rundi (`rn`).
+class CupertinoLocalizationRn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Rundi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationRn({
+    super.localeName = 'rn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Kumenyesha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NDI';
+
+  @override
+  String get backButtonLabel => 'Gusubira inyuma';
+
+  @override
+  String get cancelButtonLabel => 'Guhagarika';
+
+  @override
+  String get clearButtonLabel => 'Kirashe';
+
+  @override
+  String get collapsedHint => 'Kwagutse';
+
+  @override
+  String get copyButtonLabel => 'Kopa';
+
+  @override
+  String get cutButtonLabel => 'Gucibwa';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'itariki_isaha_umusiIgihe';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$isaha';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$isaha';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Umunota 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$iminota iminota';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yasenyutse';
+
+  @override
+  String get expansionTileCollapsedHint => 'Kanda kabiri kugira ngo wagure';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Kwagura ku bindi bisobanuro';
+
+  @override
+  String get expansionTileExpandedHint => 'gukanda kabiri kugira ngo usenyuke';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Gusenyuka';
+
+  @override
+  String get lookUpButtonLabel => 'Raba hejuru';
+
+  @override
+  String get menuDismissLabel => 'Gukuraho ibikubiyemo';
+
+  @override
+  String get modalBarrierDismissLabel => 'Gusezerera';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nta basubiriye babonetse';
+
+  @override
+  String get pasteButtonLabel => 'Kunika';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Kurondera';
+
+  @override
+  String get searchWebButtonLabel => 'Gushakisha ku rubuga';
+
+  @override
+  String get selectAllButtonLabel => 'Hitamwo vyose';
+
+  @override
+  String get shareButtonLabel => 'Umugabane...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ububiko $ububikoIndex ya $ububikoIgitigiri';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'isaha';
+
+  @override
+  String get timerPickerHourLabelOther => 'amasaha';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'isegonda.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'isegonda.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Uno musi';
 }
 
 /// The translations for Romanian Moldavian Moldovan (`ro`).
@@ -12745,7 +29126,7 @@ class CupertinoLocalizationRo extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Ștergeți';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Extins';
 
   @override
   String get copyButtonLabel => 'Copiați';
@@ -12757,7 +29138,7 @@ class CupertinoLocalizationRo extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dată_oră_ziPerioadă';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'Ora $hour';
@@ -12796,19 +29177,19 @@ class CupertinoLocalizationRo extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Restrâns';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'atingeți de două ori pentru a extinde';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Extindeți pentru mai multe detalii';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'atingeți de două ori pentru a restrânge';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Colaps';
 
   @override
   String get lookUpButtonLabel => 'Privire în sus';
@@ -12901,6 +29282,196 @@ class CupertinoLocalizationRo extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Azi';
 }
 
+/// The translations for Romany (`rom`).
+class CupertinoLocalizationRom extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Romany.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationRom({
+    super.localeName = 'rom',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alèrta';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SEM';
+
+  @override
+  String get backButtonLabel => 'Palal';
+
+  @override
+  String get cancelButtonLabel => 'Anulisarel';
+
+  @override
+  String get clearButtonLabel => 'Klàro';
+
+  @override
+  String get collapsedHint => 'Barjardo';
+
+  @override
+  String get copyButtonLabel => 'Kopia';
+
+  @override
+  String get cutButtonLabel => 'Ćhinel';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_vrama_divesPeriodo';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$chaso o'clock";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$chaso o'clock";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuta';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minutura minutura';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Perdo';
+
+  @override
+  String get expansionTileCollapsedHint => 'duvar klikisar te barjares';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Butivar vaś maj but detalură';
+
+  @override
+  String get expansionTileExpandedHint => 'duvar ćhiv te ćhives tele';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kòlapso';
+
+  @override
+  String get lookUpButtonLabel => 'Dikh opre';
+
+  @override
+  String get menuDismissLabel => 'Menu te nakhaves';
+
+  @override
+  String get modalBarrierDismissLabel => 'Del avri';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Na sas arakhline paruvimata';
+
+  @override
+  String get pasteButtonLabel => 'Paste';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Rodel';
+
+  @override
+  String get searchWebButtonLabel => 'Roden po Web';
+
+  @override
+  String get selectAllButtonLabel => 'Alosar sa';
+
+  @override
+  String get shareButtonLabel => 'Ulavel...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex of $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'òra';
+
+  @override
+  String get timerPickerHourLabelOther => 'òre';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Avdĭves';
+}
+
 /// The translations for Russian (`ru`).
 class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Russian.
@@ -12935,7 +29506,7 @@ class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Очистить';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Расширенный';
 
   @override
   String get copyButtonLabel => 'Копировать';
@@ -12947,7 +29518,7 @@ class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'дата_время_деньПериод';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour часа';
@@ -12986,19 +29557,19 @@ class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Рухнул';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'дважды нажмите, чтобы развернуть';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Разверните для более подробной информации';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'дважды нажмите, чтобы свернуть';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Крах';
 
   @override
   String get lookUpButtonLabel => 'Найти';
@@ -13016,7 +29587,7 @@ class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Вставить';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'премьер-министр';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Поиск';
@@ -13091,6 +29662,1146 @@ class CupertinoLocalizationRu extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Сегодня';
 }
 
+/// The translations for Kinyarwanda (`rw`).
+class CupertinoLocalizationRw extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Kinyarwanda.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationRw({
+    super.localeName = 'rw',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Imenyesha';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Inyuma';
+
+  @override
+  String get cancelButtonLabel => 'Kureka';
+
+  @override
+  String get clearButtonLabel => 'Biragaragara';
+
+  @override
+  String get collapsedHint => 'Yaguwe';
+
+  @override
+  String get copyButtonLabel => 'Gukoporora';
+
+  @override
+  String get cutButtonLabel => 'Kata';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'Itariki_igihe_umunsi';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => "isaha y'isaha";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => "isaha y'isaha";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Umunota 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => 'iminota umunota';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yaguye';
+
+  @override
+  String get expansionTileCollapsedHint => 'gukanda kabiri kugirango wagure';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Kwagura ibisobanuro birambuye';
+
+  @override
+  String get expansionTileExpandedHint => 'Kanda inshuro ebyiri gusenyuka';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Gusenyuka';
+
+  @override
+  String get lookUpButtonLabel => 'Reba hejuru';
+
+  @override
+  String get menuDismissLabel => 'Kwirukana menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Kwirukana';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Nta Basimbuye Babonetse';
+
+  @override
+  String get pasteButtonLabel => 'Shyira';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Shakisha';
+
+  @override
+  String get searchWebButtonLabel => 'Shakisha Urubuga';
+
+  @override
+  String get selectAllButtonLabel => 'Hitamo Byose';
+
+  @override
+  String get shareButtonLabel => 'Sangira ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $ tabIndanga ya $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'isaha';
+
+  @override
+  String get timerPickerHourLabelOther => 'amasaha';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'amasegonda.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'amasegonda.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Uyu munsi';
+}
+
+/// The translations for Sanskrit (`sa`).
+class CupertinoLocalizationSa extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Sanskrit.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSa({
+    super.localeName = 'sa',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'सचेत';
+
+  @override
+  String get anteMeridiemAbbreviation => 'अस्मि';
+
+  @override
+  String get backButtonLabel => 'पृष्ठभागः';
+
+  @override
+  String get cancelButtonLabel => 'निरसयतु';
+
+  @override
+  String get clearButtonLabel => 'स्पष्टः';
+
+  @override
+  String get collapsedHint => 'विस्तारितः';
+
+  @override
+  String get copyButtonLabel => 'प्रतिलिपि';
+
+  @override
+  String get cutButtonLabel => 'छिन्न';
+
+  @override
+  String get datePickerDateOrderString => 'मद्य';
+
+  @override
+  String get datePickerDateTimeOrderString => 'तिथि_समय_दिनकाल';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$घण्टा वादनम्';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$घण्टा वादनम्';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '१ मिनिट्';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$निमेषनिमेषाः';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'पतितः';
+
+  @override
+  String get expansionTileCollapsedHint => 'विस्तारं कर्तुं द्विगुणं ट्याप् कुर्वन्तु';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'अधिकविवरणार्थं विस्तारं कुर्वन्तु';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap to collapse इति';
+
+  @override
+  String get expansionTileExpandedTapHint => 'संश्यान';
+
+  @override
+  String get lookUpButtonLabel => 'उपरि पश्यन्तु';
+
+  @override
+  String get menuDismissLabel => 'मेनू निरस्तं कुर्वन्तु';
+
+  @override
+  String get modalBarrierDismissLabel => 'उत्सृज्';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'प्रतिस्थापनं न प्राप्तम्';
+
+  @override
+  String get pasteButtonLabel => 'चिनोतु';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'अन्वेषण';
+
+  @override
+  String get searchWebButtonLabel => 'अन्वेषणं जालम्';
+
+  @override
+  String get selectAllButtonLabel => 'All इति चिनोतु';
+
+  @override
+  String get shareButtonLabel => 'संविभागः...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex $ tabCount इत्यस्य';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'घटकः';
+
+  @override
+  String get timerPickerHourLabelOther => 'घण्टानः';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'मि.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'मि.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'सेक.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'सेक.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'अद्य';
+}
+
+/// The translations for Sicilian (`scn`).
+class CupertinoLocalizationScn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Sicilian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationScn({
+    super.localeName = 'scn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Abbisu';
+
+  @override
+  String get anteMeridiemAbbreviation => 'SUGNU';
+
+  @override
+  String get backButtonLabel => 'Carina';
+
+  @override
+  String get cancelButtonLabel => 'sfai';
+
+  @override
+  String get clearButtonLabel => 'Chiaru';
+
+  @override
+  String get collapsedHint => 'Allargatu';
+
+  @override
+  String get copyButtonLabel => 'Copia';
+
+  @override
+  String get cutButtonLabel => 'Tagghiu';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_ura_jornuPirìudu';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$ura di l'ura";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$ura di l'ura";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minutu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minutu minutu';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Cullassatu';
+
+  @override
+  String get expansionTileCollapsedHint => 'tocca duppiu pi allargari';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Allarga pi cchiù dittagghi';
+
+  @override
+  String get expansionTileExpandedHint => 'doppiu toccu pi cullassari';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Sdirrupàrisi';
+
+  @override
+  String get lookUpButtonLabel => 'Guarda supra';
+
+  @override
+  String get menuDismissLabel => 'Menù scartari';
+
+  @override
+  String get modalBarrierDismissLabel => 'Licinziari';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "Nun s'attruvaru sostituzzioni";
+
+  @override
+  String get pasteButtonLabel => 'Incolla';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Circari';
+
+  @override
+  String get searchWebButtonLabel => 'Ricerca Web';
+
+  @override
+  String get selectAllButtonLabel => 'Scegli Tutti';
+
+  @override
+  String get shareButtonLabel => 'Spàrtiri...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndici di $tabCunt';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ura';
+
+  @override
+  String get timerPickerHourLabelOther => 'uri';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Oji';
+}
+
+/// The translations for Sindhi (`sd`).
+class CupertinoLocalizationSd extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Sindhi.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSd({
+    super.localeName = 'sd',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'خبردار';
+
+  @override
+  String get anteMeridiemAbbreviation => 'صبح';
+
+  @override
+  String get backButtonLabel => 'پوئتي';
+
+  @override
+  String get cancelButtonLabel => 'منسوخ ڪريو';
+
+  @override
+  String get clearButtonLabel => 'صاف';
+
+  @override
+  String get collapsedHint => 'وڌايو ويو';
+
+  @override
+  String get copyButtonLabel => 'ڪاپي';
+
+  @override
+  String get cutButtonLabel => 'ڪٽ';
+
+  @override
+  String get datePickerDateOrderString => 'ايم ڊي وائي';
+
+  @override
+  String get datePickerDateTimeOrderString => 'تاريخ_وقت_ڏينهن جو عرصو';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ ڪلاڪ';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ ڪلاڪ';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 منٽ';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ منٽ منٽ';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ختم ٿي ويو';
+
+  @override
+  String get expansionTileCollapsedHint => 'وڌائڻ لاءِ ٻٽي ٽيپ ڪريو';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'وڌيڪ تفصيل لاءِ وڌايو';
+
+  @override
+  String get expansionTileExpandedHint => 'کولڻ لاءِ ٻٽي ٽيپ ڪريو';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ختم ڪريو';
+
+  @override
+  String get lookUpButtonLabel => 'ڏسو';
+
+  @override
+  String get menuDismissLabel => 'مينيو رد ڪريو';
+
+  @override
+  String get modalBarrierDismissLabel => 'رد ڪريو';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ڪوبه متبادل نه مليو';
+
+  @override
+  String get pasteButtonLabel => 'پيسٽ ڪريو';
+
+  @override
+  String get postMeridiemAbbreviation => 'وزيراعظم';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ڳولا';
+
+  @override
+  String get searchWebButtonLabel => 'ويب تي ڳولا ڪريو';
+
+  @override
+  String get selectAllButtonLabel => 'سڀ چونڊيو';
+
+  @override
+  String get shareButtonLabel => 'شيئر ڪريو...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$tabCount جو ٽيب $tabانڊيڪس';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ڪلاڪ';
+
+  @override
+  String get timerPickerHourLabelOther => 'ڪلاڪ';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'منٽ.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'منٽ.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'سيڪنڊ.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'سيڪنڊ.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'اڄ';
+}
+
+/// The translations for Sango (`sg`).
+class CupertinoLocalizationSg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Sango.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSg({
+    super.localeName = 'sg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Hanga';
+
+  @override
+  String get anteMeridiemAbbreviation => 'MBI YEKE';
+
+  @override
+  String get backButtonLabel => 'Kiri na peko';
+
+  @override
+  String get cancelButtonLabel => 'zi ni';
+
+  @override
+  String get clearButtonLabel => 'Ti ba ndo';
+
+  @override
+  String get collapsedHint => 'A kono';
+
+  @override
+  String get copyButtonLabel => 'Copié';
+
+  @override
+  String get cutButtonLabel => 'Fa';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => "lango_l'heure_langoPeriode";
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$l'heure";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$l'heure";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'penze-ngbonga 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute ti penze-ngbonga';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'A tï';
+
+  @override
+  String get expansionTileCollapsedHint => 'pika use ti kono yâ ni';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Zia ambeni tënë na ndo ni .';
+
+  @override
+  String get expansionTileExpandedHint => 'double robinet ti tï';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Aye afa';
+
+  @override
+  String get lookUpButtonLabel => 'Bâ ndo na nduzu .';
+
+  @override
+  String get menuDismissLabel => 'Menu ti zingo ni';
+
+  @override
+  String get modalBarrierDismissLabel => 'Zi lo na kua';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'A wara mbeni zo ti mû place ni pëpe';
+
+  @override
+  String get pasteButtonLabel => 'Coller';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Gingo ti ba';
+
+  @override
+  String get searchWebButtonLabel => 'Gi na ndo ti Internet';
+
+  @override
+  String get selectAllButtonLabel => 'Soro aye kue .';
+
+  @override
+  String get shareButtonLabel => 'Kangbi...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $Index ti onglet ti $Conte ti onglet';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ngbonga';
+
+  @override
+  String get timerPickerHourLabelOther => 'angbonga';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'pn 10.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'pn 10.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Laso';
+}
+
+/// The translations for Shan (`shn`).
+class CupertinoLocalizationShn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Shan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationShn({
+    super.localeName = 'shn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'တိုၼ်ႇ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'ပဵၼ်';
+
+  @override
+  String get backButtonLabel => 'တၢင်းလင်';
+
+  @override
+  String get cancelButtonLabel => 'ႁူၼ်ၶိုၼ်း';
+
+  @override
+  String get clearButtonLabel => 'လၢင်ႉ';
+
+  @override
+  String get collapsedHint => 'ၶႂၢၵ်ႈ';
+
+  @override
+  String get copyButtonLabel => 'ၵူပ်ႉ';
+
+  @override
+  String get cutButtonLabel => 'ၵိမ်း';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ဝၼ်း_ၶၢဝ်းယၢမ်း_ဝၼ်းၶၢဝ်းယၢမ်း';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$မူင်းမွင်း';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$မူင်းမွင်း';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 မိၼိတ်ႉ';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$မိၼိတ်ႉမိၼိတ်ႉ';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ၵူၼ်ႇပင်း';
+
+  @override
+  String get expansionTileCollapsedHint => 'ၼဵၵ်းသွင်ၵမ်း တႃႇၶႂၢၵ်ႈ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'ၶႂၢၵ်ႈထႅင်ႈ တႃႇႁူႉလွင်ႈတၢင်းမၼ်း';
+
+  @override
+  String get expansionTileExpandedHint => 'တဵၵ်းသွင်ၵမ်း ႁႂ်ႈၵူၼ်ႇပင်း';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ၵူၼ်ႇပင်း';
+
+  @override
+  String get lookUpButtonLabel => 'တူၺ်းၼိူဝ်';
+
+  @override
+  String get menuDismissLabel => 'မႅၼ်ႇၼူဝ်ႇ ဢၼ်ထွၼ်ဢွၵ်ႇ';
+
+  @override
+  String get modalBarrierDismissLabel => 'ဢမ်ႇလမ်ႇလွင်ႈ';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'ဢမ်ႇႁၼ်တႅၼ်းတီႈမၼ်း';
+
+  @override
+  String get pasteButtonLabel => 'တၢင်ႇ';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'သွၵ်ႈႁႃ';
+
+  @override
+  String get searchWebButtonLabel => 'သွၵ်ႈႁႃဝႅပ်ႉသၢႆႉ';
+
+  @override
+  String get selectAllButtonLabel => 'လိူၵ်ႈဢဝ်တင်းမူတ်း';
+
+  @override
+  String get shareButtonLabel => 'ပိုၼ်ႊၽႄ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'တႅပ်ႉ $တႅပ်ႉဢိၼ်ႇတႅၵ်ႉ ၶွင် $တႅပ်ႉၼပ်ႉ';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ၸူဝ်ႊမူင်း';
+
+  @override
+  String get timerPickerHourLabelOther => 'ၸူဝ်ႊမူင်း';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'မိၼိတ်ႉ။';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'မိၼိတ်ႉ။';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'သႅၵ်ႉ။';
+
+  @override
+  String get timerPickerSecondLabelOther => 'သႅၵ်ႉ။';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'မိူဝ်ႈၼႆႉ';
+}
+
 /// The translations for Sinhala Sinhalese (`si`).
 class CupertinoLocalizationSi extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Sinhala Sinhalese.
@@ -13116,7 +30827,7 @@ class CupertinoLocalizationSi extends GlobalCupertinoLocalizations {
   String get anteMeridiemAbbreviation => 'පෙ.ව.';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'ආපසු';
 
   @override
   String get cancelButtonLabel => 'අවලංගු කරන්න';
@@ -13125,7 +30836,7 @@ class CupertinoLocalizationSi extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'හිස් කරන්න';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'පුළුල් කරන ලදී';
 
   @override
   String get copyButtonLabel => 'පිටපත් කරන්න';
@@ -13176,19 +30887,19 @@ class CupertinoLocalizationSi extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'හකුළන ලදී';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'පුළුල් කිරීමට දෙවරක් තට්ටු කරන්න';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'වැඩි විස්තර සඳහා දිග හරින්න';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'බිඳ වැටීමට දෙවරක් තට්ටු කරන්න';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'හකුළන්න';
 
   @override
   String get lookUpButtonLabel => 'උඩ බලන්න';
@@ -13303,7 +31014,7 @@ class CupertinoLocalizationSk extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'Upozornenie';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'dopoludnia';
 
   @override
   String get backButtonLabel => 'Späť';
@@ -13315,7 +31026,7 @@ class CupertinoLocalizationSk extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Vymazať';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Rozšírené';
 
   @override
   String get copyButtonLabel => 'Kopírovať';
@@ -13327,7 +31038,7 @@ class CupertinoLocalizationSk extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'dátum_čas_deňObdobie';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour hodiny';
@@ -13366,19 +31077,19 @@ class CupertinoLocalizationSk extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Zbalené';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dvojitým klepnutím rozbalíte';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Rozbaliť pre viac informácií';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dvojitým klepnutím zbalíte';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Zbaliť';
 
   @override
   String get lookUpButtonLabel => 'Pohľad nahor';
@@ -13396,7 +31107,7 @@ class CupertinoLocalizationSk extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'Prilepiť';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'Popoludní';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'Hľadať';
@@ -13505,7 +31216,7 @@ class CupertinoLocalizationSl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Počisti';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Razširjeno';
 
   @override
   String get copyButtonLabel => 'Kopiraj';
@@ -13517,7 +31228,7 @@ class CupertinoLocalizationSl extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_čas_danObdobje';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour';
@@ -13556,19 +31267,19 @@ class CupertinoLocalizationSl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Strnjeno';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dvakrat tapnite za razširitev';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Razširi za več podrobnosti';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dvakrat tapnite za strnitev';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Strnitev';
 
   @override
   String get lookUpButtonLabel => 'Pogled gor';
@@ -13661,6 +31372,576 @@ class CupertinoLocalizationSl extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Danes';
 }
 
+/// The translations for Samoan (`sm`).
+class CupertinoLocalizationSm extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Samoan.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSm({
+    super.localeName = 'sm',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => "Lapata'i";
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Tua';
+
+  @override
+  String get cancelButtonLabel => "Fa'aleaogaina";
+
+  @override
+  String get clearButtonLabel => 'manino';
+
+  @override
+  String get collapsedHint => "Fa'alautele";
+
+  @override
+  String get copyButtonLabel => 'Kopi';
+
+  @override
+  String get cutButtonLabel => 'tipi';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$itula itula';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$itula itula';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minute';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute minute';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => "Pa'u";
+
+  @override
+  String get expansionTileCollapsedHint => 'oomi faalua e faalautele';
+
+  @override
+  String get expansionTileCollapsedTapHint => "Fa'alautele mo nisi fa'amatalaga";
+
+  @override
+  String get expansionTileExpandedHint => "oomi faalua e pa'u";
+
+  @override
+  String get expansionTileExpandedTapHint => "Pa'u";
+
+  @override
+  String get lookUpButtonLabel => 'Vaa ane';
+
+  @override
+  String get menuDismissLabel => "Fa'ate'aina le lisi";
+
+  @override
+  String get modalBarrierDismissLabel => "Fa'ate'a";
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Leai Suiga Maua';
+
+  @override
+  String get pasteButtonLabel => "Fa'apipi'i";
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Saili';
+
+  @override
+  String get searchWebButtonLabel => "Su'e Upega Tafa'ilagi";
+
+  @override
+  String get selectAllButtonLabel => 'Filifili Mea uma';
+
+  @override
+  String get shareButtonLabel => "Fa'asoa...";
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex o le $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'itula';
+
+  @override
+  String get timerPickerHourLabelOther => 'itula';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'I aso nei';
+}
+
+/// The translations for Shona (`sn`).
+class CupertinoLocalizationSn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Shona.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSn({
+    super.localeName = 'sn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alert';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Back';
+
+  @override
+  String get cancelButtonLabel => 'Cancel';
+
+  @override
+  String get clearButtonLabel => 'Zvakajeka';
+
+  @override
+  String get collapsedHint => 'Yakawedzerwa';
+
+  @override
+  String get copyButtonLabel => 'Copy';
+
+  @override
+  String get cutButtonLabel => 'Cheka';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$awa o'clock";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$awa o'clock";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 miniti';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$miniti maminitsi';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Yakadonha';
+
+  @override
+  String get expansionTileCollapsedHint => 'tapa kaviri kuti uwedzere';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Wedzera kune rumwe ruzivo';
+
+  @override
+  String get expansionTileExpandedHint => 'dzvanya kaviri kudonha';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Collapse';
+
+  @override
+  String get lookUpButtonLabel => 'Tarisa mudenga';
+
+  @override
+  String get menuDismissLabel => 'Ramba menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Dzinga';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Hapana Kutsiva Kwawanikwa';
+
+  @override
+  String get pasteButtonLabel => 'Paste';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Search';
+
+  @override
+  String get searchWebButtonLabel => 'Tsvaga paWebhu';
+
+  @override
+  String get selectAllButtonLabel => 'Sarudza zvose';
+
+  @override
+  String get shareButtonLabel => 'Goverana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ye$tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'awa';
+
+  @override
+  String get timerPickerHourLabelOther => 'maawa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Nhasi';
+}
+
+/// The translations for Somali (`so`).
+class CupertinoLocalizationSo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Somali.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSo({
+    super.localeName = 'so',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Digniin';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Dib u noqo';
+
+  @override
+  String get cancelButtonLabel => 'Jooji';
+
+  @override
+  String get clearButtonLabel => 'Cad';
+
+  @override
+  String get collapsedHint => 'Balaaray';
+
+  @override
+  String get copyButtonLabel => 'Nuqul';
+
+  @override
+  String get cutButtonLabel => 'jar';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'saacada $saac';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'saacada $saac';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 daqiiqo';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$daqiiqo';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'dumay';
+
+  @override
+  String get expansionTileCollapsedHint => 'laba jeer taabo si aad u balaariso';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Faah faahin dheeri ah ku fidi';
+
+  @override
+  String get expansionTileExpandedHint => 'laba jeer taabo si aad u burburto';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Burbur';
+
+  @override
+  String get lookUpButtonLabel => 'Kor u eeg';
+
+  @override
+  String get menuDismissLabel => 'Meesha ka saar';
+
+  @override
+  String get modalBarrierDismissLabel => 'Eryi';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Wax Badal Ah Lama Helin';
+
+  @override
+  String get pasteButtonLabel => 'Ku dheji';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Raadi';
+
+  @override
+  String get searchWebButtonLabel => 'Ka raadi Shabakadda';
+
+  @override
+  String get selectAllButtonLabel => 'Dooro Dhammaan';
+
+  @override
+  String get shareButtonLabel => 'La wadaag...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ee $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'saac';
+
+  @override
+  String get timerPickerHourLabelOther => 'saacadood';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ilbiriqsi';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ilbiriqsi';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Maanta';
+}
+
 /// The translations for Albanian (`sq`).
 class CupertinoLocalizationSq extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Albanian.
@@ -13695,7 +31976,7 @@ class CupertinoLocalizationSq extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Pastro';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Zgjeruar';
 
   @override
   String get copyButtonLabel => 'Kopjo';
@@ -13707,7 +31988,7 @@ class CupertinoLocalizationSq extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datë_kohë_ditëPeriudhë';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -13746,19 +32027,19 @@ class CupertinoLocalizationSq extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Palosur';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'trokit dy herë për të zgjeruar';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Zgjero për më shumë detaje';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'trokit dy herë për të palosur';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Palos';
 
   @override
   String get lookUpButtonLabel => 'Kërko';
@@ -13885,7 +32166,7 @@ class CupertinoLocalizationSr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Обриши';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Проширено';
 
   @override
   String get copyButtonLabel => 'Копирај';
@@ -13897,7 +32178,7 @@ class CupertinoLocalizationSr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'датум_време_данПериод';
 
   @override
   String? get datePickerHourSemanticsLabelFew => r'$hour сата';
@@ -13936,19 +32217,19 @@ class CupertinoLocalizationSr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Склопљено';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'двапут додирните да бисте проширили';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Проширите за више детаља';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'двапут додирните да бисте склопили';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Склопи';
 
   @override
   String get lookUpButtonLabel => 'Поглед нагоре';
@@ -14100,6 +32381,9 @@ class CupertinoLocalizationSrLatn extends CupertinoLocalizationSr {
   String get cutButtonLabel => 'Iseci';
 
   @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
   String? get datePickerHourSemanticsLabelFew => r'$hour sata';
 
   @override
@@ -14181,6 +32465,576 @@ class CupertinoLocalizationSrLatn extends CupertinoLocalizationSr {
   String get todayLabel => 'Danas';
 }
 
+/// The translations for Swati (`ss`).
+class CupertinoLocalizationSs extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Swati.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSs({
+    super.localeName = 'ss',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Kuphaphamela';
+
+  @override
+  String get anteMeridiemAbbreviation => 'NGI';
+
+  @override
+  String get backButtonLabel => 'Ngemuva';
+
+  @override
+  String get cancelButtonLabel => 'Khansela';
+
+  @override
+  String get clearButtonLabel => 'Sula';
+
+  @override
+  String get collapsedHint => 'Kukhulisiwe';
+
+  @override
+  String get copyButtonLabel => 'Kopisha';
+
+  @override
+  String get cutButtonLabel => 'Sika';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'lusuku_sikhatsi_lilangaSikhatsi';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ihora lihora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ihora lihora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Umzuzu munye';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$imizuzu imizuzu';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Kudzilika';
+
+  @override
+  String get expansionTileCollapsedHint => 'thepha kabili kute unwebe';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Nweba kute utfole leminye imininingwane';
+
+  @override
+  String get expansionTileExpandedHint => 'thepha kabili kute ubhidlike';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Bhidlika';
+
+  @override
+  String get lookUpButtonLabel => 'Buka Etulu';
+
+  @override
+  String get menuDismissLabel => 'Lahla imenyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Hambisa';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Kute lokutfolakele lokutawutsatfwa esikhundleni';
+
+  @override
+  String get pasteButtonLabel => 'Namatsisela';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Cinga';
+
+  @override
+  String get searchWebButtonLabel => 'Sesha kuwebhu';
+
+  @override
+  String get selectAllButtonLabel => 'Khetsa Konkhe';
+
+  @override
+  String get shareButtonLabel => 'Yabelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ithebhu $ ithebhuIndex ye $ ithebhuIbalo';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'li-awa';
+
+  @override
+  String get timerPickerHourLabelOther => 'ema-awa';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'imiz.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'imiz.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Lamuhla';
+}
+
+/// The translations for Southern Sotho (`st`).
+class CupertinoLocalizationSt extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Southern Sotho.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSt({
+    super.localeName = 'st',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Tlhokomeliso';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Morao';
+
+  @override
+  String get cancelButtonLabel => 'Hlakola';
+
+  @override
+  String get clearButtonLabel => 'Hlakileng';
+
+  @override
+  String get collapsedHint => 'E atolositsoe';
+
+  @override
+  String get copyButtonLabel => 'Kopitsa';
+
+  @override
+  String get cutButtonLabel => 'Khaola';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ hora ea hora';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ hora ea hora';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'motsotso o le 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$metsotso ea metsotso';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'E putlahile';
+
+  @override
+  String get expansionTileCollapsedHint => 'tlanya habeli ho holisa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Eketsa bakeng sa lintlha tse ling';
+
+  @override
+  String get expansionTileExpandedHint => 'tlanya habeli ho putlama';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Koaleha';
+
+  @override
+  String get lookUpButtonLabel => 'Sheba holimo';
+
+  @override
+  String get menuDismissLabel => 'Tlosa lethathamo';
+
+  @override
+  String get modalBarrierDismissLabel => 'Hlakola';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ha ho Tse Fumanehang Tse Ling';
+
+  @override
+  String get pasteButtonLabel => 'Beha';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Batla';
+
+  @override
+  String get searchWebButtonLabel => 'Batla Web';
+
+  @override
+  String get selectAllButtonLabel => 'Kgetha Tsohle';
+
+  @override
+  String get shareButtonLabel => 'Arolelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tlanya $tabIndex ea $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'hora';
+
+  @override
+  String get timerPickerHourLabelOther => 'lihora';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'mots.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'mots.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Kajeno';
+}
+
+/// The translations for Sundanese (`su`).
+class CupertinoLocalizationSu extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Sundanese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSu({
+    super.localeName = 'su',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Waspada';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Balik deui';
+
+  @override
+  String get cancelButtonLabel => 'Ngabolaykeun';
+
+  @override
+  String get clearButtonLabel => 'Jelas';
+
+  @override
+  String get collapsedHint => 'Dilegaan';
+
+  @override
+  String get copyButtonLabel => 'nyalin';
+
+  @override
+  String get cutButtonLabel => 'Motong';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$jam';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$jam';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 menit';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$menit menit';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Rubuh';
+
+  @override
+  String get expansionTileCollapsedHint => 'ketok dua kali pikeun ngalegaan';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Dilegakeun pikeun leuwih rinci';
+
+  @override
+  String get expansionTileExpandedHint => 'ketok dua kali pikeun runtuh';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Rubuh';
+
+  @override
+  String get lookUpButtonLabel => 'Ningali ka luhur';
+
+  @override
+  String get menuDismissLabel => 'Leupaskeun menu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ngaleungitkeun';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Taya Panggantian kapanggih';
+
+  @override
+  String get pasteButtonLabel => 'témpél';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Pilarian';
+
+  @override
+  String get searchWebButtonLabel => 'Pilarian Wéb';
+
+  @override
+  String get selectAllButtonLabel => 'Pilih Sadaya';
+
+  @override
+  String get shareButtonLabel => 'Bagikeun...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $ tabIndex tina $ tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'jam';
+
+  @override
+  String get timerPickerHourLabelOther => 'jam';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Kiwari';
+}
+
 /// The translations for Swedish (`sv`).
 class CupertinoLocalizationSv extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Swedish.
@@ -14215,7 +33069,7 @@ class CupertinoLocalizationSv extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Rensa';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Utökad';
 
   @override
   String get copyButtonLabel => 'Kopiera';
@@ -14227,7 +33081,7 @@ class CupertinoLocalizationSv extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'datum_tid_dagPeriod';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -14266,19 +33120,19 @@ class CupertinoLocalizationSv extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Kollapsad';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'dubbeltryck för att expandera';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Expandera för mer information';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'dubbeltryck för att dölja';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kollapsa';
 
   @override
   String get lookUpButtonLabel => 'Titta upp';
@@ -14405,7 +33259,7 @@ class CupertinoLocalizationSw extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Futa';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Imepanuliwa';
 
   @override
   String get copyButtonLabel => 'Nakili';
@@ -14456,19 +33310,19 @@ class CupertinoLocalizationSw extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Imekunjwa';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'gusa mara mbili ili kupanua';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Panua kwa maelezo zaidi';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'gusa mara mbili ili ukunje';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Kunja';
 
   @override
   String get lookUpButtonLabel => 'Tafuta';
@@ -14561,6 +33415,196 @@ class CupertinoLocalizationSw extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Leo';
 }
 
+/// The translations for Silesian (`szl`).
+class CupertinoLocalizationSzl extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Silesian.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationSzl({
+    super.localeName = 'szl',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alarm';
+
+  @override
+  String get anteMeridiemAbbreviation => 'JE ŻECH';
+
+  @override
+  String get backButtonLabel => 'Zadek';
+
+  @override
+  String get cancelButtonLabel => 'Pociepnōńć';
+
+  @override
+  String get clearButtonLabel => 'Klarowny';
+
+  @override
+  String get collapsedHint => 'Rozwiniynte';
+
+  @override
+  String get copyButtonLabel => 'Kopiuj';
+
+  @override
+  String get cutButtonLabel => 'Tniycie';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_czas_dziyń Ôkres';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$godzina';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$godzina';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuta';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuta';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Zapadło';
+
+  @override
+  String get expansionTileCollapsedHint => 'podwōjne klikniyńcie, coby rozwinōńć';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Rozwiń, coby dowiedzieć sie wiyncyj szczegōłōw';
+
+  @override
+  String get expansionTileExpandedHint => 'podwōjne klikniyńcie, coby sie zapadnōńć';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Podać';
+
+  @override
+  String get lookUpButtonLabel => 'Patrz w gōra';
+
+  @override
+  String get menuDismissLabel => 'Menu ôdciepniyńcie';
+
+  @override
+  String get modalBarrierDismissLabel => 'Ôdciepować';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Niy znojdziōno zastympcōw';
+
+  @override
+  String get pasteButtonLabel => 'Wklej';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Szukej';
+
+  @override
+  String get searchWebButtonLabel => 'Poszukowanie we necie';
+
+  @override
+  String get selectAllButtonLabel => 'Wybierz wszyske';
+
+  @override
+  String get shareButtonLabel => 'Dzielić...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $indekskart ôd $Rachowanio kart';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'godzina';
+
+  @override
+  String get timerPickerHourLabelOther => 'godziny';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Dzisiej';
+}
+
 /// The translations for Tamil (`ta`).
 class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Tamil.
@@ -14583,7 +33627,7 @@ class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'விழிப்பூட்டல்';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'காலை';
 
   @override
   String get backButtonLabel => 'பின்செல்';
@@ -14595,7 +33639,7 @@ class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'அழி';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'விரிவாக்கப்பட்டது';
 
   @override
   String get copyButtonLabel => 'நகலெடு';
@@ -14607,7 +33651,7 @@ class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'தேதி_நேரம்_நாள் காலம்';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -14646,19 +33690,19 @@ class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'சுருக்கப்பட்டது';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'விரிவாக்க இருமுறை தட்டவும்';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'மேலும் விவரங்களுக்கு விரிவாக்கவும்';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'சுருக்க இருமுறை தட்டவும்';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'சுருக்கு';
 
   @override
   String get lookUpButtonLabel => 'தேடு';
@@ -14676,7 +33720,7 @@ class CupertinoLocalizationTa extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'ஒட்டு';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'பிரதமர்';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'தேடுக';
@@ -14773,10 +33817,10 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'అలర్ట్';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'ఉదయం';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'వెనుకకు';
 
   @override
   String get cancelButtonLabel => 'రద్దు చేయండి';
@@ -14785,7 +33829,7 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'క్లియర్ చేయండి';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'విస్తరించబడింది';
 
   @override
   String get copyButtonLabel => 'కాపీ చేయి';
@@ -14794,10 +33838,10 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'కత్తిరించండి';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'mdy తెలుగు in లో';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'తేదీ_సమయం_రోజు వ్యవధి';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -14836,19 +33880,19 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'కుదించబడింది';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'విస్తరించడానికి రెండుసార్లు నొక్కండి';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'మరిన్ని వివరాల కోసం విస్తరించండి';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'కుదించడానికి రెండుసార్లు నొక్కండి';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'కుదించు';
 
   @override
   String get lookUpButtonLabel => 'వెతకండి';
@@ -14866,7 +33910,7 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'పేస్ట్ చేయండి';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'ప్రధానమంత్రి';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'సెర్చ్';
@@ -14941,6 +33985,386 @@ class CupertinoLocalizationTe extends GlobalCupertinoLocalizations {
   String get todayLabel => 'ఈరోజు';
 }
 
+/// The translations for Tetum (`tet`).
+class CupertinoLocalizationTet extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tetum.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTet({
+    super.localeName = 'tet',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Alerta';
+
+  @override
+  String get anteMeridiemAbbreviation => "HA'U MAK";
+
+  @override
+  String get backButtonLabel => 'Kotuk';
+
+  @override
+  String get cancelButtonLabel => 'Kansela';
+
+  @override
+  String get clearButtonLabel => 'Klaru';
+
+  @override
+  String get collapsedHint => 'Habelar';
+
+  @override
+  String get copyButtonLabel => 'Kopia';
+
+  @override
+  String get cutButtonLabel => 'Korta';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'data_tempu_loronPeriodu';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$oras';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$oras';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'minutu 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minutu minutu';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Monu';
+
+  @override
+  String get expansionTileCollapsedHint => 'toke dala rua atu habelar';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Habelar ba detalle sira liután';
+
+  @override
+  String get expansionTileExpandedHint => 'toka dala rua atu kolapsa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Dezmaia';
+
+  @override
+  String get lookUpButtonLabel => 'Buka ba leten';
+
+  @override
+  String get menuDismissLabel => 'Menu hasai';
+
+  @override
+  String get modalBarrierDismissLabel => 'Demiti';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'La hetan substituisaun sira';
+
+  @override
+  String get pasteButtonLabel => 'Kola';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Ba buka';
+
+  @override
+  String get searchWebButtonLabel => 'Buka iha Web';
+
+  @override
+  String get selectAllButtonLabel => 'Hili hotu';
+
+  @override
+  String get shareButtonLabel => 'Fahe...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex husi $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'oras';
+
+  @override
+  String get timerPickerHourLabelOther => 'oras';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'seg.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'seg.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Ohin loron';
+}
+
+/// The translations for Tajik (`tg`).
+class CupertinoLocalizationTg extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tajik.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTg({
+    super.localeName = 'tg',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Огоҳӣ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АМ';
+
+  @override
+  String get backButtonLabel => 'Бозгашт';
+
+  @override
+  String get cancelButtonLabel => 'Бекор кардан';
+
+  @override
+  String get clearButtonLabel => 'Тоза';
+
+  @override
+  String get collapsedHint => 'Васеъ карда шудааст';
+
+  @override
+  String get copyButtonLabel => 'Нусхабардорӣ';
+
+  @override
+  String get cutButtonLabel => 'Бурида';
+
+  @override
+  String get datePickerDateOrderString => 'мди';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayDavra';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ соат';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ соат';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 дақиқа';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ дақиқа дақиқа';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Фурӯ афтод';
+
+  @override
+  String get expansionTileCollapsedHint => 'барои васеъ кардан ду маротиба клик кунед';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Барои тафсилоти бештар васеъ кунед';
+
+  @override
+  String get expansionTileExpandedHint => 'ду маротиба клик кунед, то фурӯ рехт';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Фурӯпошӣ';
+
+  @override
+  String get lookUpButtonLabel => 'Ҷустуҷӯ кардан';
+
+  @override
+  String get menuDismissLabel => 'Менюро қатъ кунед';
+
+  @override
+  String get modalBarrierDismissLabel => 'Рад кардан';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ягон ивазкунанда ёфт нашуд';
+
+  @override
+  String get pasteButtonLabel => 'Часбонед';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Ҷустуҷӯ';
+
+  @override
+  String get searchWebButtonLabel => 'Ҷустуҷӯи веб';
+
+  @override
+  String get selectAllButtonLabel => 'Ҳамаро интихоб кунед';
+
+  @override
+  String get shareButtonLabel => 'Мубодила...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Ҷадвали $tabIndex аз $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'соат';
+
+  @override
+  String get timerPickerHourLabelOther => 'соат';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'дақ.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'дақ.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Имруз';
+}
+
 /// The translations for Thai (`th`).
 class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Thai.
@@ -14963,7 +34387,7 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String get alertDialogLabel => 'การแจ้งเตือน';
 
   @override
-  String get anteMeridiemAbbreviation => 'AM';
+  String get anteMeridiemAbbreviation => 'เช้า';
 
   @override
   String get backButtonLabel => 'กลับ';
@@ -14975,7 +34399,7 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'ล้าง';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'ขยายออกไป';
 
   @override
   String get copyButtonLabel => 'คัดลอก';
@@ -14987,7 +34411,7 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'วันที่ เวลา วัน ช่วงเวลา';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -15026,19 +34450,19 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'พังทลาย';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'แตะสองครั้งเพื่อขยาย';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'ขยายเพื่อดูรายละเอียดเพิ่มเติม';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'แตะสองครั้งเพื่อยุบ';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'ทรุด';
 
   @override
   String get lookUpButtonLabel => 'ค้นหา';
@@ -15056,7 +34480,7 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'วาง';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'นายกฯ';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'ค้นหา';
@@ -15131,6 +34555,386 @@ class CupertinoLocalizationTh extends GlobalCupertinoLocalizations {
   String get todayLabel => 'วันนี้';
 }
 
+/// The translations for Tigrinya (`ti`).
+class CupertinoLocalizationTi extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tigrinya.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTi({
+    super.localeName = 'ti',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'ምንቃሕ';
+
+  @override
+  String get anteMeridiemAbbreviation => 'እየ';
+
+  @override
+  String get backButtonLabel => 'ዝባን';
+
+  @override
+  String get cancelButtonLabel => 'ሰርዝ';
+
+  @override
+  String get clearButtonLabel => 'ንፁር';
+
+  @override
+  String get collapsedHint => 'ተሰፊሑ';
+
+  @override
+  String get copyButtonLabel => 'ቅዳሕ';
+
+  @override
+  String get cutButtonLabel => 'ቁረፅ';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'ዕለት_ሰዓት_መዓልቲPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ሰዓት ሰዓት';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ሰዓት ሰዓት';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 ደቒቕ';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ደቒቕ ደቓይቕ';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'ፈሪሱ';
+
+  @override
+  String get expansionTileCollapsedHint => 'ንኽትሰፍሕ ድርብ ምጥዋቕ';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'ንዝያዳ ዝርዝር ሓበሬታ ኣስፍሑ';
+
+  @override
+  String get expansionTileExpandedHint => 'ንኽፈርስ ድርብ ምጥዋቕ';
+
+  @override
+  String get expansionTileExpandedTapHint => 'ፈረሰ';
+
+  @override
+  String get lookUpButtonLabel => 'ንላዕሊ ርአ';
+
+  @override
+  String get menuDismissLabel => 'ምቁራጽ ዝርዝር መግቢ';
+
+  @override
+  String get modalBarrierDismissLabel => 'ምስንባት';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'መተካእታ ኣይተረኽበን።';
+
+  @override
+  String get pasteButtonLabel => 'ምልጣፍ';
+
+  @override
+  String get postMeridiemAbbreviation => 'ቀዳማይ ሚኒስተር';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'ምድላይ';
+
+  @override
+  String get searchWebButtonLabel => 'መርበብ ሓበሬታ ምድላይ';
+
+  @override
+  String get selectAllButtonLabel => 'ኩሉ ምረጽ';
+
+  @override
+  String get shareButtonLabel => 'ናይ ሓባር...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'ትብ $tabIndex ናይ $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ሰዓት';
+
+  @override
+  String get timerPickerHourLabelOther => 'ሰዓታት';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'ደቒቕ።';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'ደቒቕ።';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'ሰ.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'ሰ.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'ሎምዓንቲ';
+}
+
+/// The translations for Turkmen (`tk`).
+class CupertinoLocalizationTk extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Turkmen.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTk({
+    super.localeName = 'tk',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Duýduryş';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Yzyna';
+
+  @override
+  String get cancelButtonLabel => 'Elatyr';
+
+  @override
+  String get clearButtonLabel => 'Arassala';
+
+  @override
+  String get collapsedHint => 'Giňeldildi';
+
+  @override
+  String get copyButtonLabel => 'Göçüriň';
+
+  @override
+  String get cutButtonLabel => 'Kesiň';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'sene_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => 'sagat';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => 'sagat';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minut';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ minut';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Apsykyldy';
+
+  @override
+  String get expansionTileCollapsedHint => 'giňeltmek üçin iki gezek basyň';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Has giňişleýin maglumat üçin giňeldiň';
+
+  @override
+  String get expansionTileExpandedHint => 'ýykylmak üçin iki gezek basyň';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Apseykylmak';
+
+  @override
+  String get lookUpButtonLabel => 'Serediň';
+
+  @override
+  String get menuDismissLabel => 'Menýu aýyr';
+
+  @override
+  String get modalBarrierDismissLabel => 'Işden aýyrmak';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Çalyşma tapylmady';
+
+  @override
+  String get pasteButtonLabel => 'Goýuň';
+
+  @override
+  String get postMeridiemAbbreviation => 'Premýer-ministr';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Gözlemek';
+
+  @override
+  String get searchWebButtonLabel => 'Web gözläň';
+
+  @override
+  String get selectAllButtonLabel => 'Hemmesini saýlaň';
+
+  @override
+  String get shareButtonLabel => 'Paýlaş ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'$ TabCount-dan $ tabIndex';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'sagat';
+
+  @override
+  String get timerPickerHourLabelOther => 'sagat';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Bu gün';
+}
+
 /// The translations for Tagalog (`tl`).
 class CupertinoLocalizationTl extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Tagalog.
@@ -15165,7 +34969,7 @@ class CupertinoLocalizationTl extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'I-clear';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Pinalawak';
 
   @override
   String get copyButtonLabel => 'Kopyahin';
@@ -15216,19 +35020,19 @@ class CupertinoLocalizationTl extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Na-collapse';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'i-double tap para palawakin';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Palawakin para sa higit pang mga detalye';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'i-double tap para i-collapse';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'I-collapse';
 
   @override
   String get lookUpButtonLabel => 'Tumingin sa Itaas';
@@ -15321,6 +35125,196 @@ class CupertinoLocalizationTl extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Ngayon';
 }
 
+/// The translations for Tswana (`tn`).
+class CupertinoLocalizationTn extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tswana.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTn({
+    super.localeName = 'tn',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Go nna podi-matseba';
+
+  @override
+  String get anteMeridiemAbbreviation => 'A';
+
+  @override
+  String get backButtonLabel => 'Morago';
+
+  @override
+  String get cancelButtonLabel => 'Phimola';
+
+  @override
+  String get clearButtonLabel => 'Phepa';
+
+  @override
+  String get collapsedHint => 'E atolositswe';
+
+  @override
+  String get copyButtonLabel => 'Kopolola';
+
+  @override
+  String get cutButtonLabel => 'Sega';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'letlha_nako_letsatsiPaka';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ura ya ura';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ura ya ura';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => 'Motsotso o le 1';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$metsotso metsotso';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'E phutlhame';
+
+  @override
+  String get expansionTileCollapsedHint => 'tobetsa gabedi go atolosa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Atolosa go bona dintlha tse dingwe';
+
+  @override
+  String get expansionTileExpandedHint => 'tobetsa gabedi go phutlhama';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Phutlhama';
+
+  @override
+  String get lookUpButtonLabel => 'Leba Kwa Godimo';
+
+  @override
+  String get menuDismissLabel => 'Latlha menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Leleka';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ga go bonwe sepe se se emisetsang';
+
+  @override
+  String get pasteButtonLabel => 'Kgomaretsa';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Phuruphutsa';
+
+  @override
+  String get searchWebButtonLabel => 'Batla Webo';
+
+  @override
+  String get selectAllButtonLabel => 'Tlhopha Tsotlhe';
+
+  @override
+  String get shareButtonLabel => 'Arolelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Thebo $theboIndex ya $theboPalo';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'ura';
+
+  @override
+  String get timerPickerHourLabelOther => 'diura';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'mets.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'mets.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sek.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sek.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Gompieno';
+}
+
 /// The translations for Turkish (`tr`).
 class CupertinoLocalizationTr extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Turkish.
@@ -15355,7 +35349,7 @@ class CupertinoLocalizationTr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Temizle';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Genişletilmiş';
 
   @override
   String get copyButtonLabel => 'Kopyala';
@@ -15367,7 +35361,7 @@ class CupertinoLocalizationTr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'tarih_saat_günDönemi';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -15406,19 +35400,19 @@ class CupertinoLocalizationTr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Çökmüş';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'genişletmek için iki kez dokunun';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Daha fazla ayrıntı için genişletin';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'daraltmak için çift dokunun';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Yıkılmak';
 
   @override
   String get lookUpButtonLabel => 'Ara';
@@ -15511,6 +35505,386 @@ class CupertinoLocalizationTr extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Bugün';
 }
 
+/// The translations for Tsonga (`ts`).
+class CupertinoLocalizationTs extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tsonga.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTs({
+    super.localeName = 'ts',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Lemukisa';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Tlhelela';
+
+  @override
+  String get cancelButtonLabel => 'Khansela';
+
+  @override
+  String get clearButtonLabel => 'Rivaleni';
+
+  @override
+  String get collapsedHint => 'Ku andlariwile';
+
+  @override
+  String get copyButtonLabel => 'Kopa';
+
+  @override
+  String get cutButtonLabel => 'Tsema';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'siku_nkarhi_sikuNkarhi';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$wa awara ya awara';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$wa awara ya awara';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 wa minete';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minute ya timinete';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ku wile';
+
+  @override
+  String get expansionTileCollapsedHint => 'double tap ku andlala';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Andzisa ku kuma vuxokoxoko byo tala';
+
+  @override
+  String get expansionTileExpandedHint => 'double tap ku wisa';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ku wa';
+
+  @override
+  String get lookUpButtonLabel => 'Languta Ehenhla';
+
+  @override
+  String get menuDismissLabel => 'Ku hlongola menyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Bakanya';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'A Ku Kumiwanga Swilo Leswi Cincaka';
+
+  @override
+  String get pasteButtonLabel => 'Namarheta';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Secha';
+
+  @override
+  String get searchWebButtonLabel => 'Ku lavisisa Web';
+
+  @override
+  String get selectAllButtonLabel => 'Hlawula Hinkwaswo';
+
+  @override
+  String get shareButtonLabel => 'Avelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Thebhu $tabIndex ya $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'awara';
+
+  @override
+  String get timerPickerHourLabelOther => 'tiawara';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'sec.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Namuntlha';
+}
+
+/// The translations for Tatar (`tt`).
+class CupertinoLocalizationTt extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Tatar.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationTt({
+    super.localeName = 'tt',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Кисәтү';
+
+  @override
+  String get anteMeridiemAbbreviation => 'АМ';
+
+  @override
+  String get backButtonLabel => 'Кире';
+
+  @override
+  String get cancelButtonLabel => 'Баш тарту';
+
+  @override
+  String get clearButtonLabel => 'Чиста';
+
+  @override
+  String get collapsedHint => 'Киңәйтелгән';
+
+  @override
+  String get copyButtonLabel => 'Күчермә';
+
+  @override
+  String get cutButtonLabel => 'Кис';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'дата_ вакыт_ көн';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ сәгать';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ сәгать';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 минут';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ минут';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Apseимерелде';
+
+  @override
+  String get expansionTileCollapsedHint => 'киңәйтү өчен икеләтә таптагыз';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Төгәлрәк мәгълүмат өчен киңәйтегез';
+
+  @override
+  String get expansionTileExpandedHint => 'җимерелү өчен икеләтә таптау';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Apseимерелү';
+
+  @override
+  String get lookUpButtonLabel => 'Карагыз';
+
+  @override
+  String get menuDismissLabel => 'Менюдан баш тарту';
+
+  @override
+  String get modalBarrierDismissLabel => 'Эштән чыгару';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Алмашлар табылмады';
+
+  @override
+  String get pasteButtonLabel => 'Паста';
+
+  @override
+  String get postMeridiemAbbreviation => 'Премьер';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Эзләү';
+
+  @override
+  String get searchWebButtonLabel => 'Веб эзләү';
+
+  @override
+  String get selectAllButtonLabel => 'Барысын да сайлагыз';
+
+  @override
+  String get shareButtonLabel => 'Бүлеш ...';
+
+  @override
+  String get tabSemanticsLabelRaw => r"$ TabCount'ның $ таблицасы";
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'сәгать';
+
+  @override
+  String get timerPickerHourLabelOther => 'сәгатьләр';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'мин.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'мин.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'сек.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'сек.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Бүген';
+}
+
 /// The translations for Uighur Uyghur (`ug`).
 class CupertinoLocalizationUg extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Uighur Uyghur.
@@ -15536,7 +35910,7 @@ class CupertinoLocalizationUg extends GlobalCupertinoLocalizations {
   String get anteMeridiemAbbreviation => 'چۈشتىن بۇرۇن';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'قايتىش';
 
   @override
   String get cancelButtonLabel => 'بىكار قىلىش';
@@ -15545,7 +35919,7 @@ class CupertinoLocalizationUg extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'تازىلاش';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'كېڭەيتىلدى';
 
   @override
   String get copyButtonLabel => 'كۆچۈرۈش';
@@ -15596,19 +35970,19 @@ class CupertinoLocalizationUg extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'يىقىلدى';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'قوش چېكىش';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'تېخىمۇ كۆپ تەپسىلاتلارنى كېڭەيتىڭ';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'قوش چېكىش';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'يىمىرىلىش';
 
   @override
   String get lookUpButtonLabel => 'ئىزدەش';
@@ -15735,7 +36109,7 @@ class CupertinoLocalizationUk extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Очистити';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Розгорнуто';
 
   @override
   String get copyButtonLabel => 'Копіювати';
@@ -15744,7 +36118,7 @@ class CupertinoLocalizationUk extends GlobalCupertinoLocalizations {
   String get cutButtonLabel => 'Вирізати';
 
   @override
-  String get datePickerDateOrderString => 'mdy';
+  String get datePickerDateOrderString => 'мди';
 
   @override
   String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
@@ -15786,19 +36160,19 @@ class CupertinoLocalizationUk extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Згорнуто';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'двічі торкніться, щоб розгорнути';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Розгорнути для отримання додаткової інформації';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'двічі торкніться, щоб згорнути';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Згорнути';
 
   @override
   String get lookUpButtonLabel => 'Шукати';
@@ -15916,7 +36290,7 @@ class CupertinoLocalizationUr extends GlobalCupertinoLocalizations {
   String get anteMeridiemAbbreviation => 'AM';
 
   @override
-  String get backButtonLabel => 'Back';
+  String get backButtonLabel => 'پیچھے';
 
   @override
   String get cancelButtonLabel => 'منسوخ کریں';
@@ -15925,7 +36299,7 @@ class CupertinoLocalizationUr extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'صاف کریں';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'توسیع شدہ';
 
   @override
   String get copyButtonLabel => 'کاپی کریں';
@@ -15937,7 +36311,7 @@ class CupertinoLocalizationUr extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'تاریخ_وقت_دن کی مدت';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -15976,19 +36350,19 @@ class CupertinoLocalizationUr extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'سمٹ گیا۔';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'پھیلانے کے لیے دو بار تھپتھپائیں۔';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'مزید تفصیلات کے لیے پھیلائیں۔';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'گرنے کے لیے دو بار تھپتھپائیں۔';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'سمٹنا';
 
   @override
   String get lookUpButtonLabel => 'تفصیل دیکھیں';
@@ -16006,7 +36380,7 @@ class CupertinoLocalizationUr extends GlobalCupertinoLocalizations {
   String get pasteButtonLabel => 'پیسٹ کریں';
 
   @override
-  String get postMeridiemAbbreviation => 'PM';
+  String get postMeridiemAbbreviation => 'پی ایم';
 
   @override
   String get searchTextFieldPlaceholderLabel => 'تلاش کریں';
@@ -16115,7 +36489,7 @@ class CupertinoLocalizationUz extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Tozalash';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Kengaytirilgan';
 
   @override
   String get copyButtonLabel => 'Nusxa olish';
@@ -16127,7 +36501,7 @@ class CupertinoLocalizationUz extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'mdy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'sana_vaqt_kunDavlat';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -16166,19 +36540,19 @@ class CupertinoLocalizationUz extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Yiqildi';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'kengaytirish uchun ikki marta bosing';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => "Batafsil ma'lumot uchun kengaytiring";
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'yigʻish uchun ikki marta bosing';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Yiqilish';
 
   @override
   String get lookUpButtonLabel => 'Tepaga qarang';
@@ -16305,7 +36679,7 @@ class CupertinoLocalizationVi extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Xoá';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Mở rộng';
 
   @override
   String get copyButtonLabel => 'Sao chép';
@@ -16317,7 +36691,7 @@ class CupertinoLocalizationVi extends GlobalCupertinoLocalizations {
   String get datePickerDateOrderString => 'dmy';
 
   @override
-  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+  String get datePickerDateTimeOrderString => 'ngày_giờ_ngàyKỳ';
 
   @override
   String? get datePickerHourSemanticsLabelFew => null;
@@ -16356,19 +36730,19 @@ class CupertinoLocalizationVi extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Sụp đổ';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'nhấn đúp để mở rộng';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Mở rộng để biết thêm chi tiết';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'chạm hai lần để thu gọn';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Sụp đổ';
 
   @override
   String get lookUpButtonLabel => 'Tra cứu';
@@ -16461,6 +36835,956 @@ class CupertinoLocalizationVi extends GlobalCupertinoLocalizations {
   String get todayLabel => 'Hôm nay';
 }
 
+/// The translations for Xhosa (`xh`).
+class CupertinoLocalizationXh extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Xhosa.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationXh({
+    super.localeName = 'xh',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Isilumkiso';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Emva';
+
+  @override
+  String get cancelButtonLabel => 'Rhoxisa';
+
+  @override
+  String get clearButtonLabel => 'Cacileyo';
+
+  @override
+  String get collapsedHint => 'Yandisiwe';
+
+  @override
+  String get copyButtonLabel => 'Khuphela';
+
+  @override
+  String get cutButtonLabel => 'Sika';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ iyure ngentsimbi';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ iyure ngentsimbi';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 umzuzu';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ umzuzu imizuzu';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Iwile';
+
+  @override
+  String get expansionTileCollapsedHint => 'cofa kabini ukwandisa';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Yandisa iinkcukacha ezithe vetshe';
+
+  @override
+  String get expansionTileExpandedHint => 'cofa kabini ukudilika';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Ukuwa';
+
+  @override
+  String get lookUpButtonLabel => 'Jonga phezulu';
+
+  @override
+  String get menuDismissLabel => 'Chasa imenyu';
+
+  @override
+  String get modalBarrierDismissLabel => 'Gxotha';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Akukho Ukutshintshwa Kufunyenwe';
+
+  @override
+  String get pasteButtonLabel => 'Ncamathelisa';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Khangela';
+
+  @override
+  String get searchWebButtonLabel => 'Phendla iWebhu';
+
+  @override
+  String get selectAllButtonLabel => 'Khetha Zonke';
+
+  @override
+  String get shareButtonLabel => 'Yabelana...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Tab $tabIndex ye $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'yure';
+
+  @override
+  String get timerPickerHourLabelOther => 'iiyure';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'imiz.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'imiz.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'umzuzwana.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'umzuzwana.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Namhlanje';
+}
+
+/// The translations for Yiddish (`yi`).
+class CupertinoLocalizationYi extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Yiddish.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationYi({
+    super.localeName = 'yi',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'וואָרענונג';
+
+  @override
+  String get anteMeridiemAbbreviation => 'פארמיטאג';
+
+  @override
+  String get backButtonLabel => 'צוריק';
+
+  @override
+  String get cancelButtonLabel => 'אָפּרופן';
+
+  @override
+  String get clearButtonLabel => 'קלאָר';
+
+  @override
+  String get collapsedHint => 'אויסגעברייטערט';
+
+  @override
+  String get copyButtonLabel => 'קאָפּירן';
+
+  @override
+  String get cutButtonLabel => 'שניידן';
+
+  @override
+  String get datePickerDateOrderString => 'מדי';
+
+  @override
+  String get datePickerDateTimeOrderString => 'דאַטע_צייט_טאָג_פּעריאָד';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$שעה אזייגער';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$שעה אזייגער';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 מינוט';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$מינוט מינוטן';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'צוזאמגעפאלן';
+
+  @override
+  String get expansionTileCollapsedHint => 'טאָפּל צאַפּן צו יקספּאַנדירן';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'פארברייטערן פאר מער פרטים';
+
+  @override
+  String get expansionTileExpandedHint => 'טאָפּל צאַפּן צו צוזאַמענפֿאַלן';
+
+  @override
+  String get expansionTileExpandedTapHint => 'צוזאמענפאל';
+
+  @override
+  String get lookUpButtonLabel => 'קוק אַרויף';
+
+  @override
+  String get menuDismissLabel => 'אָפּשטעלן מעניו';
+
+  @override
+  String get modalBarrierDismissLabel => 'אָפּזאָגן';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'קיין ערזאץ נישט געפונען';
+
+  @override
+  String get pasteButtonLabel => 'פּאַפּן';
+
+  @override
+  String get postMeridiemAbbreviation => 'נאָכמיטאָג';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'זוכן';
+
+  @override
+  String get searchWebButtonLabel => 'זוכן וועב';
+
+  @override
+  String get selectAllButtonLabel => 'אויסקלייבן אַלץ';
+
+  @override
+  String get shareButtonLabel => 'טיילן...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'טאַב $טאַבאינדעקס פון $טאַבקאָונט';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'שעה';
+
+  @override
+  String get timerPickerHourLabelOther => 'שעהען';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'מינוט';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'מינוט';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'סעק.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'סעק.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'היינט';
+}
+
+/// The translations for Yoruba (`yo`).
+class CupertinoLocalizationYo extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Yoruba.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationYo({
+    super.localeName = 'yo',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Itaniji';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Pada';
+
+  @override
+  String get cancelButtonLabel => 'Fagilee';
+
+  @override
+  String get clearButtonLabel => 'Ko o';
+
+  @override
+  String get collapsedHint => 'Ti fẹ';
+
+  @override
+  String get copyButtonLabel => 'Daakọ';
+
+  @override
+  String get cutButtonLabel => 'Ge';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => 'date_time_dayPeriod';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'aago $wakati';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'aago $wakati';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 iseju';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ iseju iṣẹju';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'Ti ṣubu';
+
+  @override
+  String get expansionTileCollapsedHint => 'tẹ lẹẹmeji lati faagun';
+
+  @override
+  String get expansionTileCollapsedTapHint => 'Faagun fun awọn alaye diẹ sii';
+
+  @override
+  String get expansionTileExpandedHint => 'tẹ lẹẹmeji lati ṣubu';
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kọlulẹ';
+
+  @override
+  String get lookUpButtonLabel => 'Wa';
+
+  @override
+  String get menuDismissLabel => 'Pa akojọ aṣayan kuro';
+
+  @override
+  String get modalBarrierDismissLabel => 'Dasile';
+
+  @override
+  String get noSpellCheckReplacementsLabel => 'Ko ri awọn rirọpo';
+
+  @override
+  String get pasteButtonLabel => 'Lẹẹmọ';
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Wa';
+
+  @override
+  String get searchWebButtonLabel => 'Wa Ayelujara';
+
+  @override
+  String get selectAllButtonLabel => 'Yan Gbogbo';
+
+  @override
+  String get shareButtonLabel => 'Pin...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'Atọka $taabu ti $tabCount';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => 'wakati';
+
+  @override
+  String get timerPickerHourLabelOther => 'wakati';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'iṣẹju-aaya.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'iṣẹju-aaya.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => 'Loni';
+}
+
+/// The translations for Yucateco Yucatec Maya (`yua`).
+class CupertinoLocalizationYua extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Yucateco Yucatec Maya.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationYua({
+    super.localeName = 'yua',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => 'Áalerta';
+
+  @override
+  String get anteMeridiemAbbreviation => 'AM';
+
+  @override
+  String get backButtonLabel => 'Pachil';
+
+  @override
+  String get cancelButtonLabel => 'káanselar';
+
+  @override
+  String get clearButtonLabel => 'Sáasil';
+
+  @override
+  String get collapsedHint => 'Ampliado';
+
+  @override
+  String get copyButtonLabel => 'copiar';
+
+  @override
+  String get cutButtonLabel => 'Xoot';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => "k'iinil_k'iin_k'iinPeríodo";
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r"$p'isib p'isib";
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r"$p'isib p'isib";
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 minuto';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$minuto minutos';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => 'lúub';
+
+  @override
+  String get expansionTileCollapsedHint => "ka'atéen péets'k'abtik uti'al a kóochkinsike'ex";
+
+  @override
+  String get expansionTileCollapsedTapHint => "Kóochkinsik uti'al u yantal uláak' ba'alo'ob";
+
+  @override
+  String get expansionTileExpandedHint => "ka'ap'éel péek uti'al u lúubul";
+
+  @override
+  String get expansionTileExpandedTapHint => 'Kóolapsar';
+
+  @override
+  String get lookUpButtonLabel => "Ilawil ka'anal";
+
+  @override
+  String get menuDismissLabel => "Menú u p'atik";
+
+  @override
+  String get modalBarrierDismissLabel => 'Ilal bin';
+
+  @override
+  String get noSpellCheckReplacementsLabel => "Ma' kaxta'ab mix jump'éel reemplazo";
+
+  @override
+  String get pasteButtonLabel => "Ja'ats'al";
+
+  @override
+  String get postMeridiemAbbreviation => 'PM';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => 'Kaxan';
+
+  @override
+  String get searchWebButtonLabel => 'Kaxant Web';
+
+  @override
+  String get selectAllButtonLabel => 'yéey tuláakal';
+
+  @override
+  String get shareButtonLabel => 'Kóompartir...';
+
+  @override
+  String get tabSemanticsLabelRaw => r"Tab $tabIndex ti' $tabCount";
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => "p'íik'iin";
+
+  @override
+  String get timerPickerHourLabelOther => "oora'ob";
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => 'min.';
+
+  @override
+  String get timerPickerMinuteLabelOther => 'min.';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => 'sec.';
+
+  @override
+  String get timerPickerSecondLabelOther => 'seg.';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => "Be'elajake";
+}
+
+/// The translations for Yue Chinese Cantonese (`yue`).
+class CupertinoLocalizationYue extends GlobalCupertinoLocalizations {
+  /// Create an instance of the translation bundle for Yue Chinese Cantonese.
+  ///
+  /// For details on the meaning of the arguments, see [GlobalCupertinoLocalizations].
+  const CupertinoLocalizationYue({
+    super.localeName = 'yue',
+    required super.fullYearFormat,
+    required super.dayFormat,
+    required super.weekdayFormat,
+    required super.mediumDateFormat,
+    required super.singleDigitHourFormat,
+    required super.singleDigitMinuteFormat,
+    required super.doubleDigitMinuteFormat,
+    required super.singleDigitSecondFormat,
+    required super.decimalFormat,
+  });
+
+  @override
+  String get alertDialogLabel => '機警';
+
+  @override
+  String get anteMeridiemAbbreviation => '係';
+
+  @override
+  String get backButtonLabel => '返回';
+
+  @override
+  String get cancelButtonLabel => '取消';
+
+  @override
+  String get clearButtonLabel => '清晰';
+
+  @override
+  String get collapsedHint => '擴大咗';
+
+  @override
+  String get copyButtonLabel => '複製';
+
+  @override
+  String get cutButtonLabel => '切';
+
+  @override
+  String get datePickerDateOrderString => 'mdy';
+
+  @override
+  String get datePickerDateTimeOrderString => '日期時間日子期間';
+
+  @override
+  String? get datePickerHourSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelOne => r'$ 個鐘點';
+
+  @override
+  String get datePickerHourSemanticsLabelOther => r'$ 個鐘點';
+
+  @override
+  String? get datePickerHourSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerHourSemanticsLabelZero => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelFew => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelMany => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelOne => '1 分鐘';
+
+  @override
+  String get datePickerMinuteSemanticsLabelOther => r'$ 分鐘分鐘';
+
+  @override
+  String? get datePickerMinuteSemanticsLabelTwo => null;
+
+  @override
+  String? get datePickerMinuteSemanticsLabelZero => null;
+
+  @override
+  String get expandedHint => '崩潰咗';
+
+  @override
+  String get expansionTileCollapsedHint => '撳兩下就可以展開';
+
+  @override
+  String get expansionTileCollapsedTapHint => '展開睇更多詳情';
+
+  @override
+  String get expansionTileExpandedHint => '撳兩下就可以崩潰';
+
+  @override
+  String get expansionTileExpandedTapHint => '崩塌';
+
+  @override
+  String get lookUpButtonLabel => '向上望';
+
+  @override
+  String get menuDismissLabel => '解散選單';
+
+  @override
+  String get modalBarrierDismissLabel => '解散';
+
+  @override
+  String get noSpellCheckReplacementsLabel => '搵唔到替換品';
+
+  @override
+  String get pasteButtonLabel => '貼上';
+
+  @override
+  String get postMeridiemAbbreviation => '下午';
+
+  @override
+  String get searchTextFieldPlaceholderLabel => '搜尋';
+
+  @override
+  String get searchWebButtonLabel => '搜尋網絡';
+
+  @override
+  String get selectAllButtonLabel => '揀全部';
+
+  @override
+  String get shareButtonLabel => '分享...';
+
+  @override
+  String get tabSemanticsLabelRaw => r'標籤 $ tab 計數嘅索引';
+
+  @override
+  String? get timerPickerHourLabelFew => null;
+
+  @override
+  String? get timerPickerHourLabelMany => null;
+
+  @override
+  String? get timerPickerHourLabelOne => '鐘頭';
+
+  @override
+  String get timerPickerHourLabelOther => '鐘頭';
+
+  @override
+  String? get timerPickerHourLabelTwo => null;
+
+  @override
+  String? get timerPickerHourLabelZero => null;
+
+  @override
+  String? get timerPickerMinuteLabelFew => null;
+
+  @override
+  String? get timerPickerMinuteLabelMany => null;
+
+  @override
+  String? get timerPickerMinuteLabelOne => '分鐘。';
+
+  @override
+  String get timerPickerMinuteLabelOther => '分鐘。';
+
+  @override
+  String? get timerPickerMinuteLabelTwo => null;
+
+  @override
+  String? get timerPickerMinuteLabelZero => null;
+
+  @override
+  String? get timerPickerSecondLabelFew => null;
+
+  @override
+  String? get timerPickerSecondLabelMany => null;
+
+  @override
+  String? get timerPickerSecondLabelOne => '秒。';
+
+  @override
+  String get timerPickerSecondLabelOther => '秒。';
+
+  @override
+  String? get timerPickerSecondLabelTwo => null;
+
+  @override
+  String? get timerPickerSecondLabelZero => null;
+
+  @override
+  String get todayLabel => '今日';
+}
+
 /// The translations for Chinese (`zh`).
 class CupertinoLocalizationZh extends GlobalCupertinoLocalizations {
   /// Create an instance of the translation bundle for Chinese.
@@ -16495,7 +37819,7 @@ class CupertinoLocalizationZh extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => '清除';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => '扩展';
 
   @override
   String get copyButtonLabel => '复制';
@@ -16546,19 +37870,19 @@ class CupertinoLocalizationZh extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => '折叠';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => '双击展开';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => '展开查看更多详情';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => '双击折叠';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => '坍塌';
 
   @override
   String get lookUpButtonLabel => '查询';
@@ -16793,15 +38117,6 @@ class CupertinoLocalizationZhHantTw extends CupertinoLocalizationZhHant {
   });
 
   @override
-  String get noSpellCheckReplacementsLabel => '找不到替代文字';
-
-  @override
-  String get menuDismissLabel => '關閉選單';
-
-  @override
-  String get tabSemanticsLabelRaw => r'第 $tabIndex 個分頁標籤，共 $tabCount 個';
-
-  @override
   String? get datePickerMinuteSemanticsLabelOne => '1 分';
 
   @override
@@ -16814,13 +38129,37 @@ class CupertinoLocalizationZhHantTw extends CupertinoLocalizationZhHant {
   String get alertDialogLabel => '警告';
 
   @override
+  String get tabSemanticsLabelRaw => r'第 $tabIndex 個分頁標籤，共 $tabCount 個';
+
+  @override
   String? get timerPickerMinuteLabelOne => '分';
 
   @override
   String get timerPickerMinuteLabelOther => '分';
 
   @override
+  String get noSpellCheckReplacementsLabel => '找不到替代文字';
+
+  @override
   String get modalBarrierDismissLabel => '關閉';
+
+  @override
+  String get menuDismissLabel => '關閉選單';
+
+  @override
+  String get expansionTileExpandedHint => '按兩下折疊';
+
+  @override
+  String get expansionTileCollapsedHint => '按兩下展開';
+
+  @override
+  String get expansionTileCollapsedTapHint => '展開看更多詳情';
+
+  @override
+  String get expandedHint => '折疊';
+
+  @override
+  String get collapsedHint => '擴充';
 }
 
 /// The translations for Zulu (`zu`).
@@ -16857,7 +38196,7 @@ class CupertinoLocalizationZu extends GlobalCupertinoLocalizations {
   String get clearButtonLabel => 'Sula';
 
   @override
-  String get collapsedHint => 'Expanded';
+  String get collapsedHint => 'Kunwetshiwe';
 
   @override
   String get copyButtonLabel => 'Kopisha';
@@ -16908,19 +38247,19 @@ class CupertinoLocalizationZu extends GlobalCupertinoLocalizations {
   String? get datePickerMinuteSemanticsLabelZero => null;
 
   @override
-  String get expandedHint => 'Collapsed';
+  String get expandedHint => 'Igoqiwe';
 
   @override
-  String get expansionTileCollapsedHint => 'double tap to expand';
+  String get expansionTileCollapsedHint => 'thepha kabili ukuze unwebe';
 
   @override
-  String get expansionTileCollapsedTapHint => 'Expand for more details';
+  String get expansionTileCollapsedTapHint => 'Nweba ukuze uthole imininingwane eyengeziwe';
 
   @override
-  String get expansionTileExpandedHint => 'double tap to collapse';
+  String get expansionTileExpandedHint => 'thepha kabili ukuze ugoqe';
 
   @override
-  String get expansionTileExpandedTapHint => 'Collapse';
+  String get expansionTileExpandedTapHint => 'Goqa';
 
   @override
   String get lookUpButtonLabel => 'Bheka Phezulu';
@@ -17025,85 +38364,196 @@ class CupertinoLocalizationZu extends GlobalCupertinoLocalizations {
 ///
 ///  * [getCupertinoTranslation], whose documentation describes these values.
 final Set<String> kCupertinoSupportedLanguages = HashSet<String>.from(const <String>[
+  'ab', // Abkhazian
+  'ace', // Achinese
+  'ach', // Acoli
   'af', // Afrikaans
+  'ak', // Akan
+  'alz', // Alur
   'am', // Amharic
   'ar', // Arabic
   'as', // Assamese
+  'awa', // Awadhi
+  'ay', // Aymara
   'az', // Azerbaijani
+  'ba', // Bashkir
+  'ban', // Balinese
+  'bbc', // Batak Toba
   'be', // Belarusian
+  'bem', // Bemba
+  'bew', // Betawi
   'bg', // Bulgarian
+  'bho', // Bhojpuri
+  'bik', // Bikol
+  'bm', // Bambara
   'bn', // Bengali Bangla
   'bo', // Tibetan
+  'br', // Breton
   'bs', // Bosnian
+  'bts', // Batak Simalungun
+  'btx', // Batak Karo
+  'bua', // Buriat
   'ca', // Catalan Valencian
+  'ceb', // Cebuano
+  'cgg', // Chiga
+  'chm', // Mari
+  'ckb', // Central Kurdish
+  'cnh', // Hakha Chin Haka Chin
+  'co', // Corsican
+  'crh', // Crimean Tatar Crimean Turkish
+  'crs', // Seselwa Creole French
   'cs', // Czech
+  'cv', // Chuvash
   'cy', // Welsh
   'da', // Danish
   'de', // German
+  'din', // Dinka
+  'doi', // Dogri
+  'dov', // Dombe
+  'dv', // Dhivehi Divehi Maldivian
+  'dz', // Dzongkha
+  'ee', // Ewe
   'el', // Modern Greek
   'en', // English
+  'eo', // Esperanto
   'es', // Spanish Castilian
   'et', // Estonian
   'eu', // Basque
   'fa', // Persian
+  'ff', // Fulah
   'fi', // Finnish
   'fil', // Filipino Pilipino
+  'fj', // Fijian
   'fr', // French
+  'fy', // Western Frisian
   'ga', // Irish
+  'gaa', // Ga
+  'gd', // Scottish Gaelic Gaelic
   'gl', // Galician
+  'gn', // Guarani
+  'gom', // Goan Konkani
   'gsw', // Swiss German Alemannic Alsatian
   'gu', // Gujarati
+  'ha', // Hausa
+  'haw', // Hawaiian
   'he', // Hebrew
   'hi', // Hindi
+  'hil', // Hiligaynon
+  'hmn', // Hmong Mong
   'hr', // Croatian
+  'hrx', // Hunsrik
+  'ht', // Haitian Haitian Creole
   'hu', // Hungarian
   'hy', // Armenian
   'id', // Indonesian
+  'ig', // Igbo
+  'ilo', // Iloko
   'is', // Icelandic
   'it', // Italian
   'ja', // Japanese
+  'jv', // Javanese
+  'jw', // Javanese
   'ka', // Georgian
   'kk', // Kazakh
   'km', // Khmer Central Khmer
   'kn', // Kannada
   'ko', // Korean
+  'kri', // Krio
+  'ktu', // Kituba
+  'ku', // Kurdish
   'ky', // Kirghiz Kyrgyz
+  'la', // Latin
+  'lb', // Luxembourgish Letzeburgesch
+  'lg', // Ganda Luganda
+  'li', // Limburgan Limburger Limburgish
+  'lij', // Ligurian
+  'lmo', // Lombard
+  'ln', // Lingala
   'lo', // Lao
   'lt', // Lithuanian
+  'ltg', // Latgalian
+  'luo', // Luo
+  'lus', // Lushai
   'lv', // Latvian
+  'mai', // Maithili
+  'mak', // Makasar
+  'mg', // Malagasy
+  'mi', // Maori
+  'min', // Minangkabau
   'mk', // Macedonian
   'ml', // Malayalam
   'mn', // Mongolian
+  'mni', // Manipuri
   'mr', // Marathi
   'ms', // Malay
+  'mt', // Maltese
   'my', // Burmese
   'nb', // Norwegian Bokmål
   'ne', // Nepali
+  'new', // Newari Nepal Bhasa
   'nl', // Dutch Flemish
   'no', // Norwegian
+  'nr', // South Ndebele
+  'nso', // Pedi Northern Sotho Sepedi
+  'nus', // Nuer
+  'ny', // Nyanja Chewa Chichewa
+  'oc', // Occitan
+  'om', // Oromo
   'or', // Oriya
   'pa', // Panjabi Punjabi
+  'pag', // Pangasinan
+  'pam', // Pampanga Kapampangan
+  'pap', // Papiamento
   'pl', // Polish
+  'ps', // Pushto Pashto
   'pt', // Portuguese
+  'qu', // Quechua
+  'rn', // Rundi
   'ro', // Romanian Moldavian Moldovan
+  'rom', // Romany
   'ru', // Russian
+  'rw', // Kinyarwanda
+  'sa', // Sanskrit
+  'scn', // Sicilian
+  'sd', // Sindhi
+  'sg', // Sango
+  'shn', // Shan
   'si', // Sinhala Sinhalese
   'sk', // Slovak
   'sl', // Slovenian
+  'sm', // Samoan
+  'sn', // Shona
+  'so', // Somali
   'sq', // Albanian
   'sr', // Serbian
+  'ss', // Swati
+  'st', // Southern Sotho
+  'su', // Sundanese
   'sv', // Swedish
   'sw', // Swahili
+  'szl', // Silesian
   'ta', // Tamil
   'te', // Telugu
+  'tet', // Tetum
+  'tg', // Tajik
   'th', // Thai
+  'ti', // Tigrinya
+  'tk', // Turkmen
   'tl', // Tagalog
+  'tn', // Tswana
   'tr', // Turkish
+  'ts', // Tsonga
+  'tt', // Tatar
   'ug', // Uighur Uyghur
   'uk', // Ukrainian
   'ur', // Urdu
   'uz', // Uzbek
   'vi', // Vietnamese
+  'xh', // Xhosa
+  'yi', // Yiddish
+  'yo', // Yoruba
+  'yua', // Yucateco Yucatec Maya
+  'yue', // Yue Chinese Cantonese
   'zh', // Chinese
   'zu', // Zulu
 ]);
@@ -17118,85 +38568,196 @@ final Set<String> kCupertinoSupportedLanguages = HashSet<String>.from(const <Str
 /// The following locales are supported by this package:
 ///
 /// {@template flutter.localizations.cupertino.languages}
+///  * `ab` - Abkhazian
+///  * `ace` - Achinese
+///  * `ach` - Acoli
 ///  * `af` - Afrikaans
+///  * `ak` - Akan
+///  * `alz` - Alur
 ///  * `am` - Amharic
 ///  * `ar` - Arabic
 ///  * `as` - Assamese
+///  * `awa` - Awadhi
+///  * `ay` - Aymara
 ///  * `az` - Azerbaijani
+///  * `ba` - Bashkir
+///  * `ban` - Balinese
+///  * `bbc` - Batak Toba
 ///  * `be` - Belarusian
+///  * `bem` - Bemba
+///  * `bew` - Betawi
 ///  * `bg` - Bulgarian
+///  * `bho` - Bhojpuri
+///  * `bik` - Bikol
+///  * `bm` - Bambara
 ///  * `bn` - Bengali Bangla
 ///  * `bo` - Tibetan
+///  * `br` - Breton
 ///  * `bs` - Bosnian
+///  * `bts` - Batak Simalungun
+///  * `btx` - Batak Karo
+///  * `bua` - Buriat
 ///  * `ca` - Catalan Valencian
+///  * `ceb` - Cebuano
+///  * `cgg` - Chiga
+///  * `chm` - Mari
+///  * `ckb` - Central Kurdish
+///  * `cnh` - Hakha Chin Haka Chin
+///  * `co` - Corsican
+///  * `crh` - Crimean Tatar Crimean Turkish
+///  * `crs` - Seselwa Creole French
 ///  * `cs` - Czech
+///  * `cv` - Chuvash
 ///  * `cy` - Welsh
 ///  * `da` - Danish
 ///  * `de` - German (plus one country variation)
+///  * `din` - Dinka
+///  * `doi` - Dogri
+///  * `dov` - Dombe
+///  * `dv` - Dhivehi Divehi Maldivian
+///  * `dz` - Dzongkha
+///  * `ee` - Ewe
 ///  * `el` - Modern Greek
 ///  * `en` - English (plus 8 country variations)
+///  * `eo` - Esperanto
 ///  * `es` - Spanish Castilian (plus 20 country variations)
 ///  * `et` - Estonian
 ///  * `eu` - Basque
 ///  * `fa` - Persian
+///  * `ff` - Fulah
 ///  * `fi` - Finnish
 ///  * `fil` - Filipino Pilipino
+///  * `fj` - Fijian
 ///  * `fr` - French (plus one country variation)
+///  * `fy` - Western Frisian
 ///  * `ga` - Irish
+///  * `gaa` - Ga
+///  * `gd` - Scottish Gaelic Gaelic
 ///  * `gl` - Galician
+///  * `gn` - Guarani
+///  * `gom` - Goan Konkani
 ///  * `gsw` - Swiss German Alemannic Alsatian
 ///  * `gu` - Gujarati
+///  * `ha` - Hausa
+///  * `haw` - Hawaiian
 ///  * `he` - Hebrew
 ///  * `hi` - Hindi
+///  * `hil` - Hiligaynon
+///  * `hmn` - Hmong Mong
 ///  * `hr` - Croatian
+///  * `hrx` - Hunsrik
+///  * `ht` - Haitian Haitian Creole
 ///  * `hu` - Hungarian
 ///  * `hy` - Armenian
 ///  * `id` - Indonesian
+///  * `ig` - Igbo
+///  * `ilo` - Iloko
 ///  * `is` - Icelandic
 ///  * `it` - Italian
 ///  * `ja` - Japanese
+///  * `jv` - Javanese
+///  * `jw` - Javanese
 ///  * `ka` - Georgian
 ///  * `kk` - Kazakh
 ///  * `km` - Khmer Central Khmer
 ///  * `kn` - Kannada
 ///  * `ko` - Korean
+///  * `kri` - Krio
+///  * `ktu` - Kituba
+///  * `ku` - Kurdish
 ///  * `ky` - Kirghiz Kyrgyz
+///  * `la` - Latin
+///  * `lb` - Luxembourgish Letzeburgesch
+///  * `lg` - Ganda Luganda
+///  * `li` - Limburgan Limburger Limburgish
+///  * `lij` - Ligurian
+///  * `lmo` - Lombard
+///  * `ln` - Lingala
 ///  * `lo` - Lao
 ///  * `lt` - Lithuanian
+///  * `ltg` - Latgalian
+///  * `luo` - Luo
+///  * `lus` - Lushai
 ///  * `lv` - Latvian
+///  * `mai` - Maithili
+///  * `mak` - Makasar
+///  * `mg` - Malagasy
+///  * `mi` - Maori
+///  * `min` - Minangkabau
 ///  * `mk` - Macedonian
 ///  * `ml` - Malayalam
 ///  * `mn` - Mongolian
+///  * `mni` - Manipuri (plus 1 script)
 ///  * `mr` - Marathi
-///  * `ms` - Malay
+///  * `ms` - Malay (plus 1 script)
+///  * `mt` - Maltese
 ///  * `my` - Burmese
 ///  * `nb` - Norwegian Bokmål
 ///  * `ne` - Nepali
+///  * `new` - Newari Nepal Bhasa
 ///  * `nl` - Dutch Flemish
 ///  * `no` - Norwegian
+///  * `nr` - South Ndebele
+///  * `nso` - Pedi Northern Sotho Sepedi
+///  * `nus` - Nuer
+///  * `ny` - Nyanja Chewa Chichewa
+///  * `oc` - Occitan
+///  * `om` - Oromo
 ///  * `or` - Oriya
-///  * `pa` - Panjabi Punjabi
+///  * `pa` - Panjabi Punjabi (plus 1 script)
+///  * `pag` - Pangasinan
+///  * `pam` - Pampanga Kapampangan
+///  * `pap` - Papiamento
 ///  * `pl` - Polish
+///  * `ps` - Pushto Pashto
 ///  * `pt` - Portuguese (plus one country variation)
+///  * `qu` - Quechua
+///  * `rn` - Rundi
 ///  * `ro` - Romanian Moldavian Moldovan
+///  * `rom` - Romany
 ///  * `ru` - Russian
+///  * `rw` - Kinyarwanda
+///  * `sa` - Sanskrit
+///  * `scn` - Sicilian
+///  * `sd` - Sindhi
+///  * `sg` - Sango
+///  * `shn` - Shan
 ///  * `si` - Sinhala Sinhalese
 ///  * `sk` - Slovak
 ///  * `sl` - Slovenian
+///  * `sm` - Samoan
+///  * `sn` - Shona
+///  * `so` - Somali
 ///  * `sq` - Albanian
 ///  * `sr` - Serbian (plus 2 scripts)
+///  * `ss` - Swati
+///  * `st` - Southern Sotho
+///  * `su` - Sundanese
 ///  * `sv` - Swedish
 ///  * `sw` - Swahili
+///  * `szl` - Silesian
 ///  * `ta` - Tamil
 ///  * `te` - Telugu
+///  * `tet` - Tetum
+///  * `tg` - Tajik
 ///  * `th` - Thai
+///  * `ti` - Tigrinya
+///  * `tk` - Turkmen
 ///  * `tl` - Tagalog
+///  * `tn` - Tswana
 ///  * `tr` - Turkish
+///  * `ts` - Tsonga
+///  * `tt` - Tatar
 ///  * `ug` - Uighur Uyghur
 ///  * `uk` - Ukrainian
 ///  * `ur` - Urdu
 ///  * `uz` - Uzbek
 ///  * `vi` - Vietnamese
+///  * `xh` - Xhosa
+///  * `yi` - Yiddish
+///  * `yo` - Yoruba
+///  * `yua` - Yucateco Yucatec Maya
+///  * `yue` - Yue Chinese Cantonese
 ///  * `zh` - Chinese (plus 2 country variations and 2 scripts)
 ///  * `zu` - Zulu
 /// {@endtemplate}
@@ -17216,30 +38777,86 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
   intl.NumberFormat decimalFormat,
 ) {
   switch (locale.languageCode) {
+    case 'ab':
+      return CupertinoLocalizationAb(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ace':
+      return CupertinoLocalizationAce(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ach':
+      return CupertinoLocalizationAch(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'af':
       return CupertinoLocalizationAf(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ak':
+      return CupertinoLocalizationAk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'alz':
+      return CupertinoLocalizationAlz(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'am':
       return CupertinoLocalizationAm(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ar':
       return CupertinoLocalizationAr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'as':
       return CupertinoLocalizationAs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'awa':
+      return CupertinoLocalizationAwa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ay':
+      return CupertinoLocalizationAy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'az':
       return CupertinoLocalizationAz(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ba':
+      return CupertinoLocalizationBa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ban':
+      return CupertinoLocalizationBan(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bbc':
+      return CupertinoLocalizationBbc(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'be':
       return CupertinoLocalizationBe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bem':
+      return CupertinoLocalizationBem(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bew':
+      return CupertinoLocalizationBew(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'bg':
       return CupertinoLocalizationBg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bho':
+      return CupertinoLocalizationBho(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bik':
+      return CupertinoLocalizationBik(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bm':
+      return CupertinoLocalizationBm(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'bn':
       return CupertinoLocalizationBn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'bo':
       return CupertinoLocalizationBo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'br':
+      return CupertinoLocalizationBr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'bs':
       return CupertinoLocalizationBs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bts':
+      return CupertinoLocalizationBts(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'btx':
+      return CupertinoLocalizationBtx(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'bua':
+      return CupertinoLocalizationBua(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ca':
       return CupertinoLocalizationCa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ceb':
+      return CupertinoLocalizationCeb(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'cgg':
+      return CupertinoLocalizationCgg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'chm':
+      return CupertinoLocalizationChm(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ckb':
+      return CupertinoLocalizationCkb(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'cnh':
+      return CupertinoLocalizationCnh(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'co':
+      return CupertinoLocalizationCo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'crh':
+      return CupertinoLocalizationCrh(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'crs':
+      return CupertinoLocalizationCrs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'cs':
       return CupertinoLocalizationCs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'cv':
+      return CupertinoLocalizationCv(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'cy':
       return CupertinoLocalizationCy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'da':
@@ -17251,6 +38868,18 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       }
       return CupertinoLocalizationDe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }
+    case 'din':
+      return CupertinoLocalizationDin(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'doi':
+      return CupertinoLocalizationDoi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'dov':
+      return CupertinoLocalizationDov(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'dv':
+      return CupertinoLocalizationDv(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'dz':
+      return CupertinoLocalizationDz(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ee':
+      return CupertinoLocalizationEe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'el':
       return CupertinoLocalizationEl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'en': {
@@ -17274,6 +38903,8 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       }
       return CupertinoLocalizationEn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }
+    case 'eo':
+      return CupertinoLocalizationEo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'es': {
       switch (locale.countryCode) {
         case '419':
@@ -17325,10 +38956,14 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       return CupertinoLocalizationEu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'fa':
       return CupertinoLocalizationFa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ff':
+      return CupertinoLocalizationFf(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'fi':
       return CupertinoLocalizationFi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'fil':
       return CupertinoLocalizationFil(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'fj':
+      return CupertinoLocalizationFj(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'fr': {
       switch (locale.countryCode) {
         case 'CA':
@@ -17336,32 +38971,62 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       }
       return CupertinoLocalizationFr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }
+    case 'fy':
+      return CupertinoLocalizationFy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ga':
       return CupertinoLocalizationGa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'gaa':
+      return CupertinoLocalizationGaa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'gd':
+      return CupertinoLocalizationGd(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'gl':
       return CupertinoLocalizationGl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'gn':
+      return CupertinoLocalizationGn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'gom':
+      return CupertinoLocalizationGom(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'gsw':
       return CupertinoLocalizationGsw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'gu':
       return CupertinoLocalizationGu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ha':
+      return CupertinoLocalizationHa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'haw':
+      return CupertinoLocalizationHaw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'he':
       return CupertinoLocalizationHe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'hi':
       return CupertinoLocalizationHi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'hil':
+      return CupertinoLocalizationHil(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'hmn':
+      return CupertinoLocalizationHmn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'hr':
       return CupertinoLocalizationHr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'hrx':
+      return CupertinoLocalizationHrx(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ht':
+      return CupertinoLocalizationHt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'hu':
       return CupertinoLocalizationHu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'hy':
       return CupertinoLocalizationHy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'id':
       return CupertinoLocalizationId(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ig':
+      return CupertinoLocalizationIg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ilo':
+      return CupertinoLocalizationIlo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'is':
       return CupertinoLocalizationIs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'it':
       return CupertinoLocalizationIt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ja':
       return CupertinoLocalizationJa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'jv':
+      return CupertinoLocalizationJv(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'jw':
+      return CupertinoLocalizationJw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ka':
       return CupertinoLocalizationKa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'kk':
@@ -17372,40 +39037,114 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       return CupertinoLocalizationKn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ko':
       return CupertinoLocalizationKo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'kri':
+      return CupertinoLocalizationKri(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ktu':
+      return CupertinoLocalizationKtu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ku':
+      return CupertinoLocalizationKu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ky':
       return CupertinoLocalizationKy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'la':
+      return CupertinoLocalizationLa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'lb':
+      return CupertinoLocalizationLb(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'lg':
+      return CupertinoLocalizationLg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'li':
+      return CupertinoLocalizationLi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'lij':
+      return CupertinoLocalizationLij(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'lmo':
+      return CupertinoLocalizationLmo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ln':
+      return CupertinoLocalizationLn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'lo':
       return CupertinoLocalizationLo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'lt':
       return CupertinoLocalizationLt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ltg':
+      return CupertinoLocalizationLtg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'luo':
+      return CupertinoLocalizationLuo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'lus':
+      return CupertinoLocalizationLus(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'lv':
       return CupertinoLocalizationLv(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'mai':
+      return CupertinoLocalizationMai(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'mak':
+      return CupertinoLocalizationMak(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'mg':
+      return CupertinoLocalizationMg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'mi':
+      return CupertinoLocalizationMi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'min':
+      return CupertinoLocalizationMin(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'mk':
       return CupertinoLocalizationMk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ml':
       return CupertinoLocalizationMl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'mn':
       return CupertinoLocalizationMn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'mni':
+      return CupertinoLocalizationMniMtei(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'mr':
       return CupertinoLocalizationMr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
-    case 'ms':
+    case 'ms': {
+      switch (locale.scriptCode) {
+        case 'arab': {
+          return CupertinoLocalizationMsArab(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+        }
+      }
       return CupertinoLocalizationMs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    }
+    case 'mt':
+      return CupertinoLocalizationMt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'my':
       return CupertinoLocalizationMy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'nb':
       return CupertinoLocalizationNb(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ne':
       return CupertinoLocalizationNe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'new':
+      return CupertinoLocalizationNew(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'nl':
       return CupertinoLocalizationNl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'no':
       return CupertinoLocalizationNo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'nr':
+      return CupertinoLocalizationNr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'nso':
+      return CupertinoLocalizationNso(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'nus':
+      return CupertinoLocalizationNus(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ny':
+      return CupertinoLocalizationNy(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'oc':
+      return CupertinoLocalizationOc(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'om':
+      return CupertinoLocalizationOm(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'or':
       return CupertinoLocalizationOr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
-    case 'pa':
+    case 'pa': {
+      switch (locale.scriptCode) {
+        case 'arab': {
+          return CupertinoLocalizationPaArab(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+        }
+      }
       return CupertinoLocalizationPa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    }
+    case 'pag':
+      return CupertinoLocalizationPag(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'pam':
+      return CupertinoLocalizationPam(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'pap':
+      return CupertinoLocalizationPap(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'pl':
       return CupertinoLocalizationPl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ps':
+      return CupertinoLocalizationPs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'pt': {
       switch (locale.countryCode) {
         case 'PT':
@@ -17413,16 +39152,40 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       }
       return CupertinoLocalizationPt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }
+    case 'qu':
+      return CupertinoLocalizationQu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'rn':
+      return CupertinoLocalizationRn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ro':
       return CupertinoLocalizationRo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'rom':
+      return CupertinoLocalizationRom(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ru':
       return CupertinoLocalizationRu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'rw':
+      return CupertinoLocalizationRw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'sa':
+      return CupertinoLocalizationSa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'scn':
+      return CupertinoLocalizationScn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'sd':
+      return CupertinoLocalizationSd(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'sg':
+      return CupertinoLocalizationSg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'shn':
+      return CupertinoLocalizationShn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'si':
       return CupertinoLocalizationSi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sk':
       return CupertinoLocalizationSk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sl':
       return CupertinoLocalizationSl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'sm':
+      return CupertinoLocalizationSm(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'sn':
+      return CupertinoLocalizationSn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'so':
+      return CupertinoLocalizationSo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sq':
       return CupertinoLocalizationSq(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sr': {
@@ -17436,20 +39199,42 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       }
       return CupertinoLocalizationSr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }
+    case 'ss':
+      return CupertinoLocalizationSs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'st':
+      return CupertinoLocalizationSt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'su':
+      return CupertinoLocalizationSu(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sv':
       return CupertinoLocalizationSv(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'sw':
       return CupertinoLocalizationSw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'szl':
+      return CupertinoLocalizationSzl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ta':
       return CupertinoLocalizationTa(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'te':
       return CupertinoLocalizationTe(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'tet':
+      return CupertinoLocalizationTet(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'tg':
+      return CupertinoLocalizationTg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'th':
       return CupertinoLocalizationTh(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ti':
+      return CupertinoLocalizationTi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'tk':
+      return CupertinoLocalizationTk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'tl':
       return CupertinoLocalizationTl(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'tn':
+      return CupertinoLocalizationTn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'tr':
       return CupertinoLocalizationTr(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'ts':
+      return CupertinoLocalizationTs(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'tt':
+      return CupertinoLocalizationTt(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'ug':
       return CupertinoLocalizationUg(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'uk':
@@ -17460,6 +39245,16 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
       return CupertinoLocalizationUz(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'vi':
       return CupertinoLocalizationVi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'xh':
+      return CupertinoLocalizationXh(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'yi':
+      return CupertinoLocalizationYi(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'yo':
+      return CupertinoLocalizationYo(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'yua':
+      return CupertinoLocalizationYua(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+    case 'yue':
+      return CupertinoLocalizationYue(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     case 'zh': {
       switch (locale.scriptCode) {
         case 'Hans': {
@@ -17471,6 +39266,8 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
               return CupertinoLocalizationZhHantHk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
             case 'TW':
               return CupertinoLocalizationZhHantTw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+            case 'cn':
+              return CupertinoLocalizationZhCn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
           }
           return CupertinoLocalizationZhHant(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
         }
@@ -17480,6 +39277,8 @@ GlobalCupertinoLocalizations? getCupertinoTranslation(
           return CupertinoLocalizationZhHantHk(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
         case 'TW':
           return CupertinoLocalizationZhHantTw(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
+        case 'cn':
+          return CupertinoLocalizationZhCn(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
       }
       return CupertinoLocalizationZh(fullYearFormat: fullYearFormat, dayFormat: dayFormat, weekdayFormat: weekdayFormat, mediumDateFormat: mediumDateFormat, singleDigitHourFormat: singleDigitHourFormat, singleDigitMinuteFormat: singleDigitMinuteFormat, doubleDigitMinuteFormat: doubleDigitMinuteFormat, singleDigitSecondFormat: singleDigitSecondFormat, decimalFormat: decimalFormat);
     }

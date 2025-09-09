@@ -1,150 +1,642 @@
 {
   "scriptCategory": "dense",
+  "@scriptCategory": {
+    "description": "The name of the language's script category (see https://material.io/design/typography/language-support.html#language-categories-reference).",
+    "x-flutter-type": "scriptCategory"
+  },
   "timeOfDayFormat": "H:mm",
-  "selectedRowCountTitleOne": "1 件のアイテムを選択中",
+  "@timeOfDayFormat": {
+    "description": "The ICU 'Short Time' pattern, such as 'HH:mm', 'h:mm a', 'H:mm'. See: http://demo.icu-project.org/icu-bin/locexp?d_=en&_=en_US",
+    "x-flutter-type": "icuShortTimePattern"
+  },
   "openAppDrawerTooltip": "ナビゲーション メニューを開く",
+  "@openAppDrawerTooltip": {
+    "description": "The tooltip for the leading app bar menu (aka 'hamburger') button."
+  },
   "backButtonTooltip": "戻る",
-  "closeButtonTooltip": "閉じる",
-  "deleteButtonTooltip": "削除",
-  "nextMonthTooltip": "来月",
-  "previousMonthTooltip": "前月",
-  "nextPageTooltip": "次のページ",
-  "previousPageTooltip": "前のページ",
-  "firstPageTooltip": "最初のページ",
-  "lastPageTooltip": "最後のページ",
-  "showMenuTooltip": "メニューを表示",
-  "aboutListTileTitle": "$applicationName について",
-  "licensesPageTitle": "ライセンス",
-  "pageRowsInfoTitle": "$firstRow - $lastRow 行（合計 $rowCount 行）",
-  "pageRowsInfoTitleApproximate": "$firstRow – $lastRow 行（合計約 $rowCount 行）",
-  "rowsPerPageTitle": "ページあたりの行数:",
-  "tabLabel": "タブ: $tabIndex/$tabCount",
-  "selectedRowCountTitleOther": "$selectedRowCount 件のアイテムを選択中",
-  "cancelButtonLabel": "キャンセル",
-  "closeButtonLabel": "閉じる",
-  "continueButtonLabel": "続行",
-  "copyButtonLabel": "コピー",
-  "cutButtonLabel": "切り取り",
-  "scanTextButtonLabel": "テキストをスキャン",
-  "okButtonLabel": "OK",
-  "pasteButtonLabel": "貼り付け",
-  "selectAllButtonLabel": "すべてを選択",
-  "viewLicensesButtonLabel": "ライセンスを表示",
-  "anteMeridiemAbbreviation": "AM",
-  "postMeridiemAbbreviation": "PM",
-  "timePickerHourModeAnnouncement": "時間を選択",
-  "timePickerMinuteModeAnnouncement": "分を選択",
-  "signedInLabel": "ログイン中",
-  "hideAccountsLabel": "アカウントを非表示",
-  "showAccountsLabel": "アカウントを表示",
-  "modalBarrierDismissLabel": "閉じる",
-  "drawerLabel": "ナビゲーション メニュー",
-  "popupMenuLabel": "ポップアップ メニュー",
-  "dialogLabel": "ダイアログ",
-  "alertDialogLabel": "通知",
-  "searchFieldLabel": "検索",
-  "reorderItemToStart": "先頭に移動",
-  "reorderItemToEnd": "最後に移動",
-  "reorderItemUp": "上に移動",
-  "reorderItemDown": "下に移動",
-  "reorderItemLeft": "左に移動",
-  "reorderItemRight": "右に移動",
-  "expandedIconTapHint": "折りたたむ",
-  "collapsedIconTapHint": "展開",
-  "remainingTextFieldCharacterCountOne": "残り 1 文字（半角相当）",
-  "remainingTextFieldCharacterCountOther": "残り $remainingCount 文字（半角相当）",
-  "refreshIndicatorSemanticLabel": "更新",
-  "moreButtonTooltip": "その他",
-  "dateSeparator": "/",
-  "dateHelpText": "yyyy/mm/dd",
-  "selectYearSemanticsLabel": "年を選択",
-  "unspecifiedDate": "日付",
-  "unspecifiedDateRange": "期間",
-  "dateInputLabel": "日付を入力",
-  "dateRangeStartLabel": "開始日",
-  "dateRangeEndLabel": "終了日",
-  "dateRangeStartDateSemanticLabel": "開始日 $fullDate",
-  "dateRangeEndDateSemanticLabel": "終了日 $fullDate",
-  "invalidDateFormatLabel": "形式が無効です。",
-  "invalidDateRangeLabel": "範囲が無効です。",
-  "dateOutOfRangeLabel": "範囲外です。",
-  "saveButtonLabel": "保存",
-  "datePickerHelpText": "日付の選択",
-  "dateRangePickerHelpText": "期間の選択",
-  "calendarModeButtonLabel": "カレンダーに切り替え",
-  "inputDateModeButtonLabel": "入力に切り替え",
-  "timePickerDialHelpText": "時間の選択",
-  "timePickerInputHelpText": "時間の入力",
-  "timePickerHourLabel": "時",
-  "timePickerMinuteLabel": "分",
-  "invalidTimeLabel": "有効な時刻を入力してください",
-  "dialModeButtonLabel": "ダイヤル選択ツール モードに切り替えます",
-  "inputTimeModeButtonLabel": "テキスト入力モードに切り替えます",
-  "licensesPackageDetailTextZero": "No licenses",
-  "licensesPackageDetailTextOne": "ライセンス: 1 件",
-  "licensesPackageDetailTextOther": "ライセンス: $licenseCount 件",
-  "keyboardKeyAlt": "Alt",
-  "keyboardKeyAltGraph": "AltGr",
-  "keyboardKeyBackspace": "Backspace",
-  "keyboardKeyCapsLock": "CapsLock",
-  "keyboardKeyChannelDown": "次のチャンネル",
-  "keyboardKeyChannelUp": "前のチャンネル",
-  "keyboardKeyControl": "Ctrl",
-  "keyboardKeyDelete": "Del",
-  "keyboardKeyEject": "Eject",
-  "keyboardKeyEnd": "End",
-  "keyboardKeyEscape": "Esc",
-  "keyboardKeyFn": "Fn",
-  "keyboardKeyHome": "Home",
-  "keyboardKeyInsert": "Insert",
-  "keyboardKeyMeta": "Meta",
-  "keyboardKeyNumLock": "NumLock",
-  "keyboardKeyNumpad1": "テンキー 1",
-  "keyboardKeyNumpad2": "テンキー 2",
-  "keyboardKeyNumpad3": "テンキー 3",
-  "keyboardKeyNumpad4": "テンキー 4",
-  "keyboardKeyNumpad5": "テンキー 5",
-  "keyboardKeyNumpad6": "テンキー 6",
-  "keyboardKeyNumpad7": "テンキー 7",
-  "keyboardKeyNumpad8": "テンキー 8",
-  "keyboardKeyNumpad9": "テンキー 9",
-  "keyboardKeyNumpad0": "テンキー 0",
-  "keyboardKeyNumpadAdd": "テンキー +",
-  "keyboardKeyNumpadComma": "テンキー ,",
-  "keyboardKeyNumpadDecimal": "テンキー .",
-  "keyboardKeyNumpadDivide": "テンキー /",
-  "keyboardKeyNumpadEnter": "テンキー Enter",
-  "keyboardKeyNumpadEqual": "テンキー =",
-  "keyboardKeyNumpadMultiply": "テンキー *",
-  "keyboardKeyNumpadParenLeft": "テンキー (",
-  "keyboardKeyNumpadParenRight": "テンキー )",
-  "keyboardKeyNumpadSubtract": "テンキー -",
-  "keyboardKeyPageDown": "PageDown",
-  "keyboardKeyPageUp": "PageUp",
-  "keyboardKeyPower": "Power",
-  "keyboardKeyPowerOff": "Power Off",
-  "keyboardKeyPrintScreen": "Printscreen",
-  "keyboardKeyScrollLock": "ScrollLock",
-  "keyboardKeySelect": "Select",
-  "keyboardKeySpace": "Space",
-  "keyboardKeyMetaMacOs": "Command",
-  "keyboardKeyMetaWindows": "Win",
-  "menuBarMenuLabel": "メニューバーのメニュー",
-  "currentDateLabel": "今日",
-  "scrimLabel": "スクリム",
-  "bottomSheetLabel": "ボトムシート",
-  "scrimOnTapHint": "$modalRouteContentName を閉じる",
-  "keyboardKeyShift": "Shift",
-  "expansionTileExpandedHint": "ダブルタップすると閉じます",
-  "expansionTileCollapsedHint": "開くにはダブルタップします",
-  "expansionTileExpandedTapHint": "閉じる",
-  "expansionTileCollapsedTapHint": "開いて詳細を表示",
-  "expandedHint": "閉じました",
-  "collapsedHint": "開きました",
-  "menuDismissLabel": "メニューを閉じる",
-  "lookUpButtonLabel": "調べる",
-  "searchWebButtonLabel": "ウェブを検索",
-  "shareButtonLabel": "共有",
+  "@backButtonTooltip": {
+    "description": "The tooltip for the back button, which closes the current page and returns to the previous one."
+  },
   "clearButtonTooltip": "テキストを消去",
-  "selectedDateLabel": "選択済み"
+  "@clearButtonTooltip": {
+    "description": "The tooltip for the button that clears the text input on the search view."
+  },
+  "closeButtonTooltip": "閉じる",
+  "@closeButtonTooltip": {
+    "description": "The tooltip for the close button, which closes the current page and returns to the previous one."
+  },
+  "deleteButtonTooltip": "削除",
+  "@deleteButtonTooltip": {
+    "description": "The tooltip for the delete button of chips."
+  },
+  "moreButtonTooltip": "その他",
+  "@moreButtonTooltip": {
+    "description": "The tooltip for the more button in the text selection menu, which shows the overflowing menu items."
+  },
+  "nextMonthTooltip": "来月",
+  "@nextMonthTooltip": {
+    "description": "The tooltip for the month picker's 'next month' button."
+  },
+  "previousMonthTooltip": "前月",
+  "@previousMonthTooltip": {
+    "description": "The tooltip for the month picker's 'previous month' button."
+  },
+  "nextPageTooltip": "次のページ",
+  "@nextPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the next page of a paginated data table."
+  },
+  "previousPageTooltip": "前のページ",
+  "@previousPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the previous page of a paginated data table."
+  },
+  "firstPageTooltip": "最初のページ",
+  "@firstPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the first page of a paginated data table."
+  },
+  "lastPageTooltip": "最後のページ",
+  "@lastPageTooltip": {
+    "description": "The tooltip for the button that sends the user to the last page of a paginated data table."
+  },
+  "showMenuTooltip": "メニューを表示",
+  "@showMenuTooltip": {
+    "description": "The tooltip for the button that shows a popup menu."
+  },
+  "scrimLabel": "スクリム",
+  "@scrimLabel": {
+    "description": "The label for the scrim rendered underneath the content of a bottom sheet (used as the 'modalRouteContentName' of the 'scrimOnTapHint' message)."
+  },
+  "bottomSheetLabel": "ボトムシート",
+  "@bottomSheetLabel": {
+    "description": "The label for a BottomSheet."
+  },
+  "scrimOnTapHint": "$modalRouteContentName を閉じる",
+  "@scrimOnTapHint": {
+    "description": "The onTapHint for the scrim rendered underneath the content of a modal route (especially a bottom sheet) which users can tap to dismiss the content.",
+    "parameters": "modalRouteContentName"
+  },
+  "aboutListTileTitle": "$applicationName について",
+  "@aboutListTileTitle": {
+    "description": "The default title for the drawer item that shows an about page for the application. The value of $applicationName is the name of the application, like GMail or Chrome.",
+    "parameters": "applicationName"
+  },
+  "licensesPageTitle": "ライセンス",
+  "@licensesPageTitle": {
+    "description": "The title for the Flutter licenses page."
+  },
+  "licensesPackageDetailTextZero": "ライセンスなし",
+  "@licensesPackageDetailTextZero": {
+    "optional": true
+  },
+  "licensesPackageDetailTextOne": "ライセンス: 1 件",
+  "@licensesPackageDetailTextOne": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextTwo": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextFew": {
+    "optional": true
+  },
+  "@licensesPackageDetailTextMany": {
+    "optional": true
+  },
+  "licensesPackageDetailTextOther": "ライセンス: $licenseCount 件",
+  "@licensesPackageDetailText": {
+    "description": "The subtitle and detail text for a package displayed on the Flutter licenses page. The value of $licenseCount is an integer which indicates the number of licenses the package has.",
+    "plural": "licenseCount"
+  },
+  "pageRowsInfoTitle": "$firstRow - $lastRow 行（合計 $rowCount 行）",
+  "@pageRowsInfoTitle": {
+    "description": "The text shown in the footer of a paginated data table when the exact overall row count is known. This message describes an integer range where $firstRow is the index of the start of the range, $lastRow is the index of the end of the range, and $rowCount is the limit of the range. All values are greater than or equal to zero.",
+    "parameters": "firstRow, lastRow, rowCount"
+  },
+  "pageRowsInfoTitleApproximate": "$firstRow – $lastRow 行（合計約 $rowCount 行）",
+  "@pageRowsInfoTitleApproximate": {
+    "description": "The text shown in the footer of a paginated data table when the exact overall row count is unknown. This message describes an integer range where $firstRow is the index of the start of the range, $lastRow is the index of the end of the range, and $rowCount is the limit of the range. All values are greater than or equal to zero.",
+    "parameters": "firstRow, lastRow, rowCount"
+  },
+  "rowsPerPageTitle": "ページあたりの行数:",
+  "@rowsPerPageTitle": {
+    "description": "The caption for the drop-down button on a paginated data table's footer that allows the user to control the number of rows of data per page of the table."
+  },
+  "tabLabel": "タブ: $tabIndex/$tabCount",
+  "@tabLabel": {
+    "description": "The accessibility label used on a tab. This message describes the index of the selected tab and how many tabs there are, e.g. 'Tab 1 of 2'. All values are greater than or equal to one.",
+    "parameters": "tabIndex, tabCount"
+  },
+  "selectedRowCountTitleZero": "選択された項目はありません",
+  "@selectedRowCountTitleZero": {
+    "optional": true
+  },
+  "selectedRowCountTitleOne": "1 件のアイテムを選択中",
+  "@selectedRowCountTitleOne": {
+    "optional": true
+  },
+  "@selectedRowCountTitleTwo": {
+    "optional": true
+  },
+  "@selectedRowCountTitleFew": {
+    "optional": true
+  },
+  "@selectedRowCountTitleMany": {
+    "optional": true
+  },
+  "selectedRowCountTitleOther": "$selectedRowCount 件のアイテムを選択中",
+  "@selectedRowCountTitle": {
+    "description": "The title for the header of a paginated data table when the user is selecting rows. The value of $selectedRowCount is an integer which indicates the number of data table row elements that have been selected.",
+    "plural": "selectedRowCount"
+  },
+  "cancelButtonLabel": "キャンセル",
+  "@cancelButtonLabel": {
+    "description": "The label for cancel buttons and menu items."
+  },
+  "closeButtonLabel": "閉じる",
+  "@closeButtonLabel": {
+    "description": "The label for close buttons and menu items."
+  },
+  "continueButtonLabel": "続行",
+  "@continueButtonLabel": {
+    "description": "The label for continue buttons and menu items."
+  },
+  "copyButtonLabel": "コピー",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
+  "cutButtonLabel": "切り取り",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
+  "scanTextButtonLabel": "テキストをスキャン",
+  "@scanTextButtonLabel": {
+    "description": "The label for scan text buttons and menu items for starting the insertion of text via OCR."
+  },
+  "lookUpButtonLabel": "調べる",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
+  "searchWebButtonLabel": "ウェブを検索",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
+  "shareButtonLabel": "共有",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
+  "okButtonLabel": "わかりました",
+  "@okButtonLabel": {
+    "description": "The label for OK buttons and menu items."
+  },
+  "pasteButtonLabel": "貼り付け",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
+  "selectAllButtonLabel": "すべてを選択",
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "viewLicensesButtonLabel": "ライセンスを表示",
+  "@viewLicensesButtonLabel": {
+    "description": "The label for the button in the about box that leads the user to a list of all licenses that apply to the application."
+  },
+  "anteMeridiemAbbreviation": "午前",
+  "@anteMeridiemAbbreviation": {
+    "description": "The abbreviation for ante meridiem (before noon) shown in the time picker. Translations for this abbreviation will only be provided for locales that support it."
+  },
+  "postMeridiemAbbreviation": "首相",
+  "@postMeridiemAbbreviation": {
+    "description": "The abbreviation for post meridiem (after noon) shown in the time picker. Translations for this abbreviation will only be provided for locales that support it."
+  },
+  "timePickerHourModeAnnouncement": "時間を選択",
+  "@timePickerHourModeAnnouncement": {
+    "description": "The audio announcement made when the time picker dialog is set to hour mode."
+  },
+  "timePickerMinuteModeAnnouncement": "分を選択",
+  "@timePickerMinuteModeAnnouncement": {
+    "description": "The audio announcement made when the time picker dialog is set to minute mode."
+  },
+  "modalBarrierDismissLabel": "閉じる",
+  "@modalBarrierDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for a modal barrier to indicate that a tap dismisses the barrier. A modal barrier can for example be found behind a alert or popup to block user interaction with elements behind it."
+  },
+  "menuDismissLabel": "メニューを閉じる",
+  "@menuDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for the area around a menu to indicate that a tap dismisses the menu."
+  },
+  "dateSeparator": "/",
+  "@dateSeparator": {
+    "description": "The character string used to separate the parts of a compact date format. For example 'mm/dd/yyyy' has a separator of '/'."
+  },
+  "dateHelpText": "yyyy/mm/dd",
+  "@dateHelpText": {
+    "description": "The help text used on an empty text input date field to indicate the date format being asked for."
+  },
+  "selectYearSemanticsLabel": "年を選択",
+  "@selectYearSemanticsLabel": {
+    "description": "The accessibility label used to announce when the user has entered the year selection mode in the date picker."
+  },
+  "unspecifiedDate": "日付",
+  "@unspecifiedDate": {
+    "description": "The label used to indicate a date that has not been entered or selected in the date picker."
+  },
+  "unspecifiedDateRange": "期間",
+  "@unspecifiedDateRange": {
+    "description": "The label used to indicate a date range that has not been entered or selected in the date range picker."
+  },
+  "dateInputLabel": "日付を入力",
+  "@dateInputLabel": {
+    "description": "The label used to describe the input text field used in the date picker."
+  },
+  "dateRangeStartLabel": "開始日",
+  "@dateRangeStartLabel": {
+    "description": "The label used to describe the starting date input text field used in the date range picker."
+  },
+  "dateRangeEndLabel": "終了日",
+  "@dateRangeEndLabel": {
+    "description": "The label used to describe the ending date input text field used in the date range picker."
+  },
+  "dateRangeStartDateSemanticLabel": "開始日 $fullDate",
+  "@dateRangeStartDateSemanticLabel": {
+    "description": "Accessibility announcement that is used when the user navigates to the selected start date in the date range picker.",
+    "parameters": "$fullDate"
+  },
+  "dateRangeEndDateSemanticLabel": "終了日 $fullDate",
+  "@dateRangeEndDateSemanticLabel": {
+    "description": "Accessibility announcement that is used when the user navigates to the selected end date in the date range picker.",
+    "parameters": "$fullDate"
+  },
+  "invalidDateFormatLabel": "形式が無効です。",
+  "@invalidDateFormatLabel": {
+    "description": "Error message displayed to the user when they have entered a text string in an input field of the date picker that is not in a valid date format."
+  },
+  "invalidDateRangeLabel": "範囲が無効です。",
+  "@invalidDateRangeLabel": {
+    "description": "Error message displayed to the user when they have entered an invalid date range in the input fields of the date range picker."
+  },
+  "dateOutOfRangeLabel": "範囲外です。",
+  "@dateOutOfRangeLabel": {
+    "description": "Error message displayed to the user when they have entered a date that is outside the valid range for the date picker."
+  },
+  "saveButtonLabel": "保存",
+  "@saveButtonLabel": {
+    "description": "Label for a 'Save' button used in full screen dialogs."
+  },
+  "datePickerHelpText": "日付の選択",
+  "@datePickerHelpText": {
+    "description": "Label used in the header of the date picker dialog"
+  },
+  "dateRangePickerHelpText": "期間の選択",
+  "@dateRangePickerHelpText": {
+    "description": "Label used in the header of the date range picker dialog."
+  },
+  "calendarModeButtonLabel": "カレンダーに切り替え",
+  "@calendarModeButtonLabel": {
+    "description": "Tooltip used for the calendar mode button of the date pickers."
+  },
+  "inputDateModeButtonLabel": "入力に切り替え",
+  "@inputDateModeButtonLabel": {
+    "description": "Tooltip used for the text input mode button of the date pickers."
+  },
+  "timePickerDialHelpText": "時間の選択",
+  "@timePickerDialHelpText": {
+    "description": "Label used in the header of the time picker dialog when using the clock dial to select a time."
+  },
+  "timePickerInputHelpText": "時間の入力",
+  "@timePickerInputHelpText": {
+    "description": "Label used in the header of the time picker dialog when using the text input to enter a time."
+  },
+  "timePickerHourLabel": "時",
+  "@timePickerHourLabel": {
+    "description": "Label indicating the text field for inputting an hour when entering a time."
+  },
+  "timePickerMinuteLabel": "分",
+  "@timePickerMinuteLabel": {
+    "description": "Label indicating the text field for inputting a minute when entering a time."
+  },
+  "invalidTimeLabel": "有効な時刻を入力してください",
+  "@invalidTimeLabel": {
+    "description": "Error message displayed to the user when they have entered an invalid time."
+  },
+  "dialModeButtonLabel": "ダイヤル選択ツール モードに切り替えます",
+  "@dialModeButtonLabel": {
+    "description": "Tooltip used for the clock dial mode button of the time picker."
+  },
+  "inputTimeModeButtonLabel": "テキスト入力モードに切り替えます",
+  "@inputTimeModeButtonLabel": {
+    "description": "Tooltip used for the text input mode button of the time picker."
+  },
+  "signedInLabel": "ログイン中",
+  "@signedInLabel": {
+    "description": "The accessibility label used to indicate which account is signed in, in a UserAccountsDrawerHeader, when the accessibility user navigates the UI. This phrase serves as an adjective with respect to the user. The phrase indicates that the user is currently signed in."
+  },
+  "hideAccountsLabel": "アカウントを非表示",
+  "@hideAccountsLabel": {
+    "description": "The accessibility label used for the button on a UserAccountsDrawerHeader that hides the list of accounts."
+  },
+  "showAccountsLabel": "アカウントを表示",
+  "@showAccountsLabel": {
+    "description": "The accessibility label used for the button on a UserAccountsDrawerHeader that shows the list of accounts."
+  },
+  "drawerLabel": "ナビゲーション メニュー",
+  "@drawerLabel": {
+    "description": "The audio announcement made when the Drawer is opened."
+  },
+  "menuBarMenuLabel": "メニューバーのメニュー",
+  "@menuBarMenuLabel": {
+    "description": "The audio announcement made when a MenuBarMenu is opened."
+  },
+  "popupMenuLabel": "ポップアップ メニュー",
+  "@popupMenuLabel": {
+    "description": "The audio announcement made when a PopupMenu is opened."
+  },
+  "dialogLabel": "ダイアログ",
+  "@dialogLabel": {
+    "description": "The audio announcement made when a Dialog is opened."
+  },
+  "alertDialogLabel": "通知",
+  "@alertDialogLabel": {
+    "description": "The audio announcement made when an AlertDialog is opened."
+  },
+  "searchFieldLabel": "検索",
+  "@searchFieldLabel": {
+    "description": "Label indicating that a text field is a search field. This will be used as a hint text in the text field."
+  },
+  "currentDateLabel": "今日",
+  "@currentDateLabel": {
+    "description": "Label indicating that the focused date is the current date."
+  },
+  "selectedDateLabel": "選択済み",
+  "@selectedDateLabel": {
+    "description": "The semantics label to describe the selected date in the calendar picker invoked using [showDatePicker]."
+  },
+  "reorderItemToStart": "先頭に移動",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
+  "reorderItemToEnd": "最後に移動",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
+  "reorderItemUp": "上に移動",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
+  "reorderItemDown": "下に移動",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
+  "reorderItemLeft": "左に移動",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
+  "reorderItemRight": "右に移動",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "expandedIconTapHint": "折りたたむ",
+  "@expandedIconTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpandIcon toggle button is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "collapsedIconTapHint": "展開",
+  "@collapsedIconTapHint": {
+    "description": "The verb which describes what happens when a collapsed ExpandIcon toggle button is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedHint": "ダブルタップすると閉じます",
+  "@expansionTileExpandedHint": {
+    "description": "The verb which describes the tap action on an expanded ExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the collapsedHint string which describes the action to be performed on an expanded ExpansionTile. In the case of US english, this would be 'Expanded\n double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedHint": "開くにはダブルタップします",
+  "@expansionTileCollapsedHint": {
+    "description": "The verb which describes the tap action on a collapsed ExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the expandedHint string which describes the action to be performed on a collapsed ExpansionTile. In the case of US english, this would be 'Collapsed\n double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedTapHint": "閉じる",
+  "@expansionTileExpandedTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedTapHint": "開いて詳細を表示",
+  "@expansionTileCollapsedTapHint": {
+    "description": "The verb which describes what happens when an expanded ExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand for more details.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expandedHint": "閉じました",
+  "@expandedHint": {
+    "description": "The verb which describes the ExpansionTile state when an expanded ExpansionTile is pressed."
+  },
+  "collapsedHint": "開きました",
+  "@collapsedHint": {
+    "description": "The verb which describes the ExpansionTile state when a collapsed ExpansionTile is pressed."
+  },
+  "remainingTextFieldCharacterCountZero": "残り文字数なし",
+  "@remainingTextFieldCharacterCountZero": {
+    "optional": true
+  },
+  "remainingTextFieldCharacterCountOne": "残り 1 文字（半角相当）",
+  "@remainingTextFieldCharacterCountOne": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountTwo": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountFew": {
+    "optional": true
+  },
+  "@remainingTextFieldCharacterCountMany": {
+    "optional": true
+  },
+  "remainingTextFieldCharacterCountOther": "残り $remainingCount 文字（半角相当）",
+  "@remainingTextFieldCharacterCount": {
+    "description": "The label for the TextField's character counter. remainingCharacters is a integer representing how many more characters the user can type into the text field before using up a given budget. All values are greater than or equal to zero.",
+    "plural": "remainingCount"
+  },
+  "refreshIndicatorSemanticLabel": "更新",
+  "@refreshIndicatorSemanticLabel": {
+    "description": "The verb which describes what happens when a RefreshIndicator is displayed on screen.  This is used by TalkBack on Android to announce that a refresh is happening."
+  },
+  "keyboardKeyAlt": "代替",
+  "@keyboardKeyAlt": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Alt' (alt) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyAltGraph": "AltGr",
+  "@keyboardKeyAltGraph": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'AltGr' (altGraph) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyBackspace": "バックスペース",
+  "@keyboardKeyBackspace": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Backspace' (backspace) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyCapsLock": "CapsLock",
+  "@keyboardKeyCapsLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Caps Lock' (capsLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyChannelDown": "次のチャンネル",
+  "@keyboardKeyChannelDown": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Channel Down' (channelDown) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyChannelUp": "前のチャンネル",
+  "@keyboardKeyChannelUp": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Channel Up' (channelUp) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyControl": "Ctrl",
+  "@keyboardKeyControl": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Ctrl' (control) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyDelete": "デル",
+  "@keyboardKeyDelete": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Del' (delete) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEject": "取り出し",
+  "@keyboardKeyEject": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Eject' (eject) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEnd": "終わり",
+  "@keyboardKeyEnd": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'End' (end) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyEscape": "ESC",
+  "@keyboardKeyEscape": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Esc' (escape) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyFn": "ファンクション",
+  "@keyboardKeyFn": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Fn' (fn) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyHome": "家",
+  "@keyboardKeyHome": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Home' (home) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyInsert": "入れる",
+  "@keyboardKeyInsert": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Insert' (insert) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyMeta": "メタ",
+  "@keyboardKeyMeta": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Meta' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on non-macOS and non-Windows hosts.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a Windows logo on non-macOS keyboards."
+  },
+  "keyboardKeyMetaMacOs": "指示",
+  "@keyboardKeyMetaMacOs": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Command' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on a macOS host.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a ⌘ symbol on macOS keyboards."
+  },
+  "keyboardKeyMetaWindows": "勝つ",
+  "@keyboardKeyMetaWindows": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Windows' (meta) to be displayed in an application menu next to the menu item that this keyboard key triggers on a Windows host.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This key is usually designated by a Windows logo on keyboards."
+  },
+  "keyboardKeyNumLock": "NumLock",
+  "@keyboardKeyNumLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num Lock' (numLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyNumpad1": "テンキー 1",
+  "@keyboardKeyNumpad1": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 1' (numpad1) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '1', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad2": "テンキー 2",
+  "@keyboardKeyNumpad2": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 2' (numpad2) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '2', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad3": "テンキー 3",
+  "@keyboardKeyNumpad3": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 3' (numpad3) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '3', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad4": "テンキー 4",
+  "@keyboardKeyNumpad4": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 4' (numpad4) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '4', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad5": "テンキー 5",
+  "@keyboardKeyNumpad5": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 5' (numpad5) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '5', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad6": "テンキー 6",
+  "@keyboardKeyNumpad6": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 6' (numpad6) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '6', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad7": "テンキー 7",
+  "@keyboardKeyNumpad7": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 7' (numpad7) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '7', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad8": "テンキー 8",
+  "@keyboardKeyNumpad8": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 8' (numpad8) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '8', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad9": "テンキー 9",
+  "@keyboardKeyNumpad9": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 9' (numpad9) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '9', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpad0": "テンキー 0",
+  "@keyboardKeyNumpad0": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num 0' (numpad0) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular number '0', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadAdd": "テンキー +",
+  "@keyboardKeyNumpadAdd": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num +' (numpadAdd) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '+', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadComma": "テンキー ,",
+  "@keyboardKeyNumpadComma": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num ,' (numpadComma) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular ',', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadDecimal": "テンキー .",
+  "@keyboardKeyNumpadDecimal": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num .' (numpadDecimal) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '.', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadDivide": "テンキー /",
+  "@keyboardKeyNumpadDivide": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num /' (numpadDivide) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '/', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadEnter": "テンキー Enter",
+  "@keyboardKeyNumpadEnter": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num Enter' (numpadEnter) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular Enter key, but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadEqual": "テンキー =",
+  "@keyboardKeyNumpadEqual": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num =' (numpadEqual) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '=', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadMultiply": "テンキー *",
+  "@keyboardKeyNumpadMultiply": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num *' (numpadMultiply) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '*', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadParenLeft": "テンキー (",
+  "@keyboardKeyNumpadParenLeft": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num (' (numpadParenLeft) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '(', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadParenRight": "テンキー )",
+  "@keyboardKeyNumpadParenRight": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num )' (numpadParenRight) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular ')', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyNumpadSubtract": "テンキー -",
+  "@keyboardKeyNumpadSubtract": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Num -' (numpadSubtract) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is a regular '-', but on the number pad, accessed with the NumLock on."
+  },
+  "keyboardKeyPageDown": "PageDown",
+  "@keyboardKeyPageDown": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'PgDown' (pageDown) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyPageUp": "PageUp",
+  "@keyboardKeyPageUp": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'PgUp' (pageUp) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyPower": "力",
+  "@keyboardKeyPower": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Power' (power) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. The key typically turns the computer off and on."
+  },
+  "keyboardKeyPowerOff": "電源オフ",
+  "@keyboardKeyPowerOff": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Power Off' (powerOff) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. The key typically turns off the computer."
+  },
+  "keyboardKeyPrintScreen": "Printscreen",
+  "@keyboardKeyPrintScreen": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Print Screen' (printScreen) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyScrollLock": "ScrollLock",
+  "@keyboardKeyScrollLock": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Scroll Lock' (scrollLock) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeySelect": "選択",
+  "@keyboardKeySelect": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Select' (select) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale."
+  },
+  "keyboardKeyShift": "シフト",
+  "@keyboardKeyShift": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Shift' (shift) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is the shift modifier key on the left or right sides of the keyboard."
+  },
+  "keyboardKeySpace": "空間",
+  "@keyboardKeySpace": {
+    "description": "Part of a keyboard shortcut label for the keyboard key 'Space' (space) to be displayed in an application menu next to the menu item that this keyboard key triggers.  Should be as short as possible, using standard computer keyboard symbols/terminology for the key in the locale. This is the space bar key."
+  },
+  "@@locale": "ja"
 }

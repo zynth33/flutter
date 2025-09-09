@@ -48,6 +48,11 @@ void _checkEncodedTranslations(Map<String, dynamic> encodedBundle, Map<String, d
   bool errorFound = false;
   const JsonDecoder decoder = JsonDecoder();
   for (final String key in bundle.keys) {
+    // The ARB file resource "attributes" for foo are called @foo. Don't need
+    // to check them.
+    if (key.startsWith('@')) {
+      continue;
+    }
     if (decoder.convert('"${encodedBundle[key]}"') != bundle[key]) {
       stderr.writeln(
         '  encodedTranslation for $key does not match original value "${bundle[key]}"',

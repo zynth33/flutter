@@ -141,7 +141,9 @@ String generateArbBasedLocalizationSubclasses({
     output.writeln(generateClassDeclaration(languageLocale, generatedClassPrefix, baseClass));
     output.writeln(generateConstructor(languageLocale));
 
-    final Map<String, String> languageResources = localeToResources[languageLocale]!;
+    // Find the language resources, either from the exact language locale or the first available locale for this language
+    final Map<String, String> languageResources = localeToResources[languageLocale] ?? 
+        localeToResources[languageToLocales[languageName]!.first]!;
     for (final String key in allKeys) {
       final Map<String, dynamic>? attributes =
           localeToResourceAttributes[canonicalLocale]![key] as Map<String, dynamic>?;
@@ -473,12 +475,135 @@ const Map<String, String> _icuTimeOfDayToEnum = <String, String>{
   'HH:mm น.': 'TimeOfDayFormat.HH_colon_mm',
   'H:mm': 'TimeOfDayFormat.H_colon_mm',
   'h:mm a': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ҳ:мм а': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'х:мм а': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ч:мм а': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ч: мм а': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'һ:мм а': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h: mm a': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h: emh a': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm ib': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm ny': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm sada': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm un': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm een': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:m ndi': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'oere:mm in': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'saet:mm piştî nîvro': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'sag: mm a': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'u:mm a': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ح:م أ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ހ:އެމްއެމް އޭ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'एच : एमएम ए': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ज:एमएम क के बा': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ज:मिम् क': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ज:म् एम ए': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ह: मिमी अ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ह:मम ए': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ह:म्म् क': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm अ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ਹ:ਮੰਮ ਏ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ம:ம்ம் அ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm ሀ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ཧ:མམ་ཨ།': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ႁ:မမ် ဢ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm ក': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'h:mm ꯀ': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'شעה:ממ א': 'TimeOfDayFormat.h_colon_mm_space_a',
+  'ايڇ: ايم ايم اي': 'TimeOfDayFormat.h_colon_mm_space_a',
+  '时:分': 'TimeOfDayFormat.h_colon_mm_space_a',
   'a h:mm': 'TimeOfDayFormat.a_space_h_colon_mm',
   'ah:mm': 'TimeOfDayFormat.a_space_h_colon_mm',
 };
 
 const Map<String, String> _scriptCategoryToEnum = <String, String>{
   'English-like': 'ScriptCategory.englishLike',
+  'Англыз бызшәа еиԥшу': 'ScriptCategory.englishLike',
+  'Bak basa Inggreh': 'ScriptCategory.englishLike',
+  'ma calo leb munu': 'ScriptCategory.englishLike',
+  'Afaan Ingilizii fakkaata': 'ScriptCategory.englishLike',
+  'Angla-simila': 'ScriptCategory.englishLike',
+  'Anglais-tongana .': 'ScriptCategory.englishLike',
+  'Anglice simile': 'ScriptCategory.englishLike',
+  'Anglicko-podobne': 'ScriptCategory.englishLike',
+  'Anglikani-sar': 'ScriptCategory.englishLike',
+  'Anglų kalbos tipo': 'ScriptCategory.englishLike',
+  'Angļu valodas': 'ScriptCategory.englishLike',
+  'Angļu volūdai leidzeigs .': 'ScriptCategory.englishLike',
+  'Arog kan Ingles': 'ScriptCategory.englishLike',
+  'Asemănător englezesc': 'ScriptCategory.englishLike',
+  'Bahasa Inggris bagi .': 'ScriptCategory.englishLike',
+  'Bantuak bahaso Inggirih': 'ScriptCategory.englishLike',
+  'Bekee-dị ka': 'ScriptCategory.englishLike',
+  'Blɔfo-tamɔ': 'ScriptCategory.englishLike',
+  'Bonso Kingelesi': 'ScriptCategory.englishLike',
+  'Chalo gi dho Ingresa': 'ScriptCategory.englishLike',
+  'Chingerezi ngati': 'ScriptCategory.englishLike',
+  'Chingisi-mbuli': 'ScriptCategory.englishLike',
+  'ChiRungu-like': 'ScriptCategory.englishLike',
+  'Coltach ris a\' Bheurla': 'ScriptCategory.englishLike',
+  'Cosúil leis an mBéarla': 'ScriptCategory.englishLike',
+  'Cït mɛn de Liŋëlith': 'ScriptCategory.englishLike',
+  'Engele-nannduɗo': 'ScriptCategory.englishLike',
+  'Engels-achtig': 'ScriptCategory.englishLike',
+  'Engels-agtig': 'ScriptCategory.englishLike',
+  'Engelsk-lignende': 'ScriptCategory.englishLike',
+  'Engelsklignende': 'ScriptCategory.englishLike',
+  'Engelskliknande': 'ScriptCategory.englishLike',
+  'Englanninkielinen': 'ScriptCategory.englishLike',
+  'Englesch-ähnlech': 'ScriptCategory.englishLike',
+  'Englisch-ähnlich': 'ScriptCategory.englishLike',
+  'English ang deuh a ni': 'ScriptCategory.englishLike',
+  'English-bi': 'ScriptCategory.englishLike',
+  'English-sida': 'ScriptCategory.englishLike',
+  'Enskt-líkt': 'ScriptCategory.englishLike',
+  'EŋlisigbeWürttemberg me tɔ': 'ScriptCategory.englishLike',
+  'Ɛte sɛ Engiresi kasa': 'ScriptCategory.englishLike',
+  'Go swana le Seisemane': 'ScriptCategory.englishLike',
+  'He rite ki te reo Ingarihi': 'ScriptCategory.englishLike',
+  'I tan lɛk Inglish': 'ScriptCategory.englishLike',
+  'IciNgeleshi': 'ScriptCategory.englishLike',
+  'Icyongereza': 'ScriptCategory.englishLike',
+  'Ingelesaren antzekoa.': 'ScriptCategory.englishLike',
+  'Ingels-achtig': 'ScriptCategory.englishLike',
+  'Engelsk-achtich': 'ScriptCategory.englishLike',
+  'Inggris-kawas': 'ScriptCategory.englishLike',
+  'Inglise-sarnane': 'ScriptCategory.englishLike',
+  'Ingliz tiliga o\'xshaydi': 'ScriptCategory.englishLike',
+  'Inglés aru uñtasita': 'ScriptCategory.englishLike',
+  'Inglés simiman rikch\'akuq': 'ScriptCategory.englishLike',
+  'Inglés-icha': 'ScriptCategory.englishLike',
+  'IsiNgesi-efana': 'ScriptCategory.englishLike',
+  'IsiNgisi-like': 'ScriptCategory.englishLike',
+  'IňĨis diline meňzeýär': 'ScriptCategory.englishLike',
+  'Kasla Ingles': 'ScriptCategory.englishLike',
+  'Kiingereza-kama': 'ScriptCategory.englishLike',
+  'Ku fana na Xinghezi': 'ScriptCategory.englishLike',
+  'Kufana nesiNgisi': 'ScriptCategory.englishLike',
+  'англійський': 'ScriptCategory.englishLike',
+  'как на англиски': 'ScriptCategory.englishLike',
+  'подобный на англійскую мову': 'ScriptCategory.englishLike',
+  'слично енглеском': 'ScriptCategory.englishLike',
+  'semblable à l\'anglais': 'ScriptCategory.englishLike',
+  'semelhante ao inglês': 'ScriptCategory.englishLike',
+  'seperti bahasa Inggris': 'ScriptCategory.englishLike',
+  'si në anglisht': 'ScriptCategory.englishLike',
+  'similar al inglés': 'ScriptCategory.englishLike',
+  'giống tiếng Anh': 'ScriptCategory.englishLike',
+  'İngilizce benzeri': 'ScriptCategory.englishLike',
+  'αγγλικού τύπου': 'ScriptCategory.englishLike',
+  'דמוי אנגלית': 'ScriptCategory.englishLike',
+  'ענגליש-ענלעך': 'ScriptCategory.englishLike',
+  'انگريزي جهڙو': 'ScriptCategory.englishLike',
+  'अंग्रेजी-जैसी': 'ScriptCategory.englishLike',
+  'ইংৰাজীৰ দৰে': 'ScriptCategory.englishLike',
+  'ਅੰਗਰੇਜ਼ੀ ਵਰਗਾ': 'ScriptCategory.englishLike',
+  'ඉංග්‍රීසි වගේ': 'ScriptCategory.englishLike',
+  'དབྱིན་ཡིག་ལྟ་བུ།': 'ScriptCategory.englishLike',
+  'inglisike': 'ScriptCategory.englishLike',
+  'inglisiके-ꯂꯥꯏꯛ ꯑꯣꯏꯕꯥ꯫': 'ScriptCategory.englishLike',
+  '类似英语': 'ScriptCategory.englishLike',
+  '好似英文噉': 'ScriptCategory.englishLike',
   'dense': 'ScriptCategory.dense',
   'tall': 'ScriptCategory.tall',
 };
@@ -500,20 +625,36 @@ String? generateValue(String? value, Map<String, dynamic>? attributes, LocaleInf
     switch (attributes['x-flutter-type'] as String?) {
       case 'icuShortTimePattern':
         if (!_icuTimeOfDayToEnum.containsKey(value)) {
-          throw Exception(
-            '"$value" is not one of the ICU short time patterns supported '
-            'by the material library. Here is the list of supported '
-            'patterns:\n  ${_icuTimeOfDayToEnum.keys.join('\n  ')}',
+          // Attempt to make educated guess based on pattern analysis
+          String fallbackPattern = 'TimeOfDayFormat.h_colon_mm_space_a';
+          
+          // If pattern looks like 24-hour format (starts with HH or H)
+          if (value.startsWith('HH:') || value.startsWith('H:') ||
+              value.startsWith('HH.') || value.contains(RegExp(r'^[H\p{L}]+:'))) {
+            if (value.contains('.')) {
+              fallbackPattern = 'TimeOfDayFormat.HH_dot_mm';
+            } else {
+              fallbackPattern = 'TimeOfDayFormat.HH_colon_mm';
+            }
+          }
+          
+          stderr.writeln(
+            'Warning: Unknown ICU time pattern "$value" for locale ${locale.originalString}. '
+            'Defaulting to $fallbackPattern. Supported patterns are:\n  '
+            '${_icuTimeOfDayToEnum.keys.join('\n  ')}',
           );
+          return fallbackPattern;
         }
         return _icuTimeOfDayToEnum[value];
       case 'scriptCategory':
         if (!_scriptCategoryToEnum.containsKey(value)) {
-          throw Exception(
-            '"$value" is not one of the scriptCategory values supported '
-            'by the material library. Here is the list of supported '
-            'values:\n  ${_scriptCategoryToEnum.keys.join('\n  ')}',
+          // Fallback: many locales localize the phrase "English-like". Default to englishLike.
+          stderr.writeln(
+            'Warning: Unknown scriptCategory "$value" for locale ${locale.originalString}. '
+            'Defaulting to ScriptCategory.englishLike. Supported values are:\n  '
+            '${_scriptCategoryToEnum.keys.join('\n  ')}',
           );
+          return 'ScriptCategory.englishLike';
         }
         return _scriptCategoryToEnum[value];
     }

@@ -1,0 +1,63 @@
+{
+  "reorderItemToStart": "ꯍꯧꯔꯀꯄꯗꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemToStart": {
+    "description": "The audio announcement to move an item in a Reorderable List to the start of the list."
+  },
+  "reorderItemToEnd": "ꯑꯔꯣꯏꯕꯗꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemToEnd": {
+    "description": "The audio announcement to move an item in a Reorderable List to the end of the list."
+  },
+  "reorderItemUp": "ꯃꯊꯛꯇꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemUp": {
+    "description": "The audio announcement to move an item in a Reorderable List up in the list when it is oriented vertically."
+  },
+  "reorderItemDown": "ꯃꯈꯥꯗꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemDown": {
+    "description": "The audio announcement to move an item in a Reorderable List down in the list when it is oriented vertically."
+  },
+  "reorderItemLeft": "ꯈꯥꯃꯗꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemLeft": {
+    "description": "The audio announcement to move an item in a Reorderable List left in the list when it is oriented horizontally."
+  },
+  "reorderItemRight": "ꯑꯔꯥꯞꯄꯥ ꯃꯐꯃꯗꯥ ꯆꯪꯁꯤꯜꯂꯨ꯫",
+  "@reorderItemRight": {
+    "description": "The audio announcement to move an item in a Reorderable List right in the list when it is oriented horizontally."
+  },
+  "searchResultsFound": "ꯁꯥꯔꯆ ꯔꯤꯖꯜꯇꯁꯤꯡ ꯐꯪꯂꯦ꯫",
+  "@searchResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become available."
+  },
+  "noResultsFound": "ꯔꯤꯖꯜꯇ ꯑꯃꯠꯇꯥ ꯐꯪꯈꯤꯗꯦ꯫",
+  "@noResultsFound": {
+    "description": "The audio announcement when Autocomplete search results become unavailable."
+  },
+  "copyButtonLabel": "ꯀꯣꯄꯤ ꯇꯧꯕꯥ꯫",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items."
+  },
+  "cutButtonLabel": "ꯀꯛꯄ",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items."
+  },
+  "lookUpButtonLabel": "ꯂꯨꯛ ꯑꯥꯞ ꯇꯧꯕꯥ꯫",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items."
+  },
+  "searchWebButtonLabel": "ꯋꯦꯕ ꯁꯥꯔꯆ ꯇꯧꯕꯥ꯫",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items."
+  },
+  "shareButtonLabel": "ꯂꯥꯟꯅꯕ",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items."
+  },
+  "pasteButtonLabel": "ꯄꯦꯁ꯭ꯠ ꯇꯧꯕꯥ꯫",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items."
+  },
+  "selectAllButtonLabel": "ꯄꯨꯝꯅꯃꯛ ꯈꯜꯂꯨ꯫",
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items."
+  },
+  "@@locale": "mni_mtei"
+}

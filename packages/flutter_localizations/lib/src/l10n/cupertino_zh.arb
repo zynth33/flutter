@@ -1,39 +1,217 @@
 {
+  "@datePickerHourSemanticsLabelZero": {
+    "optional": true
+  },
   "datePickerHourSemanticsLabelOne": "$hour 点",
+  "@datePickerHourSemanticsLabelOne": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelTwo": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelFew": {
+    "optional": true
+  },
+  "@datePickerHourSemanticsLabelMany": {
+    "optional": true
+  },
   "datePickerHourSemanticsLabelOther": "$hour 点",
+  "@datePickerHourSemanticsLabel": {
+    "description": "Accessibility announcement for the selected hour on a time picker such as '5 o'clock' or '5点'",
+    "plural": "hour"
+  },
+  "@datePickerMinuteSemanticsLabelZero": {
+    "optional": true
+  },
   "datePickerMinuteSemanticsLabelOne": "1 分钟",
+  "@datePickerMinuteSemanticsLabelOne": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelTwo": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelFew": {
+    "optional": true
+  },
+  "@datePickerMinuteSemanticsLabelMany": {
+    "optional": true
+  },
   "datePickerMinuteSemanticsLabelOther": "$minute 分钟",
+  "@datePickerMinuteSemanticsLabel": {
+    "description": "Accessibility announcement for the selected minute on a time picker such as '15 minutes' or '15分'",
+    "plural": "minute"
+  },
   "datePickerDateOrder": "ymd",
+  "@datePickerDateOrder": {
+    "description": "Choose a standard order for the locale to arrange day, month and year in a date. Do not transliterate the abbreviations themselves. The only options are dmy, mdy, ymd and ydm. For instance, in French, use dmy (for day month year) but do not translate into jma (for jour mois année). "
+  },
   "datePickerDateTimeOrder": "date_time_dayPeriod",
+  "@datePickerDateTimeOrder": {
+    "description": "Choose a standard order for the locale to arrange date, time and am/pm in a datetime. Do not transliterate the choices themselves. The only options are date_time_dayPeriod, date_dayPeriod_time, time_dayPeriod_date and dayPeriod_time_date where 'dayPeriod' is am/pm. You can ignore the position of dayPeriod if the locale uses 24h time only. For instance, in French, use date_time_dayPeriod, but do not translate into date_heure_périodeDuJour or some such."
+  },
   "anteMeridiemAbbreviation": "上午",
+  "@anteMeridiemAbbreviation": {
+    "description": "The abbreviation for ante meridiem (before noon) shown in the time picker when it's not using the 24h format. Reference the text iOS uses such as in the iOS clock app."
+  },
   "postMeridiemAbbreviation": "下午",
+  "@postMeridiemAbbreviation": {
+    "description": "The abbreviation for post meridiem (after noon) shown in the time picker when it's not using the 24h format. Reference the text iOS uses such as in the iOS clock app."
+  },
   "todayLabel": "今天",
+  "@todayLabel": {
+    "description": "A label shown in the date picker when the date is today."
+  },
   "alertDialogLabel": "提醒",
-  "timerPickerHourLabelOne": "小时",
-  "timerPickerHourLabelOther": "小时",
-  "timerPickerMinuteLabelOne": "分钟",
-  "timerPickerMinuteLabelOther": "分钟",
-  "timerPickerSecondLabelOne": "秒",
-  "timerPickerSecondLabelOther": "秒",
-  "cutButtonLabel": "剪切",
-  "copyButtonLabel": "复制",
-  "pasteButtonLabel": "粘贴",
-  "selectAllButtonLabel": "全选",
+  "@alertDialogLabel": {
+    "description": "The accessibility audio announcement made when an iOS style alert dialog is opened."
+  },
   "tabSemanticsLabel": "第 $tabIndex 个标签，共 $tabCount 个",
-  "modalBarrierDismissLabel": "关闭",
-  "searchTextFieldPlaceholderLabel": "搜索",
-  "noSpellCheckReplacementsLabel": "找不到替换文字",
-  "menuDismissLabel": "关闭菜单",
-  "lookUpButtonLabel": "查询",
-  "searchWebButtonLabel": "搜索",
-  "shareButtonLabel": "共享…",
+  "@tabSemanticsLabel": {
+    "description": "The accessibility label used on a tab. This message describes the index of the selected tab and how many tabs there are, e.g. 'tab, 1 of 2'. All values are greater than or equal to one.",
+    "parameters": "tabIndex, tabCount"
+  },
+  "@timerPickerHourLabelZero": {
+    "optional": true
+  },
+  "timerPickerHourLabelOne": "小时",
+  "@timerPickerHourLabelOne": {
+    "optional": true
+  },
+  "@timerPickerHourLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerHourLabelFew": {
+    "optional": true
+  },
+  "@timerPickerHourLabelMany": {
+    "optional": true
+  },
+  "timerPickerHourLabelOther": "小时",
+  "@timerPickerHourLabel": {
+    "description": "The label adjacent to an hour integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "hour"
+  },
+  "@timerPickerMinuteLabelZero": {
+    "optional": true
+  },
+  "timerPickerMinuteLabelOne": "分钟",
+  "@timerPickerMinuteLabelOne": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelFew": {
+    "optional": true
+  },
+  "@timerPickerMinuteLabelMany": {
+    "optional": true
+  },
+  "timerPickerMinuteLabelOther": "分钟",
+  "@timerPickerMinuteLabel": {
+    "description": "The label adjacent to a minute integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "minute"
+  },
+  "@timerPickerSecondLabelZero": {
+    "optional": true
+  },
+  "timerPickerSecondLabelOne": "秒",
+  "@timerPickerSecondLabelOne": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelTwo": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelFew": {
+    "optional": true
+  },
+  "@timerPickerSecondLabelMany": {
+    "optional": true
+  },
+  "timerPickerSecondLabelOther": "秒",
+  "@timerPickerSecondLabel": {
+    "description": "The label adjacent to a second integer number in a countdown timer. The reference abbreviation is what iOS does in the stock clock app's countdown timer.",
+    "plural": "second"
+  },
+  "cutButtonLabel": "剪切",
+  "@cutButtonLabel": {
+    "description": "The label for cut buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "copyButtonLabel": "复制",
+  "@copyButtonLabel": {
+    "description": "The label for copy buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "pasteButtonLabel": "粘贴",
+  "@pasteButtonLabel": {
+    "description": "The label for paste buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
   "clearButtonLabel": "清除",
+  "@clearButtonLabel": {
+    "description": "The label for clear buttons and menu items."
+  },
+  "selectAllButtonLabel": "全选",
+  "@selectAllButtonLabel": {
+    "description": "The label for select-all buttons and menu items. The reference abbreviation is what iOS shows on text selection toolbars."
+  },
+  "lookUpButtonLabel": "查询",
+  "@lookUpButtonLabel": {
+    "description": "The label for the Look Up button and menu items on iOS."
+  },
+  "searchWebButtonLabel": "搜索",
+  "@searchWebButtonLabel": {
+    "description": "The label for the Search Web button and menu items on iOS."
+  },
+  "shareButtonLabel": "共享…",
+  "@shareButtonLabel": {
+    "description": "The label for the Share button and menu items on iOS."
+  },
+  "noSpellCheckReplacementsLabel": "找不到替换文字",
+  "@noSpellCheckReplacementsLabel": {
+    "description": "The label shown in the text selection context menu on iOS when a misspelled word is tapped but the spell checker found no reasonable fixes for it."
+  },
+  "searchTextFieldPlaceholderLabel": "搜索",
+  "@searchTextFieldPlaceholderLabel": {
+    "description": "The default placeholder label used in an iOS styled search bar."
+  },
+  "modalBarrierDismissLabel": "关闭",
+  "@modalBarrierDismissLabel": {
+    "description": "Label read out by accessibility tools (VoiceOver) for a modal barrier to indicate that a tap dismisses the barrier. A modal barrier can, for example, be found behind an alert or popup to block user interaction with elements behind it."
+  },
+  "menuDismissLabel": "关闭菜单",
+  "@menuDismissLabel": {
+    "description": "Label read out by accessibility tools (TalkBack or VoiceOver) for the area around a menu to indicate that a tap dismisses the menu."
+  },
   "cancelButtonLabel": "取消",
+  "@cancelButtonLabel": {
+    "description": "Label for the cancel button in modal views."
+  },
   "backButtonLabel": "返回",
-  "expansionTileExpandedHint": "double tap to collapse",
-  "expansionTileCollapsedHint": "double tap to expand",
-  "expansionTileExpandedTapHint": "Collapse",
-  "expansionTileCollapsedTapHint": "Expand for more details",
-  "expandedHint": "Collapsed",
-  "collapsedHint": "Expanded"
+  "@backButtonLabel": {
+    "description": "Label for the back button. Used as the semantic label for the back button in CupertinoNavigationBar and CupertinoSliverNavigationBar and as a fallback display when the previous page title is truncated."
+  },
+  "expansionTileExpandedHint": "双击折叠",
+  "@expansionTileExpandedHint": {
+    "description": "The verb which describes the tap action on an expanded CupertinoExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the collapsedHint string which describes the action to be performed on an expanded CupertinoExpansionTile. In the case of US english, this would be 'Expanded\n double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedHint": "双击展开",
+  "@expansionTileCollapsedHint": {
+    "description": "The verb which describes the tap action on a collapsed CupertinoExpansionTile. This is used by VoiceOver on iOS and macOS. This string will be appended to the expandedHint string which describes the action to be performed on a collapsed CupertinoExpansionTile. In the case of US english, this would be 'Collapsed\n double tap to expand.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileExpandedTapHint": "坍塌",
+  "@expansionTileExpandedTapHint": {
+    "description": "The verb which describes what happens when an expanded CupertinoExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to collapse.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expansionTileCollapsedTapHint": "展开查看更多详情",
+  "@expansionTileCollapsedTapHint": {
+    "description": "The verb which describes what happens when an expanded CupertinoExpansionTile is pressed. This is used by TalkBack on Android to replace the default hint on the accessibility action. The verb will be concatenated with a prefix string which describes how to perform the action, which by default is 'double tap to activate'. In the case of US english, this would be 'double tap to expand for more details.' The exact phrasing of the hint will vary based on locale"
+  },
+  "expandedHint": "折叠",
+  "@expandedHint": {
+    "description": "The verb which describes the CupertinoExpansionTile state when an expanded CupertinoExpansionTile is pressed."
+  },
+  "collapsedHint": "扩展",
+  "@collapsedHint": {
+    "description": "The verb which describes the CupertinoExpansionTile state when a collapsed CupertinoExpansionTile is pressed."
+  },
+  "@@locale": "zh"
 }
